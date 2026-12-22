@@ -18,8 +18,10 @@ evitando repetir procesos y manteniendo la trazabilidad del proyecto.
 | 2026-12-19 | 0.2.02 | Inicialización de Git | COMPLETADO | Repositorio local, rama main, README.md y .gitignore creados. |
 | 2026-12-19 | 0.2.03 | Configuración de .gitignore | COMPLETADO | Exclusiones configuradas y estado de Git revisado. |
 | 2026-12-19 | 0.2.04 | Creación de la bitácora | COMPLETADO | Archivo creado, contenido verificado y codificación UTF-8 confirmada. |
-| - | 0.2.05 | Commit inicial | PENDIENTE | - |
-| - | 0 | Validación de la puerta de salida | PENDIENTE | - |
+| 2026-12-20 | 0.2.05 | Commits iniciales | COMPLETADO | Se realizaron cuatro commits: 99023a0, e2ef777, 57b9be9 y 97d1d66. |
+| 2026-12-20 | 0.2 | Creación y conexión del repositorio remoto | COMPLETADO | Se configuró origin y se publicaron los cuatro commits en GitHub. |
+| 2026-12-20 | 0 | Validación de la puerta de salida | COMPLETADO | Estructura verificada, Git operativo, rama main sincronizada y sin datos bancarios reales. |
+
 
 ## Registro de decisiones
 
@@ -30,6 +32,9 @@ evitando repetir procesos y manteniendo la trazabilidad del proyecto.
 | D003 | 2026-12-19 | Utilizar Python para generar los datos sintéticos. | Automatizar la generación y garantizar su reproducibilidad. |
 | D004 | 2026-12-19 | Mantener el periodo del 01/11/2025 al 31/10/2026. | Respetar los 12 meses establecidos en la guía del proyecto. |
 | D005 | 2026-12-19 | Utilizar archivos .gitkeep en las carpetas vacías. | Permitir que Git conserve la estructura inicial del proyecto. |
+| D006 | 2026-12-20 | Se dividió el commit inicial en cuatro commits independientes. | Mantener un historial organizado y separar los cambios según su propósito. |
+| D007 | 2026-12-20 | Se creó y conectó el repositorio remoto durante la fase 0. | Publicar los avances del proyecto progresivamente en GitHub. |
+
 
 ## Reglas de seguimiento
 
