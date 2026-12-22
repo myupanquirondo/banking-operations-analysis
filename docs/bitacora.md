@@ -21,6 +21,9 @@ evitando repetir procesos y manteniendo la trazabilidad del proyecto.
 | 2026-12-20 | 0.2.05 | Commits iniciales | COMPLETADO | Se realizaron cuatro commits: 99023a0, e2ef777, 57b9be9 y 97d1d66. |
 | 2026-12-20 | 0.2 | Creación y conexión del repositorio remoto | COMPLETADO | Se configuró origin y se publicaron los cuatro commits en GitHub. |
 | 2026-12-20 | 0 | Validación de la puerta de salida | COMPLETADO | Estructura verificada, Git operativo, rama main sincronizada y sin datos bancarios reales. |
+| 2026-12-21 | 1.1 | Definición de preguntas de negocio y alcance | COMPLETADO | Se actualizaron las cinco preguntas de negocio en README.md y se verificó el alcance del proyecto. |
+| 2026-12-21 | 1.2 | Creación del diccionario de datos | COMPLETADO | Se documentaron nueve campos originales, un campo derivado, catálogos y reglas de negocio y calidad. |
+
 
 
 ## Registro de decisiones
@@ -34,6 +37,7 @@ evitando repetir procesos y manteniendo la trazabilidad del proyecto.
 | D005 | 2026-12-19 | Utilizar archivos .gitkeep en las carpetas vacías. | Permitir que Git conserve la estructura inicial del proyecto. |
 | D006 | 2026-12-20 | Se dividió el commit inicial en cuatro commits independientes. | Mantener un historial organizado y separar los cambios según su propósito. |
 | D007 | 2026-12-20 | Se creó y conectó el repositorio remoto durante la fase 0. | Publicar los avances del proyecto progresivamente en GitHub. |
+| D008 | 2026-12-21 | Se documentaron las preguntas de negocio en README.md. | Centralizar la información y evitar duplicar documentos. |
 
 
 ## Reglas de seguimiento
