@@ -36,11 +36,15 @@ patrones operativos, errores y oportunidades de mejora.
 
 ## Preguntas de negocio
 
-- ¿Cuánto dinero se procesa exitosamente por mes?
-- ¿Qué canales concentran más transacciones?
-- ¿Qué agencias presentan mayor volumen de operaciones?
-- ¿Dónde se concentran las operaciones fallidas?
-- ¿Cómo evoluciona el desempeño operativo entre meses?
+1. ¿Cuánto monto exitoso se procesa por mes y cuánto cambia respecto del mes anterior?
+
+2. ¿Qué canales concentran mayor cantidad de transacciones y qué proporción representan?
+
+3. ¿Qué agencias registran mayor volumen de operaciones y monto exitoso?
+
+4. ¿Dónde se concentran las operaciones fallidas y cuánto demoran las operaciones?
+
+5. ¿Qué errores de calidad tienen los archivos de origen y cómo se resuelven?
 
 ## Estructura del proyecto
 
