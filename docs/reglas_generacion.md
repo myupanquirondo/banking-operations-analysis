@@ -186,3 +186,38 @@ generados previamente.
 
 No se utilizan nombres, documentos de identidad, números
 de cuenta ni información bancaria real.
+
+## 12. Resultados de generación y validación
+
+Fecha de ejecución: 23/12/2026.
+
+| Indicador | Resultado |
+|---|---:|
+| Archivos CSV generados | 12 |
+| Transacciones generadas | 15000 |
+| Identificadores únicos | 15000 |
+| Identificadores duplicados | 0 |
+| Clientes únicos | 2975 |
+| Operaciones exitosas | 14370 |
+| Operaciones fallidas | 630 |
+| Tasa de fallos | 4.20% |
+| Errores de validación | 0 |
+
+### Validación de datos
+
+Se verificaron los archivos mediante el script
+scripts/validar_transacciones.py.
+
+Todos los registros cumplieron las reglas de validación
+establecidas para el dataset base.
+
+### Comprobación de reproducibilidad
+
+Se calcularon los hashes SHA-256 de los 12 archivos CSV
+antes y después de ejecutar nuevamente el generador.
+
+No se encontraron diferencias entre los archivos,
+confirmando la reproducibilidad del dataset base.
+
+Estas verificaciones se realizaron antes de incorporar
+los errores controlados de calidad de datos.
