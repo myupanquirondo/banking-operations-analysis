@@ -1,0 +1,1230 @@
+id_transaccion,fecha,id_cliente,tipo_operacion,canal,monto,estado,agencia,tiempo_proceso_seg
+TX000114,2025-12-01,CL02638,Retiro,Cajero ATM,1846.06,Exitosa,Lima Centro,33.0
+TX000474,2025-12-01,CL01648,Transferencia,App móvil,1753.82,Exitosa,Lima Centro,3.5
+TX000827,2025-12-01,CL01847,Retiro,Cajero ATM,653.20,Exitosa,San Isidro,88.2
+TX001587,2025-12-01,CL02693,Transferencia,Banca web,3059.99,Exitosa,San Isidro,12.7
+TX001598,2025-12-01,CL01870,Retiro,Cajero ATM,265.01,Exitosa,Trujillo,26.2
+TX002125,2025-12-01,CL00196,Depósito,Ventanilla,14594.95,Exitosa,Miraflores,305.1
+TX002190,2025-12-01,CL01024,Pago de servicios,App móvil,172.62,Exitosa,Lima Centro,9.4
+TX002484,2025-12-01,CL00547,Pago de servicios,App móvil,904.08,Exitosa,Miraflores,12.3
+TX003284,2025-12-01,CL01510,Transferencia,App móvil,820.76,Fallida,Arequipa,6.7
+TX003336,2025-12-01,CL02999,Transferencia,App móvil,8750.44,Exitosa,San Isidro,12.2
+TX003593,2025-12-01,CL01841,Pago de servicios,App móvil,500.06,Exitosa,San Isidro,7.3
+TX003733,2025-12-01,CL02427,Transferencia,App móvil,2110.02,Exitosa,Miraflores,1.8
+TX003911,2025-12-01,CL02174,Retiro,Cajero ATM,1733.74,Exitosa,San Isidro,80.5
+TX004328,2025-12-01,CL02684,Pago de servicios,Banca web,722.82,Exitosa,Lima Centro,18.7
+TX004784,2025-12-01,CL00851,Retiro,Cajero ATM,562.00,Exitosa,San Isidro,64.4
+TX004841,2025-12-01,CL01825,Transferencia,Banca web,9537.77,Exitosa,Lima Centro,8.9
+TX005104,2025-12-01,CL01024,Transferencia,App móvil,5854.17,Exitosa,Arequipa,2.7
+TX006028,2025-12-01,CL02433,Pago de servicios,App móvil,703.35,Exitosa,Miraflores,5.6
+TX006655,2025-12-01,CL00342,Pago de servicios,Banca web,686.90,Exitosa,Arequipa,10.4
+TX007108,2025-12-01,CL00059,Pago de servicios,App móvil,622.69,Exitosa,Lima Centro,11.3
+TX007839,2025-12-01,CL01761,Retiro,Cajero ATM,1331.98,Exitosa,San Isidro,74.5
+TX007876,2025-12-01,CL02004,Pago de servicios,Banca web,405.55,Exitosa,Lima Centro,9.9
+TX007912,2025-12-01,CL02812,Retiro,Cajero ATM,1758.08,Exitosa,Lima Centro,77.0
+TX008737,2025-12-01,CL01539,Pago de servicios,App móvil,684.91,Exitosa,Miraflores,6.6
+TX008754,2025-12-01,CL01846,Transferencia,App móvil,1424.73,Exitosa,Lima Centro,4.4
+TX008950,2025-12-01,CL00064,Retiro,Cajero ATM,1188.40,Exitosa,Trujillo,75.8
+TX009859,2025-12-01,CL01048,Pago de servicios,App móvil,910.54,Exitosa,Trujillo,13.4
+TX010057,2025-12-01,CL01009,Pago de servicios,App móvil,485.95,Exitosa,Trujillo,4.1
+TX011696,2025-12-01,CL00818,Retiro,Cajero ATM,623.99,Exitosa,San Isidro,46.7
+TX012123,2025-12-01,CL01923,Pago de servicios,Banca web,992.94,Exitosa,San Isidro,20.6
+TX012759,2025-12-01,CL00749,Transferencia,Banca web,8265.09,Exitosa,Arequipa,7.7
+TX013118,2025-12-01,CL02746,Pago de servicios,Banca web,450.28,Exitosa,Miraflores,17.8
+TX013615,2025-12-01,CL00884,Retiro,Ventanilla,537.13,Exitosa,Lima Centro,543.1
+TX013793,2025-12-01,CL00972,Retiro,Cajero ATM,1107.15,Exitosa,San Isidro,72.5
+TX013992,2025-12-01,CL01514,Transferencia,App móvil,7406.47,Exitosa,Lima Centro,13.9
+TX014162,2025-12-01,CL00597,Transferencia,App móvil,1555.85,Exitosa,Lima Centro,12.8
+TX014616,2025-12-01,CL00898,Transferencia,App móvil,2046.02,Exitosa,Trujillo,6.2
+TX014618,2025-12-01,CL01061,Pago de servicios,Banca web,221.90,Exitosa,San Isidro,17.9
+TX014833,2025-12-01,CL01390,Retiro,Cajero ATM,398.51,Exitosa,Arequipa,78.8
+TX000614,2025-12-02,CL00273,Pago de servicios,App móvil,435.33,Exitosa,San Isidro,10.0
+TX000828,2025-12-02,CL02544,Retiro,Cajero ATM,1819.46,Exitosa,San Isidro,64.2
+TX001255,2025-12-02,CL01071,Retiro,Cajero ATM,1246.38,Exitosa,Trujillo,89.2
+TX001449,2025-12-02,CL02273,Transferencia,App móvil,5002.33,Exitosa,San Isidro,11.8
+TX001454,2025-12-02,CL01757,Depósito,Cajero ATM,11483.80,Exitosa,Miraflores,74.6
+TX002269,2025-12-02,CL02585,Transferencia,App móvil,7128.38,Exitosa,Lima Centro,8.2
+TX002340,2025-12-02,CL01152,Transferencia,App móvil,3902.84,Exitosa,Arequipa,1.2
+TX002716,2025-12-02,CL02237,Depósito,Cajero ATM,4150.67,Exitosa,Lima Centro,28.5
+TX003473,2025-12-02,CL01329,Depósito,Cajero ATM,76.52,Exitosa,Lima Centro,36.8
+TX003795,2025-12-02,CL01054,Transferencia,Banca web,1406.32,Exitosa,San Isidro,2.9
+TX003930,2025-12-02,CL00018,Retiro,Cajero ATM,642.28,Exitosa,Trujillo,43.5
+TX004159,2025-12-02,CL01160,Transferencia,App móvil,9361.71,Exitosa,Miraflores,8.8
+TX004549,2025-12-02,CL01771,Retiro,Cajero ATM,628.98,Exitosa,San Isidro,53.5
+TX004816,2025-12-02,CL02452,Pago de servicios,App móvil,959.89,Exitosa,Lima Centro,4.5
+TX005479,2025-12-02,CL00786,Pago de servicios,App móvil,991.31,Exitosa,Arequipa,14.7
+TX005643,2025-12-02,CL02514,Transferencia,App móvil,3055.78,Exitosa,San Isidro,9.5
+TX005741,2025-12-02,CL02654,Transferencia,Banca web,9460.17,Exitosa,Arequipa,14.9
+TX007140,2025-12-02,CL00324,Transferencia,App móvil,2927.11,Fallida,Lima Centro,12.3
+TX007381,2025-12-02,CL01257,Transferencia,App móvil,8065.26,Exitosa,Trujillo,2.9
+TX008386,2025-12-02,CL00606,Depósito,Cajero ATM,14999.42,Exitosa,Lima Centro,81.6
+TX008507,2025-12-02,CL00010,Depósito,Ventanilla,8605.33,Exitosa,San Isidro,91.7
+TX008761,2025-12-02,CL01529,Retiro,Ventanilla,676.45,Exitosa,San Isidro,356.5
+TX008978,2025-12-02,CL02095,Transferencia,App móvil,1775.50,Exitosa,San Isidro,1.4
+TX009340,2025-12-02,CL00943,Pago de servicios,App móvil,58.51,Exitosa,Miraflores,1.5
+TX010276,2025-12-02,CL00304,Retiro,Ventanilla,1154.86,Exitosa,San Isidro,374.8
+TX011311,2025-12-02,CL00907,Depósito,Ventanilla,8958.04,Exitosa,San Isidro,364.2
+TX012222,2025-12-02,CL01635,Retiro,Ventanilla,955.34,Exitosa,Miraflores,441.3
+TX012991,2025-12-02,CL00342,Depósito,Cajero ATM,1545.63,Exitosa,Trujillo,72.6
+TX013113,2025-12-02,CL00585,Pago de servicios,Banca web,851.80,Exitosa,Lima Centro,14.3
+TX014467,2025-12-02,CL00557,Transferencia,App móvil,3875.35,Exitosa,Lima Centro,7.5
+TX014975,2025-12-02,CL00716,Pago de servicios,App móvil,394.28,Exitosa,Miraflores,6.4
+TX000706,2025-12-03,CL01033,Transferencia,App móvil,5058.89,Exitosa,Lima Centro,5.2
+TX001009,2025-12-03,CL00927,Retiro,Ventanilla,643.11,Exitosa,Arequipa,385.4
+TX001194,2025-12-03,CL02195,Retiro,Ventanilla,792.27,Exitosa,Lima Centro,223.4
+TX001717,2025-12-03,CL00905,Pago de servicios,App móvil,811.59,Exitosa,Trujillo,8.5
+TX003425,2025-12-03,CL01185,Transferencia,App móvil,3461.47,Exitosa,Lima Centro,8.7
+TX004747,2025-12-03,CL00150,Retiro,Cajero ATM,594.93,Exitosa,Lima Centro,79.1
+TX004820,2025-12-03,CL01842,Transferencia,App móvil,2045.16,Exitosa,Lima Centro,5.2
+TX004921,2025-12-03,CL01694,Transferencia,App móvil,5591.75,Exitosa,Miraflores,14.8
+TX005087,2025-12-03,CL01780,Pago de servicios,Banca web,410.12,Exitosa,Arequipa,13.6
+TX005383,2025-12-03,CL01120,Transferencia,Banca web,1104.94,Exitosa,Trujillo,24.1
+TX005426,2025-12-03,CL00972,Retiro,Ventanilla,483.39,Exitosa,San Isidro,139.1
+TX005904,2025-12-03,CL01343,Pago de servicios,App móvil,439.18,Exitosa,Lima Centro,3.3
+TX007329,2025-12-03,CL01905,Pago de servicios,App móvil,596.68,Exitosa,Arequipa,10.8
+TX007523,2025-12-03,CL00743,Pago de servicios,App móvil,263.87,Exitosa,Arequipa,12.6
+TX007643,2025-12-03,CL00938,Retiro,Cajero ATM,1472.16,Exitosa,Miraflores,77.0
+TX008090,2025-12-03,CL02145,Transferencia,App móvil,5485.52,Exitosa,Miraflores,14.3
+TX008326,2025-12-03,CL01537,Depósito,Ventanilla,11546.80,Exitosa,San Isidro,549.0
+TX009429,2025-12-03,CL02843,Retiro,Cajero ATM,156.11,Exitosa,San Isidro,69.1
+TX009862,2025-12-03,CL01749,Depósito,Ventanilla,12697.68,Exitosa,Lima Centro,568.8
+TX010185,2025-12-03,CL00401,Transferencia,Banca web,5458.30,Exitosa,Arequipa,6.2
+TX010381,2025-12-03,CL00262,Transferencia,Banca web,8971.49,Exitosa,Lima Centro,2.6
+TX010389,2025-12-03,CL01520,Transferencia,App móvil,5568.93,Exitosa,Miraflores,4.3
+TX010812,2025-12-03,CL00163,Depósito,Ventanilla,4779.32,Exitosa,Arequipa,332.3
+TX011689,2025-12-03,CL01684,Transferencia,App móvil,9077.21,Exitosa,Miraflores,3.9
+TX011814,2025-12-03,CL01751,Retiro,Cajero ATM,58.70,Exitosa,Miraflores,21.6
+TX012049,2025-12-03,CL00075,Pago de servicios,App móvil,210.32,Exitosa,San Isidro,15.0
+TX012094,2025-12-03,CL02743,Transferencia,Banca web,8836.12,Exitosa,Arequipa,19.2
+TX012233,2025-12-03,CL01064,Pago de servicios,App móvil,796.16,Exitosa,Arequipa,10.8
+TX013091,2025-12-03,CL01577,Pago de servicios,App móvil,757.33,Exitosa,Lima Centro,2.2
+TX013252,2025-12-03,CL00680,Depósito,Cajero ATM,6134.00,Exitosa,San Isidro,17.3
+TX013634,2025-12-03,CL00785,Pago de servicios,Banca web,243.98,Exitosa,San Isidro,7.0
+TX013759,2025-12-03,CL00785,Pago de servicios,App móvil,96.51,Exitosa,Lima Centro,9.9
+TX014010,2025-12-03,CL01770,Pago de servicios,Banca web,155.25,Exitosa,Miraflores,24.3
+TX000899,2025-12-04,CL02720,Transferencia,Banca web,6258.30,Exitosa,San Isidro,6.8
+TX001362,2025-12-04,CL00591,Pago de servicios,App móvil,992.28,Exitosa,San Isidro,11.7
+TX001908,2025-12-04,CL00211,Depósito,Cajero ATM,5728.05,Exitosa,San Isidro,83.2
+TX002177,2025-12-04,CL01487,Transferencia,App móvil,3660.47,Exitosa,Miraflores,4.0
+TX002403,2025-12-04,CL01477,Transferencia,App móvil,1776.79,Exitosa,Arequipa,11.4
+TX002473,2025-12-04,CL01759,Pago de servicios,Banca web,440.38,Exitosa,San Isidro,14.9
+TX002544,2025-12-04,CL02491,Retiro,Cajero ATM,502.20,Exitosa,Arequipa,55.5
+TX002647,2025-12-04,CL01962,Pago de servicios,App móvil,505.43,Exitosa,Miraflores,14.0
+TX003195,2025-12-04,CL02253,Pago de servicios,App móvil,464.88,Exitosa,Miraflores,14.4
+TX003874,2025-12-04,CL00347,Retiro,Cajero ATM,647.40,Exitosa,Miraflores,50.8
+TX003966,2025-12-04,CL00256,Retiro,Cajero ATM,1800.10,Exitosa,Lima Centro,37.0
+TX004326,2025-12-04,CL00087,Pago de servicios,Banca web,633.07,Exitosa,Lima Centro,4.9
+TX004961,2025-12-04,CL00772,Retiro,Ventanilla,1111.57,Exitosa,San Isidro,75.4
+TX005247,2025-12-04,CL01072,Transferencia,App móvil,8305.24,Exitosa,Lima Centro,4.8
+TX005315,2025-12-04,CL02372,Transferencia,Banca web,6724.27,Exitosa,Lima Centro,24.1
+TX006747,2025-12-04,CL00588,Pago de servicios,App móvil,867.00,Exitosa,Arequipa,14.7
+TX006781,2025-12-04,CL02103,Retiro,Cajero ATM,997.11,Exitosa,Lima Centro,42.9
+TX006959,2025-12-04,CL00440,Transferencia,App móvil,6098.56,Exitosa,Arequipa,4.4
+TX007436,2025-12-04,CL01735,Transferencia,Banca web,6907.65,Exitosa,Lima Centro,6.8
+TX007566,2025-12-04,CL00649,Transferencia,App móvil,5104.56,Fallida,Lima Centro,7.8
+TX007696,2025-12-04,CL01667,Depósito,Ventanilla,1766.39,Exitosa,Lima Centro,541.7
+TX008126,2025-12-04,CL01533,Transferencia,App móvil,8158.99,Exitosa,Trujillo,1.6
+TX008826,2025-12-04,CL00055,Transferencia,App móvil,9931.44,Exitosa,Arequipa,3.5
+TX008864,2025-12-04,CL00813,Pago de servicios,App móvil,836.40,Fallida,Trujillo,14.8
+TX009063,2025-12-04,CL01061,Pago de servicios,App móvil,76.00,Fallida,Lima Centro,12.8
+TX009532,2025-12-04,CL01893,Retiro,Ventanilla,48.81,Exitosa,Lima Centro,192.1
+TX009591,2025-12-04,CL02882,Retiro,Cajero ATM,66.05,Exitosa,San Isidro,40.6
+TX009626,2025-12-04,CL02104,Depósito,Ventanilla,10652.32,Exitosa,Lima Centro,187.5
+TX009767,2025-12-04,CL02465,Retiro,Ventanilla,694.95,Exitosa,Miraflores,135.1
+TX009922,2025-12-04,CL02765,Pago de servicios,Banca web,617.73,Exitosa,Arequipa,11.7
+TX010250,2025-12-04,CL00763,Transferencia,App móvil,2953.59,Exitosa,Lima Centro,3.2
+TX011887,2025-12-04,CL02152,Retiro,Cajero ATM,942.41,Exitosa,Trujillo,21.3
+TX012202,2025-12-04,CL02526,Pago de servicios,App móvil,303.31,Exitosa,Miraflores,15.0
+TX013178,2025-12-04,CL00760,Transferencia,App móvil,3523.31,Exitosa,Arequipa,1.6
+TX013334,2025-12-04,CL01331,Transferencia,Banca web,8616.15,Exitosa,Lima Centro,5.4
+TX013407,2025-12-04,CL01317,Transferencia,App móvil,3049.46,Exitosa,Lima Centro,14.1
+TX013606,2025-12-04,CL02608,Transferencia,App móvil,2868.81,Exitosa,Miraflores,13.7
+TX013720,2025-12-04,CL02743,Transferencia,Banca web,3614.28,Fallida,Lima Centro,8.3
+TX013839,2025-12-04,CL01064,Retiro,Cajero ATM,1101.06,Exitosa,San Isidro,57.2
+TX013873,2025-12-04,CL01148,Pago de servicios,Banca web,995.37,Exitosa,San Isidro,15.3
+TX014054,2025-12-04,CL02273,Pago de servicios,App móvil,255.80,Exitosa,Arequipa,3.0
+TX014570,2025-12-04,CL01911,Pago de servicios,Banca web,131.60,Exitosa,Arequipa,9.8
+TX014666,2025-12-04,CL01486,Transferencia,App móvil,5255.82,Exitosa,Arequipa,4.5
+TX014677,2025-12-04,CL01553,Retiro,Cajero ATM,1612.70,Exitosa,Lima Centro,27.2
+TX000074,2025-12-05,CL00124,Retiro,Cajero ATM,1855.01,Exitosa,Arequipa,16.0
+TX000142,2025-12-05,CL00245,Retiro,Cajero ATM,502.18,Exitosa,Miraflores,85.1
+TX000229,2025-12-05,CL01681,Transferencia,App móvil,3886.98,Exitosa,San Isidro,14.8
+TX000845,2025-12-05,CL00908,Retiro,Cajero ATM,1713.06,Exitosa,Miraflores,88.3
+TX001246,2025-12-05,CL02504,Transferencia,App móvil,6024.59,Exitosa,Miraflores,3.9
+TX002068,2025-12-05,CL01772,Pago de servicios,Banca web,35.85,Exitosa,San Isidro,20.4
+TX002235,2025-12-05,CL01487,Pago de servicios,Banca web,842.01,Exitosa,Arequipa,23.7
+TX002283,2025-12-05,CL02322,Retiro,Cajero ATM,1815.81,Exitosa,Lima Centro,78.0
+TX002469,2025-12-05,CL01737,Retiro,Cajero ATM,244.10,Exitosa,Lima Centro,37.7
+TX002802,2025-12-05,CL00178,Retiro,Cajero ATM,830.75,Exitosa,Lima Centro,79.0
+TX003026,2025-12-05,CL02987,Transferencia,App móvil,9110.77,Exitosa,Arequipa,11.6
+TX003467,2025-12-05,CL02981,Pago de servicios,App móvil,995.57,Exitosa,Lima Centro,6.6
+TX003663,2025-12-05,CL01697,Depósito,Ventanilla,2052.60,Exitosa,Miraflores,476.5
+TX004647,2025-12-05,CL00631,Retiro,Cajero ATM,1243.04,Exitosa,Arequipa,27.5
+TX004739,2025-12-05,CL01333,Transferencia,App móvil,4234.38,Exitosa,San Isidro,14.7
+TX005212,2025-12-05,CL02862,Pago de servicios,App móvil,728.31,Exitosa,Arequipa,4.9
+TX005231,2025-12-05,CL02537,Pago de servicios,App móvil,583.06,Exitosa,Trujillo,3.7
+TX006281,2025-12-05,CL00606,Depósito,Ventanilla,2228.99,Exitosa,San Isidro,460.2
+TX006337,2025-12-05,CL00209,Transferencia,App móvil,6209.40,Exitosa,Arequipa,8.5
+TX006415,2025-12-05,CL00653,Pago de servicios,Banca web,815.82,Exitosa,San Isidro,18.0
+TX006431,2025-12-05,CL02456,Retiro,Cajero ATM,595.67,Exitosa,San Isidro,38.5
+TX006638,2025-12-05,CL01768,Pago de servicios,Banca web,678.02,Exitosa,Lima Centro,16.7
+TX007628,2025-12-05,CL01044,Transferencia,App móvil,8333.91,Exitosa,Arequipa,2.0
+TX007653,2025-12-05,CL00414,Retiro,Ventanilla,1412.98,Fallida,Lima Centro,448.4
+TX007961,2025-12-05,CL00637,Transferencia,App móvil,116.96,Exitosa,Lima Centro,4.8
+TX008433,2025-12-05,CL02314,Retiro,Cajero ATM,1907.97,Exitosa,Lima Centro,39.7
+TX008505,2025-12-05,CL00360,Pago de servicios,Banca web,403.74,Exitosa,Lima Centro,17.8
+TX008542,2025-12-05,CL01157,Transferencia,App móvil,9151.97,Exitosa,San Isidro,12.6
+TX009065,2025-12-05,CL02766,Retiro,Cajero ATM,1602.32,Exitosa,San Isidro,32.2
+TX009477,2025-12-05,CL02039,Depósito,Ventanilla,11838.46,Exitosa,Arequipa,439.3
+TX010079,2025-12-05,CL02742,Transferencia,App móvil,192.39,Exitosa,Arequipa,5.4
+TX012086,2025-12-05,CL01491,Transferencia,App móvil,1347.76,Exitosa,Lima Centro,13.1
+TX012432,2025-12-05,CL00211,Pago de servicios,App móvil,446.14,Exitosa,Miraflores,8.4
+TX012897,2025-12-05,CL00644,Pago de servicios,App móvil,631.98,Exitosa,Trujillo,1.0
+TX014558,2025-12-05,CL00269,Pago de servicios,Banca web,943.07,Exitosa,Arequipa,22.8
+TX014681,2025-12-05,CL00555,Transferencia,App móvil,5110.00,Exitosa,San Isidro,1.2
+TX000169,2025-12-06,CL02930,Pago de servicios,Banca web,610.32,Exitosa,Miraflores,24.3
+TX000376,2025-12-06,CL00880,Transferencia,Banca web,1271.72,Exitosa,Arequipa,25.0
+TX000687,2025-12-06,CL01605,Transferencia,Banca web,9133.55,Exitosa,Lima Centro,24.5
+TX000874,2025-12-06,CL01649,Retiro,Cajero ATM,515.78,Exitosa,San Isidro,68.4
+TX001037,2025-12-06,CL01458,Retiro,Ventanilla,1988.23,Exitosa,Miraflores,115.9
+TX001211,2025-12-06,CL01303,Transferencia,App móvil,6750.39,Exitosa,Miraflores,11.4
+TX001233,2025-12-06,CL01630,Retiro,Cajero ATM,1315.42,Exitosa,San Isidro,75.4
+TX001278,2025-12-06,CL00716,Pago de servicios,App móvil,360.97,Exitosa,Trujillo,13.0
+TX001621,2025-12-06,CL02987,Pago de servicios,App móvil,608.48,Exitosa,San Isidro,9.5
+TX004003,2025-12-06,CL01293,Pago de servicios,App móvil,274.80,Exitosa,Trujillo,12.4
+TX004161,2025-12-06,CL00194,Depósito,Ventanilla,4325.93,Exitosa,San Isidro,414.2
+TX004369,2025-12-06,CL02083,Pago de servicios,App móvil,31.10,Exitosa,San Isidro,12.7
+TX004385,2025-12-06,CL02734,Retiro,Cajero ATM,1755.61,Exitosa,Lima Centro,72.1
+TX004891,2025-12-06,CL02926,Pago de servicios,App móvil,853.67,Exitosa,Miraflores,8.3
+TX004931,2025-12-06,CL01049,Depósito,Cajero ATM,6492.81,Exitosa,Lima Centro,78.0
+TX005131,2025-12-06,CL00084,Retiro,Cajero ATM,667.74,Exitosa,Lima Centro,21.1
+TX005494,2025-12-06,CL00519,Pago de servicios,App móvil,930.42,Exitosa,Lima Centro,13.4
+TX005884,2025-12-06,CL00766,Depósito,Cajero ATM,572.83,Exitosa,Arequipa,66.6
+TX006108,2025-12-06,CL02347,Transferencia,Banca web,4085.59,Exitosa,Arequipa,7.1
+TX006893,2025-12-06,CL02749,Depósito,Ventanilla,968.41,Exitosa,Arequipa,324.6
+TX007084,2025-12-06,CL02505,Transferencia,Banca web,4282.93,Exitosa,Arequipa,22.8
+TX007104,2025-12-06,CL00905,Retiro,Cajero ATM,1759.19,Exitosa,Miraflores,30.5
+TX007364,2025-12-06,CL01499,Pago de servicios,App móvil,95.16,Exitosa,Arequipa,1.6
+TX008013,2025-12-06,CL02736,Transferencia,App móvil,1033.74,Exitosa,Arequipa,14.8
+TX008096,2025-12-06,CL00140,Pago de servicios,App móvil,500.99,Exitosa,Miraflores,6.5
+TX008147,2025-12-06,CL02783,Transferencia,App móvil,5036.47,Exitosa,Arequipa,9.9
+TX008210,2025-12-06,CL02737,Pago de servicios,Banca web,587.79,Exitosa,Arequipa,24.5
+TX008570,2025-12-06,CL01017,Retiro,Cajero ATM,1313.01,Exitosa,San Isidro,79.0
+TX009009,2025-12-06,CL02420,Retiro,Cajero ATM,889.56,Exitosa,Lima Centro,31.2
+TX009518,2025-12-06,CL01108,Retiro,Cajero ATM,606.26,Exitosa,Miraflores,29.1
+TX009711,2025-12-06,CL02591,Depósito,Ventanilla,11570.04,Exitosa,San Isidro,82.8
+TX010299,2025-12-06,CL02389,Pago de servicios,App móvil,945.80,Exitosa,Lima Centro,2.9
+TX010959,2025-12-06,CL01732,Retiro,Cajero ATM,1788.83,Exitosa,Trujillo,77.1
+TX011011,2025-12-06,CL01181,Transferencia,App móvil,3821.24,Exitosa,Trujillo,11.9
+TX011253,2025-12-06,CL02040,Transferencia,App móvil,6092.26,Exitosa,San Isidro,4.0
+TX011272,2025-12-06,CL02539,Depósito,Ventanilla,8001.10,Exitosa,San Isidro,275.9
+TX011344,2025-12-06,CL00428,Transferencia,Banca web,3551.94,Fallida,Miraflores,10.8
+TX011733,2025-12-06,CL01345,Transferencia,Banca web,6545.01,Exitosa,Miraflores,5.0
+TX011872,2025-12-06,CL02472,Transferencia,Banca web,4876.01,Exitosa,San Isidro,20.7
+TX012633,2025-12-06,CL01916,Transferencia,App móvil,9824.29,Exitosa,Arequipa,4.9
+TX012770,2025-12-06,CL02055,Transferencia,App móvil,8472.81,Exitosa,Lima Centro,3.6
+TX013079,2025-12-06,CL00561,Pago de servicios,Banca web,195.42,Exitosa,Miraflores,23.5
+TX013494,2025-12-06,CL00625,Transferencia,App móvil,3290.86,Exitosa,Trujillo,11.3
+TX013594,2025-12-06,CL01316,Retiro,Cajero ATM,641.36,Exitosa,Miraflores,19.4
+TX013623,2025-12-06,CL00221,Retiro,Cajero ATM,1680.93,Exitosa,Lima Centro,80.8
+TX013668,2025-12-06,CL00676,Pago de servicios,Banca web,363.52,Fallida,Miraflores,4.8
+TX014346,2025-12-06,CL02133,Transferencia,App móvil,5286.38,Exitosa,San Isidro,1.3
+TX000337,2025-12-07,CL00828,Transferencia,App móvil,8657.38,Fallida,San Isidro,4.3
+TX000599,2025-12-07,CL02817,Transferencia,Banca web,9313.95,Exitosa,Arequipa,8.4
+TX002234,2025-12-07,CL00644,Retiro,Ventanilla,1036.23,Exitosa,San Isidro,480.5
+TX002265,2025-12-07,CL00419,Transferencia,App móvil,8981.20,Exitosa,Miraflores,14.7
+TX002375,2025-12-07,CL01296,Pago de servicios,App móvil,878.57,Exitosa,Lima Centro,8.6
+TX002394,2025-12-07,CL02828,Pago de servicios,App móvil,700.84,Exitosa,Lima Centro,4.8
+TX002508,2025-12-07,CL02982,Transferencia,App móvil,3881.90,Exitosa,San Isidro,10.6
+TX003208,2025-12-07,CL00485,Transferencia,Banca web,9627.24,Exitosa,San Isidro,23.0
+TX003844,2025-12-07,CL02142,Pago de servicios,Banca web,316.38,Exitosa,Trujillo,14.9
+TX004097,2025-12-07,CL01734,Retiro,Cajero ATM,26.19,Exitosa,Trujillo,73.4
+TX004398,2025-12-07,CL01940,Retiro,Cajero ATM,1144.41,Exitosa,San Isidro,22.6
+TX004422,2025-12-07,CL00606,Pago de servicios,App móvil,436.94,Exitosa,Lima Centro,12.1
+TX005226,2025-12-07,CL01059,Transferencia,Banca web,2318.92,Exitosa,Arequipa,23.7
+TX006330,2025-12-07,CL01687,Retiro,Cajero ATM,146.17,Exitosa,Miraflores,82.2
+TX006636,2025-12-07,CL01749,Depósito,Ventanilla,1855.10,Exitosa,San Isidro,171.4
+TX007126,2025-12-07,CL00898,Transferencia,App móvil,5980.58,Exitosa,Lima Centro,14.9
+TX008055,2025-12-07,CL02927,Pago de servicios,App móvil,844.44,Exitosa,Lima Centro,1.0
+TX008219,2025-12-07,CL02895,Pago de servicios,App móvil,580.90,Exitosa,Miraflores,3.7
+TX008271,2025-12-07,CL02974,Transferencia,Banca web,4780.43,Exitosa,Lima Centro,7.4
+TX008327,2025-12-07,CL01480,Transferencia,Banca web,8114.01,Exitosa,Miraflores,9.0
+TX009029,2025-12-07,CL01779,Depósito,Cajero ATM,7884.71,Exitosa,San Isidro,16.0
+TX009072,2025-12-07,CL01509,Retiro,Ventanilla,1833.83,Exitosa,Arequipa,110.2
+TX009296,2025-12-07,CL02045,Pago de servicios,Banca web,538.92,Exitosa,Lima Centro,10.8
+TX010019,2025-12-07,CL01961,Depósito,Cajero ATM,14228.24,Exitosa,Lima Centro,19.0
+TX010059,2025-12-07,CL01050,Retiro,Cajero ATM,460.23,Exitosa,Arequipa,44.1
+TX010116,2025-12-07,CL01887,Pago de servicios,App móvil,112.46,Exitosa,Lima Centro,1.0
+TX010560,2025-12-07,CL00271,Transferencia,App móvil,3673.69,Exitosa,Arequipa,14.0
+TX010851,2025-12-07,CL02736,Retiro,Cajero ATM,890.63,Exitosa,Miraflores,18.9
+TX010972,2025-12-07,CL00006,Pago de servicios,Banca web,454.75,Exitosa,Lima Centro,19.5
+TX010999,2025-12-07,CL00821,Pago de servicios,App móvil,44.32,Exitosa,Trujillo,14.5
+TX011240,2025-12-07,CL02239,Retiro,Cajero ATM,1315.67,Exitosa,Arequipa,81.5
+TX011500,2025-12-07,CL01444,Pago de servicios,App móvil,300.57,Exitosa,San Isidro,3.8
+TX012168,2025-12-07,CL02720,Transferencia,Banca web,2291.17,Exitosa,San Isidro,4.7
+TX012598,2025-12-07,CL00376,Pago de servicios,Banca web,207.35,Exitosa,Arequipa,6.2
+TX012860,2025-12-07,CL00996,Retiro,Ventanilla,1337.17,Exitosa,San Isidro,465.1
+TX013236,2025-12-07,CL01764,Transferencia,App móvil,9056.74,Exitosa,Lima Centro,2.7
+TX014025,2025-12-07,CL01415,Transferencia,Banca web,7995.47,Exitosa,Miraflores,19.8
+TX014415,2025-12-07,CL01052,Transferencia,App móvil,5598.01,Exitosa,San Isidro,10.1
+TX014722,2025-12-07,CL00606,Pago de servicios,App móvil,181.74,Exitosa,Lima Centro,10.9
+TX000039,2025-12-08,CL02038,Transferencia,App móvil,9215.69,Exitosa,Miraflores,8.5
+TX000205,2025-12-08,CL01020,Retiro,Ventanilla,1681.69,Exitosa,Lima Centro,182.4
+TX000722,2025-12-08,CL02441,Transferencia,App móvil,3796.01,Exitosa,Arequipa,5.6
+TX001068,2025-12-08,CL02972,Transferencia,App móvil,7790.21,Exitosa,Miraflores,12.3
+TX001902,2025-12-08,CL01447,Transferencia,Banca web,4510.34,Exitosa,San Isidro,14.8
+TX002356,2025-12-08,CL02065,Retiro,Cajero ATM,540.68,Exitosa,Lima Centro,50.1
+TX003469,2025-12-08,CL01818,Transferencia,App móvil,9656.10,Exitosa,Miraflores,6.5
+TX003483,2025-12-08,CL01395,Pago de servicios,Banca web,463.59,Exitosa,Arequipa,24.4
+TX004279,2025-12-08,CL02352,Pago de servicios,App móvil,25.60,Exitosa,Lima Centro,13.8
+TX004601,2025-12-08,CL02830,Transferencia,Banca web,2367.61,Exitosa,Arequipa,13.8
+TX004814,2025-12-08,CL02819,Transferencia,Banca web,6222.25,Exitosa,San Isidro,15.3
+TX005228,2025-12-08,CL01390,Transferencia,App móvil,3869.53,Exitosa,San Isidro,12.0
+TX005594,2025-12-08,CL00056,Transferencia,App móvil,1039.83,Exitosa,Lima Centro,4.5
+TX005753,2025-12-08,CL02102,Transferencia,Banca web,1976.21,Exitosa,Miraflores,9.1
+TX006070,2025-12-08,CL00284,Pago de servicios,Banca web,650.46,Exitosa,Lima Centro,14.2
+TX006122,2025-12-08,CL02632,Retiro,Cajero ATM,792.69,Exitosa,Lima Centro,85.7
+TX006667,2025-12-08,CL01076,Retiro,Cajero ATM,499.11,Exitosa,Miraflores,69.0
+TX006912,2025-12-08,CL01109,Depósito,Cajero ATM,13506.76,Exitosa,Arequipa,31.5
+TX007483,2025-12-08,CL02174,Retiro,Cajero ATM,335.94,Exitosa,Trujillo,24.5
+TX007726,2025-12-08,CL02884,Depósito,Cajero ATM,75.64,Exitosa,San Isidro,38.0
+TX008458,2025-12-08,CL02744,Retiro,Cajero ATM,1465.09,Exitosa,Trujillo,29.1
+TX008565,2025-12-08,CL01067,Transferencia,App móvil,8945.14,Exitosa,Miraflores,10.2
+TX008742,2025-12-08,CL01448,Pago de servicios,App móvil,525.94,Exitosa,Arequipa,2.3
+TX008743,2025-12-08,CL00738,Transferencia,App móvil,749.37,Exitosa,Trujillo,8.6
+TX008798,2025-12-08,CL00716,Transferencia,App móvil,6947.43,Exitosa,Arequipa,14.7
+TX009625,2025-12-08,CL02252,Transferencia,App móvil,8101.27,Exitosa,Trujillo,5.4
+TX009764,2025-12-08,CL00272,Transferencia,Banca web,1378.94,Fallida,San Isidro,15.1
+TX009944,2025-12-08,CL02792,Retiro,Cajero ATM,1683.85,Exitosa,Miraflores,27.8
+TX011860,2025-12-08,CL02549,Transferencia,App móvil,278.49,Exitosa,Miraflores,2.2
+TX012416,2025-12-08,CL02309,Pago de servicios,App móvil,859.08,Exitosa,Lima Centro,2.4
+TX012422,2025-12-08,CL01628,Pago de servicios,App móvil,686.47,Exitosa,Trujillo,5.1
+TX012686,2025-12-08,CL02919,Transferencia,App móvil,8878.20,Exitosa,Lima Centro,12.7
+TX014079,2025-12-08,CL00447,Transferencia,App móvil,3379.76,Exitosa,Miraflores,5.2
+TX014192,2025-12-08,CL02757,Transferencia,Banca web,3997.20,Exitosa,San Isidro,17.9
+TX014310,2025-12-08,CL01240,Transferencia,App móvil,6631.13,Exitosa,Miraflores,5.8
+TX014751,2025-12-08,CL00484,Retiro,Cajero ATM,1537.11,Exitosa,Arequipa,71.2
+TX014974,2025-12-08,CL01906,Retiro,Cajero ATM,1299.82,Exitosa,Lima Centro,61.6
+TX000181,2025-12-09,CL01214,Pago de servicios,Banca web,52.65,Exitosa,Lima Centro,2.8
+TX000277,2025-12-09,CL00791,Depósito,Ventanilla,5874.41,Exitosa,Lima Centro,213.1
+TX001209,2025-12-09,CL01194,Transferencia,App móvil,8798.59,Exitosa,San Isidro,3.4
+TX001657,2025-12-09,CL00401,Retiro,Cajero ATM,532.08,Exitosa,Miraflores,54.5
+TX002533,2025-12-09,CL02217,Pago de servicios,App móvil,54.04,Exitosa,San Isidro,6.6
+TX002651,2025-12-09,CL01040,Transferencia,App móvil,5343.50,Exitosa,Miraflores,1.8
+TX002768,2025-12-09,CL02987,Retiro,Cajero ATM,361.46,Exitosa,Lima Centro,62.1
+TX002806,2025-12-09,CL01051,Transferencia,Banca web,1566.54,Exitosa,San Isidro,4.3
+TX003099,2025-12-09,CL00557,Transferencia,App móvil,6106.44,Exitosa,Miraflores,12.5
+TX004905,2025-12-09,CL01565,Transferencia,App móvil,699.09,Exitosa,Trujillo,6.5
+TX005072,2025-12-09,CL00960,Transferencia,App móvil,3834.36,Exitosa,Arequipa,6.4
+TX005273,2025-12-09,CL01186,Transferencia,Banca web,6155.52,Exitosa,San Isidro,23.8
+TX005687,2025-12-09,CL02560,Transferencia,App móvil,5246.93,Exitosa,San Isidro,10.4
+TX005762,2025-12-09,CL01031,Transferencia,App móvil,4209.81,Exitosa,Lima Centro,9.5
+TX005879,2025-12-09,CL01744,Retiro,Ventanilla,1851.45,Exitosa,Lima Centro,551.2
+TX006068,2025-12-09,CL02759,Transferencia,Banca web,4317.83,Exitosa,San Isidro,24.0
+TX006413,2025-12-09,CL02712,Pago de servicios,App móvil,547.23,Exitosa,Arequipa,12.7
+TX006727,2025-12-09,CL00161,Transferencia,Banca web,9632.99,Exitosa,San Isidro,12.6
+TX006871,2025-12-09,CL01135,Transferencia,App móvil,3089.30,Exitosa,Lima Centro,4.2
+TX007116,2025-12-09,CL00679,Pago de servicios,App móvil,888.68,Exitosa,Miraflores,9.8
+TX007323,2025-12-09,CL01986,Pago de servicios,Banca web,438.36,Exitosa,Miraflores,16.2
+TX008035,2025-12-09,CL02770,Retiro,Cajero ATM,1999.23,Exitosa,Arequipa,19.9
+TX008342,2025-12-09,CL02501,Transferencia,Banca web,4730.36,Exitosa,Trujillo,9.6
+TX008613,2025-12-09,CL01300,Pago de servicios,Banca web,91.84,Exitosa,Trujillo,14.3
+TX008630,2025-12-09,CL00781,Retiro,Cajero ATM,1483.56,Exitosa,Lima Centro,61.3
+TX008853,2025-12-09,CL02612,Pago de servicios,Banca web,421.30,Exitosa,Lima Centro,18.1
+TX008929,2025-12-09,CL01767,Transferencia,App móvil,8516.51,Exitosa,Trujillo,10.5
+TX009565,2025-12-09,CL01275,Transferencia,App móvil,7573.25,Exitosa,Miraflores,5.6
+TX010033,2025-12-09,CL00257,Retiro,Ventanilla,1025.02,Exitosa,Arequipa,178.5
+TX010824,2025-12-09,CL00510,Depósito,Ventanilla,6288.23,Exitosa,Lima Centro,190.8
+TX010877,2025-12-09,CL02659,Depósito,Ventanilla,4446.00,Exitosa,Lima Centro,117.1
+TX011042,2025-12-09,CL01722,Transferencia,App móvil,2744.93,Exitosa,Lima Centro,3.5
+TX011082,2025-12-09,CL01487,Transferencia,App móvil,4179.15,Exitosa,Arequipa,2.1
+TX011266,2025-12-09,CL01201,Retiro,Cajero ATM,1018.89,Exitosa,Miraflores,59.1
+TX011525,2025-12-09,CL01862,Transferencia,App móvil,6653.27,Exitosa,Arequipa,9.4
+TX012138,2025-12-09,CL00977,Transferencia,Banca web,2405.75,Exitosa,Lima Centro,23.4
+TX012643,2025-12-09,CL02919,Retiro,Cajero ATM,1610.63,Exitosa,Lima Centro,37.1
+TX012738,2025-12-09,CL00909,Depósito,Ventanilla,13287.37,Exitosa,Lima Centro,291.7
+TX012922,2025-12-09,CL02573,Pago de servicios,Banca web,718.34,Exitosa,Arequipa,19.2
+TX013045,2025-12-09,CL01768,Transferencia,Banca web,1426.26,Exitosa,Lima Centro,17.0
+TX013765,2025-12-09,CL02278,Transferencia,App móvil,6347.23,Fallida,Lima Centro,4.9
+TX014268,2025-12-09,CL01860,Pago de servicios,App móvil,518.04,Fallida,San Isidro,14.0
+TX014321,2025-12-09,CL01353,Pago de servicios,Banca web,106.62,Exitosa,San Isidro,18.5
+TX014424,2025-12-09,CL02397,Retiro,Cajero ATM,1738.91,Exitosa,Lima Centro,39.6
+TX014542,2025-12-09,CL00691,Transferencia,Banca web,498.59,Exitosa,Lima Centro,17.1
+TX014861,2025-12-09,CL01113,Retiro,Cajero ATM,461.44,Exitosa,Arequipa,76.4
+TX014884,2025-12-09,CL02275,Transferencia,App móvil,8343.95,Exitosa,Lima Centro,4.7
+TX000175,2025-12-10,CL00244,Transferencia,App móvil,9349.71,Exitosa,Arequipa,9.9
+TX000357,2025-12-10,CL02925,Retiro,Cajero ATM,298.28,Exitosa,Lima Centro,53.8
+TX000768,2025-12-10,CL01028,Retiro,Cajero ATM,887.22,Exitosa,San Isidro,81.6
+TX001687,2025-12-10,CL00739,Retiro,Ventanilla,659.35,Exitosa,Lima Centro,570.0
+TX001793,2025-12-10,CL00330,Pago de servicios,Banca web,690.93,Exitosa,San Isidro,16.3
+TX002692,2025-12-10,CL01400,Transferencia,App móvil,7345.99,Exitosa,Lima Centro,10.3
+TX003074,2025-12-10,CL00640,Depósito,Ventanilla,9755.48,Exitosa,San Isidro,95.4
+TX003868,2025-12-10,CL01079,Transferencia,App móvil,6245.32,Exitosa,San Isidro,12.4
+TX004311,2025-12-10,CL00258,Transferencia,App móvil,6902.50,Exitosa,Miraflores,1.2
+TX004339,2025-12-10,CL01609,Transferencia,App móvil,8669.70,Exitosa,San Isidro,13.9
+TX005423,2025-12-10,CL02132,Depósito,Cajero ATM,13679.25,Exitosa,San Isidro,78.9
+TX005980,2025-12-10,CL02809,Pago de servicios,App móvil,208.93,Exitosa,Trujillo,9.3
+TX006864,2025-12-10,CL02634,Retiro,Cajero ATM,1381.16,Exitosa,Lima Centro,43.2
+TX007805,2025-12-10,CL00076,Transferencia,Banca web,7924.21,Exitosa,San Isidro,15.9
+TX008094,2025-12-10,CL02344,Pago de servicios,App móvil,520.43,Exitosa,Lima Centro,9.3
+TX008235,2025-12-10,CL02359,Retiro,Cajero ATM,1293.05,Exitosa,Miraflores,21.3
+TX009066,2025-12-10,CL00080,Pago de servicios,App móvil,450.25,Exitosa,San Isidro,8.4
+TX009907,2025-12-10,CL01642,Retiro,Ventanilla,555.75,Exitosa,Trujillo,446.9
+TX009914,2025-12-10,CL01440,Pago de servicios,Banca web,65.75,Exitosa,Trujillo,13.1
+TX010050,2025-12-10,CL01518,Transferencia,Banca web,1328.43,Exitosa,San Isidro,24.3
+TX010384,2025-12-10,CL00133,Pago de servicios,Banca web,535.57,Exitosa,Arequipa,8.6
+TX010509,2025-12-10,CL02002,Pago de servicios,App móvil,888.36,Exitosa,San Isidro,1.2
+TX010866,2025-12-10,CL02397,Transferencia,App móvil,5635.51,Exitosa,Miraflores,12.4
+TX011742,2025-12-10,CL01186,Pago de servicios,App móvil,763.20,Exitosa,Trujillo,13.9
+TX011864,2025-12-10,CL00191,Transferencia,Banca web,3881.40,Exitosa,Lima Centro,3.9
+TX011926,2025-12-10,CL01669,Pago de servicios,App móvil,261.27,Exitosa,Lima Centro,13.1
+TX012014,2025-12-10,CL01334,Retiro,Ventanilla,1886.34,Exitosa,San Isidro,114.2
+TX012035,2025-12-10,CL02415,Transferencia,App móvil,3262.37,Exitosa,Arequipa,2.1
+TX012059,2025-12-10,CL01258,Transferencia,App móvil,8286.62,Exitosa,Lima Centro,2.1
+TX012151,2025-12-10,CL02339,Depósito,Cajero ATM,14910.39,Exitosa,Arequipa,58.3
+TX012183,2025-12-10,CL02638,Pago de servicios,App móvil,113.85,Exitosa,Miraflores,12.6
+TX013227,2025-12-10,CL01940,Depósito,Cajero ATM,8897.45,Exitosa,Arequipa,75.7
+TX013294,2025-12-10,CL02699,Transferencia,App móvil,3279.24,Exitosa,San Isidro,9.5
+TX013735,2025-12-10,CL02691,Transferencia,Banca web,3057.90,Exitosa,Trujillo,18.2
+TX014333,2025-12-10,CL00972,Pago de servicios,App móvil,854.56,Exitosa,Lima Centro,13.7
+TX014581,2025-12-10,CL01423,Pago de servicios,App móvil,376.62,Exitosa,Lima Centro,2.4
+TX014978,2025-12-10,CL01109,Retiro,Cajero ATM,74.65,Exitosa,Lima Centro,44.2
+TX000048,2025-12-11,CL00066,Pago de servicios,Banca web,450.46,Exitosa,Trujillo,3.6
+TX001095,2025-12-11,CL01305,Transferencia,App móvil,5543.45,Exitosa,Lima Centro,4.4
+TX001180,2025-12-11,CL02468,Depósito,Ventanilla,10201.50,Exitosa,Arequipa,146.5
+TX001220,2025-12-11,CL02853,Pago de servicios,Banca web,198.23,Exitosa,Lima Centro,12.8
+TX001533,2025-12-11,CL00870,Retiro,Ventanilla,1293.26,Exitosa,Arequipa,245.8
+TX001622,2025-12-11,CL02071,Transferencia,App móvil,4710.47,Exitosa,Miraflores,12.6
+TX002192,2025-12-11,CL02670,Retiro,Cajero ATM,276.04,Exitosa,San Isidro,49.3
+TX002251,2025-12-11,CL02671,Pago de servicios,App móvil,130.36,Exitosa,Lima Centro,4.6
+TX002641,2025-12-11,CL01868,Retiro,Ventanilla,925.66,Exitosa,Lima Centro,83.6
+TX003537,2025-12-11,CL00719,Retiro,Cajero ATM,1923.69,Exitosa,San Isidro,34.9
+TX004135,2025-12-11,CL02182,Retiro,Cajero ATM,1472.45,Exitosa,Miraflores,25.9
+TX004665,2025-12-11,CL00539,Transferencia,App móvil,8533.80,Exitosa,San Isidro,8.7
+TX004703,2025-12-11,CL01120,Pago de servicios,Banca web,363.94,Exitosa,Miraflores,10.8
+TX004829,2025-12-11,CL00565,Transferencia,App móvil,1630.87,Exitosa,San Isidro,7.2
+TX005363,2025-12-11,CL01190,Retiro,Ventanilla,1011.25,Exitosa,Miraflores,499.8
+TX005394,2025-12-11,CL02318,Pago de servicios,Banca web,703.33,Exitosa,Lima Centro,20.8
+TX006007,2025-12-11,CL00729,Pago de servicios,App móvil,134.90,Exitosa,Miraflores,1.9
+TX006092,2025-12-11,CL00392,Pago de servicios,Banca web,182.41,Exitosa,San Isidro,4.7
+TX006927,2025-12-11,CL01419,Pago de servicios,App móvil,386.85,Exitosa,Lima Centro,12.5
+TX007466,2025-12-11,CL00516,Transferencia,App móvil,9120.18,Exitosa,Lima Centro,1.6
+TX007625,2025-12-11,CL01223,Transferencia,Banca web,9132.78,Exitosa,Lima Centro,8.3
+TX008889,2025-12-11,CL02259,Transferencia,App móvil,5556.35,Exitosa,Lima Centro,3.4
+TX008994,2025-12-11,CL00973,Pago de servicios,App móvil,274.82,Exitosa,Lima Centro,4.6
+TX009549,2025-12-11,CL02914,Transferencia,App móvil,4628.22,Fallida,Miraflores,13.9
+TX010120,2025-12-11,CL01870,Retiro,Cajero ATM,1380.20,Exitosa,San Isidro,40.9
+TX010503,2025-12-11,CL02754,Transferencia,Banca web,5032.02,Exitosa,Lima Centro,12.6
+TX010970,2025-12-11,CL02375,Pago de servicios,App móvil,85.24,Exitosa,Miraflores,10.6
+TX011487,2025-12-11,CL00890,Retiro,Cajero ATM,1022.48,Fallida,Lima Centro,15.1
+TX011510,2025-12-11,CL00447,Depósito,Cajero ATM,3550.44,Exitosa,San Isidro,87.2
+TX011515,2025-12-11,CL02707,Pago de servicios,Banca web,639.99,Exitosa,Lima Centro,23.0
+TX011653,2025-12-11,CL00958,Pago de servicios,Banca web,510.36,Exitosa,Lima Centro,4.9
+TX012854,2025-12-11,CL00192,Pago de servicios,App móvil,850.96,Exitosa,Arequipa,10.0
+TX013202,2025-12-11,CL01767,Transferencia,Banca web,1086.65,Exitosa,San Isidro,8.6
+TX013970,2025-12-11,CL02118,Pago de servicios,App móvil,974.58,Exitosa,Lima Centro,9.3
+TX014782,2025-12-11,CL01856,Depósito,Ventanilla,6961.50,Exitosa,Miraflores,292.7
+TX000412,2025-12-12,CL01193,Pago de servicios,Banca web,833.18,Exitosa,San Isidro,13.7
+TX001108,2025-12-12,CL00900,Retiro,Cajero ATM,760.48,Exitosa,Lima Centro,58.6
+TX001350,2025-12-12,CL00647,Transferencia,App móvil,8533.21,Exitosa,Lima Centro,7.1
+TX001591,2025-12-12,CL00509,Pago de servicios,App móvil,56.74,Exitosa,Lima Centro,10.7
+TX002157,2025-12-12,CL00717,Transferencia,App móvil,4343.97,Exitosa,Trujillo,2.7
+TX002259,2025-12-12,CL00595,Transferencia,App móvil,9864.93,Exitosa,Trujillo,10.0
+TX003149,2025-12-12,CL00433,Pago de servicios,App móvil,631.48,Exitosa,Lima Centro,9.1
+TX003205,2025-12-12,CL02969,Retiro,Cajero ATM,785.59,Exitosa,Lima Centro,20.9
+TX004178,2025-12-12,CL01883,Transferencia,App móvil,1083.26,Exitosa,Trujillo,6.3
+TX004242,2025-12-12,CL00233,Transferencia,Banca web,3994.61,Exitosa,Arequipa,2.7
+TX004586,2025-12-12,CL02011,Depósito,Ventanilla,5141.15,Fallida,Trujillo,245.2
+TX004959,2025-12-12,CL00980,Retiro,Ventanilla,1139.30,Exitosa,Lima Centro,455.6
+TX005529,2025-12-12,CL01932,Retiro,Cajero ATM,1007.20,Exitosa,San Isidro,37.1
+TX005680,2025-12-12,CL02382,Retiro,Cajero ATM,1502.98,Exitosa,Miraflores,62.9
+TX007447,2025-12-12,CL00247,Retiro,Cajero ATM,92.61,Exitosa,Miraflores,79.4
+TX007468,2025-12-12,CL00644,Pago de servicios,App móvil,92.86,Exitosa,Arequipa,2.3
+TX007722,2025-12-12,CL02114,Transferencia,App móvil,1168.62,Exitosa,Miraflores,6.2
+TX007727,2025-12-12,CL00590,Depósito,Cajero ATM,9963.88,Fallida,Trujillo,69.7
+TX007738,2025-12-12,CL02165,Pago de servicios,App móvil,165.50,Exitosa,Lima Centro,9.4
+TX007854,2025-12-12,CL02091,Pago de servicios,App móvil,645.13,Exitosa,San Isidro,6.2
+TX008375,2025-12-12,CL01932,Transferencia,Banca web,7192.94,Exitosa,Arequipa,5.9
+TX008432,2025-12-12,CL01283,Transferencia,App móvil,2055.40,Exitosa,San Isidro,14.1
+TX008897,2025-12-12,CL02073,Transferencia,Banca web,5097.30,Exitosa,Lima Centro,20.1
+TX009256,2025-12-12,CL01575,Pago de servicios,App móvil,911.14,Exitosa,Arequipa,2.3
+TX009295,2025-12-12,CL02268,Pago de servicios,Banca web,123.95,Exitosa,San Isidro,15.2
+TX009382,2025-12-12,CL01620,Pago de servicios,App móvil,219.85,Exitosa,Trujillo,5.6
+TX009606,2025-12-12,CL00984,Pago de servicios,App móvil,912.39,Fallida,Lima Centro,13.7
+TX009678,2025-12-12,CL02036,Retiro,Ventanilla,987.01,Exitosa,Miraflores,533.1
+TX009762,2025-12-12,CL01770,Transferencia,App móvil,9105.99,Exitosa,Lima Centro,7.1
+TX010495,2025-12-12,CL02838,Depósito,Cajero ATM,11816.63,Exitosa,San Isidro,71.0
+TX010963,2025-12-12,CL00840,Pago de servicios,Banca web,223.51,Exitosa,Miraflores,23.3
+TX011066,2025-12-12,CL00131,Depósito,Cajero ATM,11368.26,Exitosa,Arequipa,65.7
+TX011624,2025-12-12,CL00889,Depósito,Cajero ATM,4137.36,Exitosa,San Isidro,16.0
+TX012129,2025-12-12,CL02324,Pago de servicios,App móvil,482.68,Exitosa,San Isidro,14.8
+TX012435,2025-12-12,CL02562,Transferencia,App móvil,88.96,Exitosa,Lima Centro,8.2
+TX012626,2025-12-12,CL01717,Retiro,Cajero ATM,897.84,Exitosa,Miraflores,45.1
+TX012637,2025-12-12,CL00251,Retiro,Cajero ATM,409.86,Exitosa,San Isidro,52.8
+TX012664,2025-12-12,CL00212,Retiro,Ventanilla,463.31,Exitosa,Lima Centro,546.7
+TX012871,2025-12-12,CL00670,Pago de servicios,Banca web,279.74,Exitosa,Trujillo,17.2
+TX012983,2025-12-12,CL00993,Pago de servicios,Banca web,154.48,Exitosa,Lima Centro,3.2
+TX013470,2025-12-12,CL01150,Transferencia,App móvil,5846.10,Exitosa,San Isidro,10.2
+TX013497,2025-12-12,CL02076,Transferencia,App móvil,1462.88,Exitosa,Lima Centro,12.0
+TX013676,2025-12-12,CL00048,Pago de servicios,App móvil,669.17,Exitosa,San Isidro,3.5
+TX013977,2025-12-12,CL00788,Transferencia,App móvil,4235.80,Exitosa,San Isidro,5.8
+TX014271,2025-12-12,CL00945,Pago de servicios,Banca web,864.46,Exitosa,Lima Centro,15.3
+TX014623,2025-12-12,CL00084,Depósito,Cajero ATM,6415.33,Exitosa,Trujillo,78.3
+TX014927,2025-12-12,CL02436,Transferencia,Banca web,3771.17,Exitosa,Lima Centro,2.8
+TX000713,2025-12-13,CL02572,Pago de servicios,Banca web,517.32,Exitosa,Miraflores,23.0
+TX001212,2025-12-13,CL01114,Pago de servicios,App móvil,315.37,Exitosa,San Isidro,13.3
+TX001990,2025-12-13,CL02663,Transferencia,Banca web,6244.58,Exitosa,Trujillo,19.9
+TX002341,2025-12-13,CL02396,Retiro,Cajero ATM,646.89,Exitosa,Lima Centro,19.1
+TX002407,2025-12-13,CL00640,Pago de servicios,App móvil,663.26,Exitosa,Trujillo,14.2
+TX002691,2025-12-13,CL02610,Pago de servicios,App móvil,820.71,Fallida,Lima Centro,1.5
+TX003076,2025-12-13,CL00114,Transferencia,Banca web,9467.58,Fallida,San Isidro,13.8
+TX003464,2025-12-13,CL01283,Pago de servicios,Banca web,514.89,Exitosa,San Isidro,9.9
+TX003511,2025-12-13,CL00444,Retiro,Ventanilla,1426.11,Exitosa,Trujillo,91.5
+TX003586,2025-12-13,CL01561,Depósito,Cajero ATM,12069.89,Exitosa,Arequipa,32.4
+TX003757,2025-12-13,CL01372,Pago de servicios,Banca web,949.53,Exitosa,San Isidro,6.9
+TX003901,2025-12-13,CL01968,Retiro,Ventanilla,565.17,Exitosa,Miraflores,70.9
+TX003951,2025-12-13,CL01965,Transferencia,App móvil,9658.06,Exitosa,San Isidro,7.6
+TX004057,2025-12-13,CL02999,Transferencia,App móvil,6441.53,Exitosa,Lima Centro,14.0
+TX004258,2025-12-13,CL00532,Transferencia,Banca web,8432.02,Exitosa,San Isidro,16.6
+TX004515,2025-12-13,CL00186,Transferencia,App móvil,8699.92,Exitosa,Trujillo,14.7
+TX006825,2025-12-13,CL00595,Pago de servicios,Banca web,992.63,Exitosa,Miraflores,10.0
+TX008357,2025-12-13,CL00434,Depósito,Ventanilla,3562.23,Exitosa,San Isidro,325.1
+TX009130,2025-12-13,CL02633,Pago de servicios,Banca web,814.20,Exitosa,Miraflores,24.5
+TX009183,2025-12-13,CL02993,Transferencia,App móvil,2195.38,Exitosa,Arequipa,5.8
+TX009383,2025-12-13,CL02771,Transferencia,Banca web,4387.18,Exitosa,Trujillo,18.0
+TX009802,2025-12-13,CL01418,Transferencia,Banca web,3073.57,Exitosa,San Isidro,15.5
+TX009940,2025-12-13,CL02719,Transferencia,App móvil,4529.02,Exitosa,Arequipa,5.6
+TX010317,2025-12-13,CL00339,Transferencia,App móvil,386.96,Exitosa,San Isidro,5.4
+TX010686,2025-12-13,CL00757,Retiro,Cajero ATM,899.17,Exitosa,Arequipa,45.5
+TX012044,2025-12-13,CL01331,Transferencia,Banca web,7442.39,Exitosa,Miraflores,15.9
+TX012153,2025-12-13,CL00297,Retiro,Cajero ATM,1232.15,Exitosa,Lima Centro,26.1
+TX012230,2025-12-13,CL02432,Depósito,Cajero ATM,10076.87,Fallida,San Isidro,61.3
+TX012499,2025-12-13,CL00050,Pago de servicios,App móvil,518.68,Exitosa,San Isidro,12.1
+TX012882,2025-12-13,CL02540,Transferencia,App móvil,9896.20,Exitosa,Trujillo,14.9
+TX013908,2025-12-13,CL02705,Transferencia,Banca web,8461.76,Exitosa,Arequipa,14.0
+TX013972,2025-12-13,CL02124,Transferencia,App móvil,6339.30,Exitosa,Arequipa,2.8
+TX014336,2025-12-13,CL02344,Retiro,Cajero ATM,1238.48,Exitosa,Miraflores,77.4
+TX000100,2025-12-14,CL00299,Pago de servicios,App móvil,284.40,Exitosa,Miraflores,7.7
+TX000271,2025-12-14,CL00862,Pago de servicios,App móvil,297.27,Exitosa,Miraflores,7.3
+TX000414,2025-12-14,CL01105,Pago de servicios,Banca web,924.08,Exitosa,Trujillo,7.0
+TX001100,2025-12-14,CL00345,Transferencia,App móvil,2859.49,Exitosa,Arequipa,5.4
+TX001904,2025-12-14,CL02138,Pago de servicios,Banca web,72.65,Exitosa,Lima Centro,4.6
+TX002410,2025-12-14,CL01302,Pago de servicios,App móvil,145.26,Exitosa,San Isidro,8.5
+TX002432,2025-12-14,CL00594,Transferencia,App móvil,2860.47,Exitosa,Trujillo,13.3
+TX003309,2025-12-14,CL02682,Transferencia,App móvil,6387.40,Exitosa,San Isidro,8.1
+TX003619,2025-12-14,CL00399,Pago de servicios,App móvil,64.55,Exitosa,San Isidro,6.4
+TX005663,2025-12-14,CL00610,Transferencia,App móvil,3536.78,Exitosa,San Isidro,2.1
+TX005860,2025-12-14,CL01817,Transferencia,App móvil,2845.60,Exitosa,Miraflores,7.5
+TX006816,2025-12-14,CL02569,Depósito,Ventanilla,11906.39,Exitosa,Lima Centro,100.3
+TX007489,2025-12-14,CL02720,Pago de servicios,Banca web,74.02,Exitosa,Miraflores,12.5
+TX007500,2025-12-14,CL01390,Transferencia,App móvil,4858.86,Exitosa,Lima Centro,2.0
+TX007522,2025-12-14,CL01828,Pago de servicios,Banca web,121.33,Fallida,Miraflores,9.4
+TX008900,2025-12-14,CL02225,Pago de servicios,App móvil,228.07,Exitosa,Miraflores,11.0
+TX009556,2025-12-14,CL00583,Transferencia,Banca web,9405.43,Exitosa,Miraflores,8.3
+TX009765,2025-12-14,CL02255,Depósito,Ventanilla,5981.95,Exitosa,San Isidro,64.2
+TX010065,2025-12-14,CL01707,Pago de servicios,App móvil,676.98,Exitosa,Arequipa,5.0
+TX010586,2025-12-14,CL01757,Pago de servicios,Banca web,223.95,Exitosa,Arequipa,14.7
+TX010590,2025-12-14,CL02244,Retiro,Ventanilla,989.35,Exitosa,San Isidro,359.3
+TX010762,2025-12-14,CL00083,Pago de servicios,App móvil,890.74,Exitosa,Trujillo,1.6
+TX010896,2025-12-14,CL01293,Transferencia,App móvil,7187.35,Exitosa,Miraflores,14.0
+TX011247,2025-12-14,CL00853,Pago de servicios,Banca web,46.07,Exitosa,Lima Centro,9.2
+TX011512,2025-12-14,CL00500,Transferencia,Banca web,3647.28,Exitosa,Lima Centro,15.8
+TX012256,2025-12-14,CL01960,Retiro,Cajero ATM,1546.04,Exitosa,Arequipa,70.3
+TX012324,2025-12-14,CL01675,Retiro,Cajero ATM,1236.14,Exitosa,Lima Centro,27.3
+TX013142,2025-12-14,CL02545,Pago de servicios,Banca web,376.82,Exitosa,Lima Centro,12.4
+TX013263,2025-12-14,CL02592,Transferencia,Banca web,9298.83,Exitosa,Lima Centro,16.9
+TX013511,2025-12-14,CL00278,Retiro,Cajero ATM,1623.35,Exitosa,Miraflores,31.7
+TX014205,2025-12-14,CL01394,Depósito,Cajero ATM,4601.23,Exitosa,San Isidro,87.7
+TX014279,2025-12-14,CL02059,Pago de servicios,App móvil,535.27,Exitosa,Miraflores,15.0
+TX014354,2025-12-14,CL00866,Retiro,Cajero ATM,1349.87,Exitosa,Lima Centro,90.0
+TX014359,2025-12-14,CL02707,Retiro,Cajero ATM,1786.91,Exitosa,Miraflores,73.6
+TX000479,2025-12-15,CL00878,Pago de servicios,App móvil,536.69,Exitosa,San Isidro,14.6
+TX000833,2025-12-15,CL01155,Retiro,Cajero ATM,1580.36,Exitosa,San Isidro,50.5
+TX001799,2025-12-15,CL01430,Depósito,Ventanilla,9647.77,Exitosa,Trujillo,135.4
+TX001958,2025-12-15,CL02966,Transferencia,Banca web,5274.59,Exitosa,San Isidro,14.7
+TX002634,2025-12-15,CL00579,Retiro,Ventanilla,1200.81,Exitosa,Arequipa,351.0
+TX002872,2025-12-15,CL01709,Pago de servicios,App móvil,685.84,Exitosa,Lima Centro,8.5
+TX003257,2025-12-15,CL02399,Pago de servicios,Banca web,960.81,Fallida,Lima Centro,5.0
+TX003859,2025-12-15,CL00777,Pago de servicios,App móvil,634.37,Exitosa,San Isidro,7.9
+TX004244,2025-12-15,CL01898,Transferencia,App móvil,3515.48,Exitosa,Lima Centro,5.8
+TX004878,2025-12-15,CL02346,Retiro,Cajero ATM,542.20,Exitosa,Arequipa,56.7
+TX004934,2025-12-15,CL01363,Pago de servicios,App móvil,623.02,Exitosa,Trujillo,9.8
+TX005162,2025-12-15,CL00798,Depósito,Cajero ATM,414.54,Exitosa,San Isidro,35.3
+TX005322,2025-12-15,CL00633,Transferencia,App móvil,9176.12,Exitosa,Miraflores,12.5
+TX006243,2025-12-15,CL01148,Transferencia,App móvil,5513.81,Exitosa,Lima Centro,5.6
+TX006885,2025-12-15,CL02763,Pago de servicios,App móvil,279.41,Exitosa,Lima Centro,1.6
+TX007641,2025-12-15,CL02003,Pago de servicios,App móvil,421.04,Exitosa,San Isidro,7.0
+TX007735,2025-12-15,CL01141,Pago de servicios,Banca web,186.69,Exitosa,Miraflores,16.6
+TX007856,2025-12-15,CL02513,Retiro,Cajero ATM,1686.16,Exitosa,Lima Centro,75.9
+TX008021,2025-12-15,CL01518,Depósito,Cajero ATM,11993.92,Exitosa,Arequipa,70.4
+TX008340,2025-12-15,CL00147,Pago de servicios,App móvil,710.45,Exitosa,Arequipa,14.8
+TX008399,2025-12-15,CL01425,Pago de servicios,App móvil,778.51,Exitosa,Lima Centro,8.2
+TX008573,2025-12-15,CL00579,Transferencia,Banca web,7013.20,Exitosa,Lima Centro,22.4
+TX008800,2025-12-15,CL01759,Transferencia,App móvil,786.57,Exitosa,Lima Centro,5.6
+TX009242,2025-12-15,CL02468,Pago de servicios,App móvil,481.05,Exitosa,Lima Centro,3.1
+TX009286,2025-12-15,CL01365,Pago de servicios,Banca web,756.44,Exitosa,Lima Centro,4.8
+TX009493,2025-12-15,CL01160,Transferencia,Banca web,9678.41,Exitosa,San Isidro,4.4
+TX010037,2025-12-15,CL00945,Transferencia,App móvil,1829.08,Exitosa,Trujillo,3.4
+TX010104,2025-12-15,CL02079,Transferencia,Banca web,9112.10,Exitosa,Arequipa,15.9
+TX010813,2025-12-15,CL01130,Retiro,Cajero ATM,309.08,Exitosa,Lima Centro,77.5
+TX010887,2025-12-15,CL02036,Retiro,Ventanilla,474.09,Exitosa,Trujillo,109.7
+TX011243,2025-12-15,CL00118,Pago de servicios,App móvil,454.65,Exitosa,San Isidro,14.0
+TX011306,2025-12-15,CL01637,Transferencia,App móvil,3701.88,Exitosa,Lima Centro,1.7
+TX011546,2025-12-15,CL02770,Retiro,Ventanilla,918.61,Exitosa,Arequipa,67.4
+TX011641,2025-12-15,CL01020,Transferencia,Banca web,2221.58,Exitosa,San Isidro,24.5
+TX012595,2025-12-15,CL01710,Transferencia,Banca web,7184.18,Exitosa,Arequipa,3.9
+TX012903,2025-12-15,CL02094,Transferencia,App móvil,1522.87,Exitosa,Trujillo,5.1
+TX013209,2025-12-15,CL00661,Retiro,Cajero ATM,1337.97,Exitosa,Miraflores,61.0
+TX013267,2025-12-15,CL02787,Depósito,Ventanilla,13245.03,Exitosa,Miraflores,353.0
+TX013425,2025-12-15,CL01739,Pago de servicios,App móvil,60.63,Exitosa,Lima Centro,14.2
+TX013561,2025-12-15,CL02826,Depósito,Cajero ATM,4328.66,Exitosa,Lima Centro,53.8
+TX013895,2025-12-15,CL00381,Pago de servicios,App móvil,811.99,Exitosa,San Isidro,8.1
+TX014374,2025-12-15,CL02051,Pago de servicios,App móvil,862.48,Exitosa,Lima Centro,4.9
+TX014500,2025-12-15,CL00310,Transferencia,Banca web,8770.13,Exitosa,Miraflores,18.1
+TX014609,2025-12-15,CL02172,Transferencia,App móvil,4093.07,Exitosa,Miraflores,6.6
+TX014775,2025-12-15,CL02694,Retiro,Ventanilla,875.27,Exitosa,Trujillo,527.6
+TX014786,2025-12-15,CL02072,Transferencia,Banca web,7661.16,Exitosa,Arequipa,21.4
+TX000525,2025-12-16,CL00835,Pago de servicios,Banca web,373.07,Exitosa,Lima Centro,10.7
+TX000636,2025-12-16,CL02675,Pago de servicios,Banca web,123.77,Exitosa,Trujillo,21.8
+TX000675,2025-12-16,CL02806,Pago de servicios,App móvil,737.84,Exitosa,Lima Centro,4.5
+TX000831,2025-12-16,CL01413,Transferencia,App móvil,274.89,Exitosa,Lima Centro,13.6
+TX001980,2025-12-16,CL02254,Pago de servicios,App móvil,749.37,Exitosa,Miraflores,6.4
+TX002136,2025-12-16,CL02186,Depósito,Ventanilla,9498.84,Exitosa,Arequipa,96.0
+TX002428,2025-12-16,CL02782,Pago de servicios,Banca web,533.79,Exitosa,Lima Centro,3.9
+TX002627,2025-12-16,CL01844,Retiro,Ventanilla,995.88,Exitosa,Lima Centro,460.6
+TX002955,2025-12-16,CL00738,Pago de servicios,App móvil,740.91,Exitosa,Miraflores,10.3
+TX003846,2025-12-16,CL01203,Pago de servicios,Banca web,205.65,Exitosa,San Isidro,20.5
+TX005077,2025-12-16,CL00812,Transferencia,Banca web,5658.64,Exitosa,Miraflores,14.8
+TX005174,2025-12-16,CL02963,Pago de servicios,Banca web,942.43,Exitosa,Lima Centro,20.8
+TX006785,2025-12-16,CL02734,Transferencia,App móvil,399.27,Fallida,Lima Centro,5.9
+TX007002,2025-12-16,CL02192,Depósito,Ventanilla,14944.17,Fallida,Lima Centro,483.3
+TX007716,2025-12-16,CL01379,Retiro,Ventanilla,1643.96,Exitosa,Lima Centro,460.5
+TX007922,2025-12-16,CL02564,Pago de servicios,Banca web,616.56,Exitosa,San Isidro,3.9
+TX008084,2025-12-16,CL02361,Pago de servicios,App móvil,137.35,Exitosa,Lima Centro,4.0
+TX008416,2025-12-16,CL01542,Pago de servicios,Banca web,643.76,Exitosa,Miraflores,3.2
+TX009170,2025-12-16,CL01098,Transferencia,App móvil,8276.12,Exitosa,Trujillo,5.3
+TX009535,2025-12-16,CL01576,Retiro,Cajero ATM,424.32,Exitosa,Lima Centro,26.8
+TX010074,2025-12-16,CL02506,Pago de servicios,Banca web,312.22,Fallida,Lima Centro,11.9
+TX010132,2025-12-16,CL00046,Transferencia,App móvil,8042.34,Exitosa,Trujillo,13.7
+TX010187,2025-12-16,CL02750,Transferencia,App móvil,7601.62,Exitosa,San Isidro,13.0
+TX010694,2025-12-16,CL02834,Transferencia,App móvil,5733.21,Exitosa,Lima Centro,1.2
+TX010882,2025-12-16,CL00282,Pago de servicios,Banca web,649.61,Exitosa,Lima Centro,11.4
+TX010927,2025-12-16,CL01434,Pago de servicios,App móvil,30.85,Exitosa,San Isidro,8.9
+TX011532,2025-12-16,CL01118,Pago de servicios,App móvil,393.08,Exitosa,San Isidro,6.1
+TX011716,2025-12-16,CL00334,Retiro,Ventanilla,275.83,Exitosa,Lima Centro,530.6
+TX011758,2025-12-16,CL02341,Transferencia,App móvil,638.05,Exitosa,Miraflores,13.3
+TX012041,2025-12-16,CL02874,Retiro,Cajero ATM,975.80,Exitosa,Miraflores,25.6
+TX012538,2025-12-16,CL01214,Retiro,Cajero ATM,888.43,Exitosa,San Isidro,73.1
+TX012606,2025-12-16,CL01148,Transferencia,App móvil,6873.72,Exitosa,San Isidro,1.3
+TX012787,2025-12-16,CL00802,Transferencia,Banca web,6387.21,Exitosa,San Isidro,24.4
+TX012982,2025-12-16,CL01886,Retiro,Ventanilla,887.85,Exitosa,San Isidro,181.1
+TX013650,2025-12-16,CL01412,Transferencia,App móvil,7086.62,Exitosa,Lima Centro,12.2
+TX014140,2025-12-16,CL00753,Pago de servicios,App móvil,479.23,Exitosa,San Isidro,14.1
+TX014789,2025-12-16,CL00715,Pago de servicios,App móvil,739.42,Exitosa,Trujillo,2.6
+TX000882,2025-12-17,CL01456,Pago de servicios,App móvil,87.04,Exitosa,Lima Centro,11.4
+TX001219,2025-12-17,CL01273,Transferencia,App móvil,2742.67,Exitosa,Miraflores,3.0
+TX001705,2025-12-17,CL02018,Pago de servicios,App móvil,973.42,Exitosa,Trujillo,2.5
+TX001706,2025-12-17,CL01500,Pago de servicios,App móvil,40.13,Fallida,San Isidro,11.1
+TX002209,2025-12-17,CL02976,Pago de servicios,Banca web,362.81,Exitosa,Lima Centro,6.4
+TX002320,2025-12-17,CL02181,Transferencia,App móvil,1673.94,Exitosa,Trujillo,1.4
+TX002453,2025-12-17,CL01656,Transferencia,App móvil,8616.67,Exitosa,San Isidro,11.0
+TX002456,2025-12-17,CL01768,Pago de servicios,Banca web,440.06,Fallida,Arequipa,18.7
+TX003158,2025-12-17,CL00396,Transferencia,Banca web,9799.48,Exitosa,San Isidro,14.9
+TX003603,2025-12-17,CL02004,Pago de servicios,App móvil,196.10,Exitosa,Miraflores,8.5
+TX003999,2025-12-17,CL01036,Transferencia,App móvil,9581.40,Exitosa,Miraflores,9.5
+TX004163,2025-12-17,CL01143,Pago de servicios,App móvil,158.14,Exitosa,Arequipa,5.3
+TX004484,2025-12-17,CL00480,Transferencia,App móvil,4733.99,Exitosa,Arequipa,9.2
+TX004567,2025-12-17,CL02462,Pago de servicios,App móvil,563.57,Exitosa,Arequipa,4.2
+TX005347,2025-12-17,CL02048,Retiro,Cajero ATM,802.42,Exitosa,San Isidro,56.1
+TX005359,2025-12-17,CL00892,Transferencia,Banca web,807.32,Exitosa,Trujillo,18.1
+TX005522,2025-12-17,CL01399,Pago de servicios,App móvil,773.02,Exitosa,Miraflores,11.8
+TX005990,2025-12-17,CL01916,Pago de servicios,App móvil,720.29,Exitosa,San Isidro,5.9
+TX006175,2025-12-17,CL02943,Depósito,Ventanilla,12876.74,Exitosa,Arequipa,198.3
+TX006295,2025-12-17,CL01245,Depósito,Ventanilla,5045.17,Exitosa,Miraflores,159.3
+TX006886,2025-12-17,CL01164,Pago de servicios,App móvil,968.96,Exitosa,Trujillo,8.6
+TX007050,2025-12-17,CL00338,Depósito,Ventanilla,5719.68,Exitosa,Lima Centro,511.3
+TX007172,2025-12-17,CL02891,Retiro,Cajero ATM,1961.25,Exitosa,Arequipa,63.1
+TX007570,2025-12-17,CL01458,Retiro,Ventanilla,568.53,Exitosa,Lima Centro,500.9
+TX007798,2025-12-17,CL01578,Retiro,Ventanilla,116.44,Exitosa,San Isidro,428.8
+TX008135,2025-12-17,CL00855,Pago de servicios,Banca web,673.31,Exitosa,Trujillo,4.5
+TX008179,2025-12-17,CL02932,Depósito,Ventanilla,2490.49,Exitosa,San Isidro,224.6
+TX008198,2025-12-17,CL00339,Pago de servicios,Banca web,305.00,Exitosa,Lima Centro,2.8
+TX008755,2025-12-17,CL01839,Retiro,Cajero ATM,1719.53,Exitosa,Trujillo,24.0
+TX008862,2025-12-17,CL01162,Transferencia,App móvil,9333.66,Exitosa,Lima Centro,6.3
+TX009081,2025-12-17,CL01999,Retiro,Cajero ATM,1835.76,Exitosa,Lima Centro,43.6
+TX009187,2025-12-17,CL00571,Transferencia,Banca web,7989.43,Exitosa,Miraflores,16.4
+TX009282,2025-12-17,CL02150,Transferencia,App móvil,5194.72,Exitosa,San Isidro,13.2
+TX009964,2025-12-17,CL00692,Pago de servicios,App móvil,575.11,Exitosa,Trujillo,5.6
+TX010314,2025-12-17,CL00994,Pago de servicios,App móvil,493.35,Exitosa,Miraflores,5.8
+TX010550,2025-12-17,CL02873,Transferencia,App móvil,8959.40,Exitosa,Arequipa,13.0
+TX010646,2025-12-17,CL01767,Depósito,Ventanilla,4240.56,Exitosa,Arequipa,419.7
+TX010669,2025-12-17,CL01777,Transferencia,App móvil,2852.76,Exitosa,San Isidro,6.2
+TX010738,2025-12-17,CL00018,Depósito,Ventanilla,2847.47,Exitosa,Lima Centro,431.1
+TX010740,2025-12-17,CL01504,Retiro,Cajero ATM,288.07,Fallida,Arequipa,28.1
+TX012418,2025-12-17,CL02820,Transferencia,App móvil,6236.84,Exitosa,Arequipa,11.2
+TX012762,2025-12-17,CL00755,Pago de servicios,App móvil,333.05,Exitosa,Miraflores,5.1
+TX012999,2025-12-17,CL02388,Transferencia,App móvil,3754.08,Exitosa,Lima Centro,11.5
+TX013157,2025-12-17,CL01469,Transferencia,Banca web,650.55,Exitosa,Arequipa,7.9
+TX013453,2025-12-17,CL00733,Pago de servicios,Banca web,990.86,Exitosa,Lima Centro,16.5
+TX013485,2025-12-17,CL01015,Retiro,Ventanilla,944.66,Exitosa,San Isidro,345.9
+TX013817,2025-12-17,CL00220,Retiro,Cajero ATM,1295.93,Exitosa,Miraflores,42.8
+TX014318,2025-12-17,CL00193,Pago de servicios,App móvil,266.77,Exitosa,Arequipa,3.7
+TX014434,2025-12-17,CL00507,Transferencia,App móvil,8480.27,Exitosa,San Isidro,1.9
+TX014661,2025-12-17,CL00049,Depósito,Cajero ATM,13289.92,Exitosa,Lima Centro,41.1
+TX014798,2025-12-17,CL02963,Retiro,Cajero ATM,1589.61,Exitosa,Miraflores,61.8
+TX001339,2025-12-18,CL01627,Transferencia,App móvil,3168.71,Exitosa,Lima Centro,7.9
+TX001813,2025-12-18,CL01917,Pago de servicios,Banca web,841.19,Exitosa,Trujillo,20.0
+TX002245,2025-12-18,CL02893,Pago de servicios,App móvil,175.35,Exitosa,San Isidro,5.2
+TX002996,2025-12-18,CL00597,Retiro,Ventanilla,946.30,Exitosa,San Isidro,332.6
+TX002997,2025-12-18,CL01682,Transferencia,App móvil,3784.91,Exitosa,Lima Centro,11.4
+TX003253,2025-12-18,CL01672,Transferencia,Banca web,8993.39,Exitosa,Miraflores,15.2
+TX003330,2025-12-18,CL01048,Pago de servicios,Banca web,511.64,Exitosa,San Isidro,9.7
+TX003865,2025-12-18,CL02398,Transferencia,Banca web,2411.96,Exitosa,San Isidro,2.8
+TX004147,2025-12-18,CL01716,Transferencia,App móvil,9198.83,Exitosa,Arequipa,13.7
+TX004807,2025-12-18,CL01251,Transferencia,App móvil,2779.36,Exitosa,Arequipa,13.4
+TX005126,2025-12-18,CL00484,Transferencia,App móvil,3318.85,Exitosa,Trujillo,5.0
+TX005610,2025-12-18,CL01085,Pago de servicios,App móvil,723.39,Exitosa,Lima Centro,1.9
+TX006245,2025-12-18,CL00720,Transferencia,Banca web,3236.65,Exitosa,San Isidro,2.8
+TX006376,2025-12-18,CL00540,Transferencia,Banca web,3789.54,Exitosa,Lima Centro,6.2
+TX006551,2025-12-18,CL00566,Retiro,Ventanilla,1661.21,Exitosa,San Isidro,250.5
+TX007685,2025-12-18,CL02042,Transferencia,App móvil,1976.13,Exitosa,Arequipa,10.9
+TX008323,2025-12-18,CL00737,Pago de servicios,App móvil,879.86,Exitosa,Lima Centro,9.0
+TX008349,2025-12-18,CL00609,Transferencia,App móvil,4542.85,Exitosa,Lima Centro,6.7
+TX008388,2025-12-18,CL02671,Pago de servicios,Banca web,174.00,Fallida,Trujillo,13.1
+TX008417,2025-12-18,CL01480,Pago de servicios,Banca web,844.48,Exitosa,Lima Centro,15.4
+TX008632,2025-12-18,CL01013,Retiro,Ventanilla,1538.38,Exitosa,Arequipa,375.4
+TX009843,2025-12-18,CL02356,Retiro,Cajero ATM,484.48,Exitosa,San Isidro,84.1
+TX010626,2025-12-18,CL02869,Transferencia,Banca web,4051.96,Exitosa,Trujillo,22.5
+TX010705,2025-12-18,CL00529,Pago de servicios,App móvil,557.24,Exitosa,Miraflores,7.9
+TX011127,2025-12-18,CL02827,Retiro,Cajero ATM,989.27,Exitosa,Trujillo,50.2
+TX011320,2025-12-18,CL01589,Depósito,Ventanilla,10575.70,Exitosa,Arequipa,368.0
+TX012095,2025-12-18,CL01272,Depósito,Ventanilla,9260.34,Exitosa,Trujillo,500.7
+TX014082,2025-12-18,CL02070,Transferencia,App móvil,3856.71,Exitosa,Lima Centro,1.2
+TX014135,2025-12-18,CL01248,Depósito,Ventanilla,7442.77,Exitosa,Miraflores,105.6
+TX014364,2025-12-18,CL01376,Transferencia,Banca web,9408.07,Exitosa,Miraflores,18.9
+TX014729,2025-12-18,CL01416,Transferencia,App móvil,3066.89,Exitosa,San Isidro,4.3
+TX000367,2025-12-19,CL01124,Retiro,Cajero ATM,351.79,Exitosa,Lima Centro,15.1
+TX001025,2025-12-19,CL01100,Pago de servicios,Banca web,267.24,Exitosa,Miraflores,24.0
+TX001541,2025-12-19,CL02491,Retiro,Cajero ATM,1163.02,Exitosa,Lima Centro,58.7
+TX001664,2025-12-19,CL01764,Depósito,Cajero ATM,5999.94,Exitosa,San Isidro,59.2
+TX002718,2025-12-19,CL01327,Pago de servicios,App móvil,486.28,Exitosa,Lima Centro,14.8
+TX002738,2025-12-19,CL01143,Retiro,Ventanilla,1678.87,Exitosa,Arequipa,340.3
+TX003163,2025-12-19,CL00247,Pago de servicios,Banca web,716.31,Exitosa,Lima Centro,14.9
+TX003542,2025-12-19,CL01551,Pago de servicios,App móvil,973.96,Exitosa,Lima Centro,1.1
+TX003623,2025-12-19,CL01342,Pago de servicios,Banca web,775.09,Exitosa,San Isidro,24.7
+TX003765,2025-12-19,CL01758,Depósito,Ventanilla,12076.63,Exitosa,San Isidro,140.5
+TX004148,2025-12-19,CL01657,Transferencia,Banca web,4062.25,Exitosa,Miraflores,17.5
+TX004288,2025-12-19,CL02772,Transferencia,App móvil,7548.15,Exitosa,Lima Centro,4.6
+TX004618,2025-12-19,CL00016,Transferencia,App móvil,5270.01,Exitosa,Lima Centro,12.5
+TX004840,2025-12-19,CL01512,Pago de servicios,App móvil,625.84,Exitosa,San Isidro,12.1
+TX005291,2025-12-19,CL01071,Pago de servicios,App móvil,309.75,Exitosa,San Isidro,7.0
+TX005671,2025-12-19,CL02708,Pago de servicios,App móvil,605.84,Exitosa,Miraflores,10.9
+TX006350,2025-12-19,CL02436,Transferencia,App móvil,8182.91,Exitosa,Miraflores,1.1
+TX006449,2025-12-19,CL02352,Pago de servicios,App móvil,96.45,Exitosa,San Isidro,14.0
+TX006862,2025-12-19,CL02668,Retiro,Ventanilla,727.06,Exitosa,Miraflores,433.4
+TX006937,2025-12-19,CL01216,Retiro,Cajero ATM,1881.55,Exitosa,Lima Centro,69.2
+TX007093,2025-12-19,CL00817,Transferencia,Banca web,7449.76,Exitosa,Trujillo,7.2
+TX008031,2025-12-19,CL02562,Transferencia,Banca web,885.40,Exitosa,San Isidro,23.6
+TX008191,2025-12-19,CL00799,Transferencia,Banca web,9357.43,Exitosa,Arequipa,24.8
+TX008908,2025-12-19,CL00713,Retiro,Cajero ATM,190.41,Exitosa,Lima Centro,31.3
+TX010721,2025-12-19,CL01740,Transferencia,App móvil,1769.23,Exitosa,Lima Centro,7.6
+TX011269,2025-12-19,CL02444,Transferencia,App móvil,3112.86,Exitosa,San Isidro,8.6
+TX011803,2025-12-19,CL02845,Retiro,Ventanilla,120.03,Exitosa,Arequipa,69.3
+TX011824,2025-12-19,CL02909,Transferencia,App móvil,1195.80,Exitosa,Miraflores,12.2
+TX011857,2025-12-19,CL00082,Retiro,Cajero ATM,335.66,Exitosa,Miraflores,30.2
+TX012227,2025-12-19,CL00742,Depósito,Ventanilla,3322.44,Exitosa,San Isidro,342.6
+TX012557,2025-12-19,CL01445,Pago de servicios,App móvil,715.38,Exitosa,Lima Centro,14.9
+TX013342,2025-12-19,CL01873,Transferencia,App móvil,6654.43,Exitosa,Trujillo,13.8
+TX013714,2025-12-19,CL01192,Transferencia,Banca web,5236.07,Exitosa,San Isidro,15.0
+TX013959,2025-12-19,CL02930,Transferencia,App móvil,4996.32,Exitosa,San Isidro,1.3
+TX014115,2025-12-19,CL02011,Retiro,Cajero ATM,1508.71,Exitosa,San Isidro,59.3
+TX014218,2025-12-19,CL00661,Transferencia,App móvil,1182.75,Exitosa,San Isidro,1.9
+TX014303,2025-12-19,CL02677,Pago de servicios,App móvil,305.86,Exitosa,Arequipa,11.0
+TX014687,2025-12-19,CL02984,Retiro,Cajero ATM,1101.24,Exitosa,Trujillo,64.9
+TX014719,2025-12-19,CL00696,Depósito,Cajero ATM,14571.73,Exitosa,Lima Centro,62.7
+TX014745,2025-12-19,CL02643,Transferencia,App móvil,1141.54,Exitosa,Lima Centro,13.3
+TX000796,2025-12-20,CL01720,Retiro,Cajero ATM,1062.44,Exitosa,Trujillo,43.8
+TX000813,2025-12-20,CL02052,Pago de servicios,App móvil,942.57,Exitosa,Miraflores,2.9
+TX001139,2025-12-20,CL02029,Transferencia,App móvil,4417.39,Exitosa,San Isidro,12.6
+TX001337,2025-12-20,CL01260,Pago de servicios,App móvil,147.47,Exitosa,Lima Centro,6.3
+TX001561,2025-12-20,CL00519,Pago de servicios,App móvil,200.80,Exitosa,Lima Centro,2.4
+TX001992,2025-12-20,CL01298,Transferencia,App móvil,1410.60,Exitosa,Miraflores,13.2
+TX002011,2025-12-20,CL02684,Transferencia,App móvil,3053.65,Exitosa,Lima Centro,2.9
+TX002326,2025-12-20,CL01869,Pago de servicios,App móvil,324.99,Exitosa,Arequipa,12.2
+TX003356,2025-12-20,CL01880,Transferencia,App móvil,5282.33,Exitosa,Lima Centro,1.2
+TX003995,2025-12-20,CL02014,Retiro,Cajero ATM,218.34,Exitosa,San Isidro,58.7
+TX004389,2025-12-20,CL00419,Pago de servicios,Banca web,597.05,Exitosa,Miraflores,10.5
+TX004614,2025-12-20,CL02426,Transferencia,Banca web,1699.59,Exitosa,Lima Centro,19.3
+TX005385,2025-12-20,CL01253,Transferencia,App móvil,5568.48,Exitosa,Arequipa,13.4
+TX007259,2025-12-20,CL00871,Pago de servicios,Banca web,607.04,Exitosa,Miraflores,14.8
+TX007560,2025-12-20,CL01791,Pago de servicios,Banca web,380.49,Exitosa,San Isidro,16.9
+TX007923,2025-12-20,CL02954,Retiro,Cajero ATM,1642.59,Exitosa,Lima Centro,44.9
+TX008188,2025-12-20,CL00805,Transferencia,App móvil,1492.92,Exitosa,Miraflores,10.1
+TX009085,2025-12-20,CL01862,Pago de servicios,Banca web,930.94,Exitosa,San Isidro,12.6
+TX009149,2025-12-20,CL00684,Retiro,Cajero ATM,1502.70,Exitosa,Lima Centro,15.8
+TX009323,2025-12-20,CL00436,Retiro,Cajero ATM,1303.05,Exitosa,Miraflores,27.7
+TX010032,2025-12-20,CL00742,Depósito,Ventanilla,12463.36,Exitosa,Trujillo,197.4
+TX010242,2025-12-20,CL01641,Pago de servicios,Banca web,291.56,Fallida,Miraflores,11.6
+TX010532,2025-12-20,CL00078,Transferencia,App móvil,8029.02,Exitosa,Miraflores,9.7
+TX010932,2025-12-20,CL01538,Transferencia,App móvil,6646.87,Exitosa,Trujillo,8.4
+TX011103,2025-12-20,CL02565,Retiro,Cajero ATM,707.22,Exitosa,Arequipa,38.6
+TX011588,2025-12-20,CL02269,Pago de servicios,App móvil,849.26,Exitosa,Trujillo,4.8
+TX011785,2025-12-20,CL00029,Transferencia,App móvil,4494.51,Exitosa,Lima Centro,1.5
+TX012076,2025-12-20,CL01017,Retiro,Ventanilla,1626.20,Exitosa,Lima Centro,142.1
+TX012621,2025-12-20,CL02282,Retiro,Cajero ATM,1388.50,Exitosa,Lima Centro,62.6
+TX012811,2025-12-20,CL02093,Transferencia,Banca web,325.64,Exitosa,Lima Centro,14.5
+TX013435,2025-12-20,CL02289,Depósito,Ventanilla,10829.88,Exitosa,Lima Centro,144.0
+TX013744,2025-12-20,CL01415,Transferencia,App móvil,5755.80,Fallida,San Isidro,10.1
+TX013896,2025-12-20,CL00710,Depósito,Cajero ATM,1601.49,Fallida,Lima Centro,82.0
+TX014168,2025-12-20,CL00899,Transferencia,App móvil,66.17,Exitosa,Lima Centro,5.8
+TX014213,2025-12-20,CL02266,Retiro,Cajero ATM,1464.31,Exitosa,Arequipa,47.1
+TX014480,2025-12-20,CL02492,Retiro,Cajero ATM,688.11,Exitosa,San Isidro,24.8
+TX000303,2025-12-21,CL02337,Pago de servicios,App móvil,671.22,Fallida,San Isidro,11.0
+TX000870,2025-12-21,CL02297,Transferencia,App móvil,9449.06,Exitosa,San Isidro,10.4
+TX001011,2025-12-21,CL01640,Transferencia,App móvil,347.03,Exitosa,San Isidro,7.8
+TX002443,2025-12-21,CL00831,Transferencia,App móvil,9042.82,Exitosa,Trujillo,4.2
+TX002703,2025-12-21,CL00153,Depósito,Cajero ATM,11804.41,Exitosa,Miraflores,28.2
+TX003211,2025-12-21,CL02903,Depósito,Cajero ATM,2986.39,Exitosa,Lima Centro,30.6
+TX003611,2025-12-21,CL00541,Pago de servicios,App móvil,759.53,Exitosa,Trujillo,11.0
+TX003834,2025-12-21,CL00119,Transferencia,App móvil,8397.64,Exitosa,San Isidro,12.3
+TX004058,2025-12-21,CL01925,Transferencia,App móvil,8398.61,Exitosa,Miraflores,12.0
+TX004705,2025-12-21,CL02623,Pago de servicios,App móvil,911.20,Exitosa,Lima Centro,12.6
+TX005836,2025-12-21,CL01976,Depósito,Cajero ATM,12005.97,Exitosa,San Isidro,81.7
+TX005868,2025-12-21,CL02253,Transferencia,App móvil,6878.20,Exitosa,Trujillo,2.1
+TX006000,2025-12-21,CL00939,Pago de servicios,App móvil,330.12,Exitosa,Lima Centro,1.3
+TX006708,2025-12-21,CL02745,Transferencia,App móvil,8898.26,Exitosa,Miraflores,3.8
+TX007476,2025-12-21,CL01826,Retiro,Cajero ATM,404.26,Exitosa,San Isidro,54.3
+TX007834,2025-12-21,CL01720,Pago de servicios,App móvil,412.54,Exitosa,Arequipa,12.8
+TX007900,2025-12-21,CL00599,Transferencia,Banca web,9180.03,Exitosa,San Isidro,22.1
+TX007944,2025-12-21,CL00154,Transferencia,Banca web,6215.51,Exitosa,Miraflores,21.4
+TX008073,2025-12-21,CL02382,Transferencia,App móvil,2758.53,Exitosa,Arequipa,3.4
+TX008104,2025-12-21,CL00902,Transferencia,Banca web,3735.41,Exitosa,Lima Centro,23.9
+TX008376,2025-12-21,CL02284,Retiro,Cajero ATM,197.23,Exitosa,San Isidro,67.1
+TX009241,2025-12-21,CL01555,Transferencia,App móvil,2121.49,Exitosa,Arequipa,7.6
+TX009350,2025-12-21,CL00820,Pago de servicios,App móvil,916.88,Exitosa,Miraflores,1.4
+TX009403,2025-12-21,CL02603,Pago de servicios,Banca web,489.39,Exitosa,San Isidro,7.8
+TX009604,2025-12-21,CL01763,Transferencia,Banca web,9506.11,Exitosa,Trujillo,18.7
+TX010083,2025-12-21,CL00732,Pago de servicios,App móvil,245.71,Exitosa,Miraflores,1.9
+TX010288,2025-12-21,CL01202,Retiro,Cajero ATM,80.11,Exitosa,Arequipa,35.4
+TX010805,2025-12-21,CL00680,Transferencia,Banca web,3889.12,Exitosa,Miraflores,20.6
+TX011191,2025-12-21,CL00898,Pago de servicios,Banca web,486.07,Exitosa,Miraflores,18.5
+TX011360,2025-12-21,CL02565,Retiro,Cajero ATM,1187.66,Exitosa,San Isidro,31.8
+TX014084,2025-12-21,CL00999,Transferencia,App móvil,2554.52,Exitosa,Arequipa,8.2
+TX014092,2025-12-21,CL00100,Pago de servicios,App móvil,736.88,Exitosa,San Isidro,6.0
+TX014398,2025-12-21,CL01883,Depósito,Ventanilla,9836.21,Exitosa,Lima Centro,516.4
+TX014962,2025-12-21,CL00658,Retiro,Cajero ATM,1552.90,Exitosa,Lima Centro,85.4
+TX000519,2025-12-22,CL00089,Pago de servicios,App móvil,868.31,Exitosa,Arequipa,11.6
+TX000579,2025-12-22,CL02299,Retiro,Cajero ATM,513.92,Exitosa,Miraflores,39.4
+TX000650,2025-12-22,CL00484,Transferencia,App móvil,2851.33,Exitosa,Lima Centro,4.8
+TX000889,2025-12-22,CL01734,Retiro,Cajero ATM,858.36,Exitosa,Miraflores,63.3
+TX001551,2025-12-22,CL02523,Transferencia,App móvil,9069.29,Exitosa,San Isidro,13.3
+TX002153,2025-12-22,CL01102,Retiro,Cajero ATM,228.63,Exitosa,Miraflores,44.6
+TX002778,2025-12-22,CL00891,Retiro,Cajero ATM,1534.77,Exitosa,Miraflores,30.4
+TX003069,2025-12-22,CL00148,Pago de servicios,Banca web,162.42,Exitosa,Lima Centro,7.4
+TX003886,2025-12-22,CL01775,Transferencia,App móvil,594.48,Exitosa,Lima Centro,9.0
+TX004668,2025-12-22,CL01193,Pago de servicios,Banca web,924.63,Exitosa,Arequipa,16.7
+TX005280,2025-12-22,CL01540,Pago de servicios,Banca web,455.92,Exitosa,San Isidro,3.4
+TX005450,2025-12-22,CL02899,Pago de servicios,App móvil,42.71,Exitosa,Arequipa,14.7
+TX006603,2025-12-22,CL02588,Transferencia,App móvil,8893.22,Exitosa,San Isidro,10.1
+TX007058,2025-12-22,CL00999,Transferencia,App móvil,2739.27,Exitosa,Miraflores,5.1
+TX007190,2025-12-22,CL00762,Transferencia,App móvil,5571.66,Exitosa,Miraflores,6.6
+TX007555,2025-12-22,CL02431,Retiro,Cajero ATM,181.58,Exitosa,San Isidro,74.9
+TX007584,2025-12-22,CL02842,Pago de servicios,App móvil,217.13,Exitosa,Miraflores,2.2
+TX009608,2025-12-22,CL02509,Transferencia,App móvil,9298.38,Exitosa,Lima Centro,14.8
+TX010210,2025-12-22,CL00656,Depósito,Ventanilla,14933.86,Exitosa,Miraflores,289.2
+TX010350,2025-12-22,CL00548,Depósito,Ventanilla,5475.33,Exitosa,Trujillo,403.7
+TX010599,2025-12-22,CL01180,Retiro,Cajero ATM,1468.80,Exitosa,San Isidro,51.4
+TX010798,2025-12-22,CL01556,Pago de servicios,App móvil,531.09,Exitosa,Miraflores,1.0
+TX011079,2025-12-22,CL02435,Pago de servicios,App móvil,161.36,Exitosa,Miraflores,9.8
+TX011206,2025-12-22,CL01459,Depósito,Ventanilla,8824.22,Exitosa,San Isidro,414.7
+TX011466,2025-12-22,CL01698,Pago de servicios,App móvil,377.13,Exitosa,Lima Centro,9.6
+TX011611,2025-12-22,CL02173,Pago de servicios,App móvil,264.19,Exitosa,Miraflores,9.9
+TX011665,2025-12-22,CL00637,Transferencia,Banca web,8354.57,Exitosa,Trujillo,19.6
+TX012326,2025-12-22,CL00766,Transferencia,Banca web,7190.36,Exitosa,Lima Centro,15.5
+TX012366,2025-12-22,CL02542,Retiro,Cajero ATM,1927.16,Exitosa,San Isidro,71.4
+TX013820,2025-12-22,CL02469,Retiro,Cajero ATM,1781.58,Exitosa,Miraflores,45.2
+TX014113,2025-12-22,CL00701,Transferencia,App móvil,7128.67,Exitosa,Arequipa,1.7
+TX014207,2025-12-22,CL00456,Retiro,Ventanilla,1206.94,Exitosa,San Isidro,470.7
+TX014564,2025-12-22,CL02107,Pago de servicios,Banca web,35.72,Exitosa,Lima Centro,12.4
+TX000061,2025-12-23,CL01375,Transferencia,App móvil,4233.93,Exitosa,San Isidro,12.0
+TX000211,2025-12-23,CL01472,Pago de servicios,App móvil,252.97,Exitosa,Miraflores,7.1
+TX000533,2025-12-23,CL00719,Transferencia,App móvil,8607.90,Exitosa,Miraflores,3.2
+TX001304,2025-12-23,CL01332,Pago de servicios,App móvil,515.82,Exitosa,Lima Centro,13.5
+TX001415,2025-12-23,CL00551,Retiro,Cajero ATM,316.30,Exitosa,Lima Centro,46.2
+TX001590,2025-12-23,CL01932,Retiro,Cajero ATM,1415.44,Exitosa,San Isidro,15.7
+TX001779,2025-12-23,CL01648,Pago de servicios,App móvil,249.81,Exitosa,Miraflores,1.5
+TX002116,2025-12-23,CL01400,Retiro,Cajero ATM,1972.28,Exitosa,Lima Centro,17.3
+TX002442,2025-12-23,CL00701,Transferencia,App móvil,7648.87,Exitosa,Lima Centro,9.1
+TX002468,2025-12-23,CL01678,Pago de servicios,App móvil,144.62,Exitosa,Arequipa,10.7
+TX003582,2025-12-23,CL00845,Transferencia,App móvil,6179.30,Exitosa,Miraflores,12.2
+TX004149,2025-12-23,CL01123,Pago de servicios,Banca web,186.28,Exitosa,San Isidro,20.8
+TX004298,2025-12-23,CL01311,Transferencia,Banca web,8656.27,Exitosa,Miraflores,8.8
+TX004550,2025-12-23,CL00127,Transferencia,App móvil,214.45,Exitosa,Miraflores,1.2
+TX004605,2025-12-23,CL02876,Retiro,Ventanilla,1389.61,Exitosa,Arequipa,342.2
+TX004620,2025-12-23,CL01301,Transferencia,Banca web,4750.51,Exitosa,Miraflores,8.7
+TX004804,2025-12-23,CL02823,Retiro,Cajero ATM,1769.97,Exitosa,Lima Centro,79.0
+TX006079,2025-12-23,CL02173,Transferencia,App móvil,4687.80,Exitosa,Lima Centro,11.9
+TX006296,2025-12-23,CL02016,Retiro,Cajero ATM,1963.80,Exitosa,Arequipa,24.6
+TX006487,2025-12-23,CL02463,Transferencia,App móvil,3601.37,Exitosa,San Isidro,5.2
+TX006587,2025-12-23,CL01049,Transferencia,App móvil,8123.63,Exitosa,Trujillo,11.7
+TX006657,2025-12-23,CL00831,Transferencia,App móvil,744.33,Exitosa,Lima Centro,7.1
+TX006861,2025-12-23,CL01365,Transferencia,App móvil,8298.84,Exitosa,Lima Centro,13.5
+TX006964,2025-12-23,CL02009,Transferencia,App móvil,7374.33,Exitosa,Trujillo,12.4
+TX007279,2025-12-23,CL00625,Transferencia,Banca web,9449.72,Exitosa,Miraflores,22.8
+TX007938,2025-12-23,CL02122,Pago de servicios,App móvil,70.46,Exitosa,Trujillo,11.6
+TX008201,2025-12-23,CL00054,Pago de servicios,App móvil,252.85,Exitosa,Trujillo,2.0
+TX008590,2025-12-23,CL02150,Pago de servicios,App móvil,738.33,Exitosa,San Isidro,15.0
+TX008940,2025-12-23,CL00352,Pago de servicios,App móvil,522.28,Exitosa,Miraflores,9.4
+TX009308,2025-12-23,CL01697,Transferencia,App móvil,7963.60,Exitosa,Arequipa,13.2
+TX009473,2025-12-23,CL01726,Pago de servicios,Banca web,891.29,Exitosa,Lima Centro,23.3
+TX009872,2025-12-23,CL01147,Depósito,Cajero ATM,14106.95,Exitosa,Lima Centro,59.1
+TX010942,2025-12-23,CL00809,Depósito,Cajero ATM,11522.28,Exitosa,Lima Centro,40.9
+TX011183,2025-12-23,CL02400,Depósito,Ventanilla,10979.95,Exitosa,Lima Centro,581.6
+TX011644,2025-12-23,CL02024,Transferencia,App móvil,3580.55,Exitosa,Miraflores,10.6
+TX011693,2025-12-23,CL01315,Depósito,Ventanilla,7695.62,Exitosa,San Isidro,115.6
+TX011697,2025-12-23,CL02398,Depósito,Cajero ATM,10083.46,Fallida,San Isidro,35.2
+TX011875,2025-12-23,CL02572,Transferencia,App móvil,6877.57,Exitosa,Lima Centro,8.1
+TX014339,2025-12-23,CL01629,Pago de servicios,Banca web,495.96,Exitosa,San Isidro,7.5
+TX014698,2025-12-23,CL01207,Pago de servicios,Banca web,193.87,Fallida,Miraflores,5.7
+TX000224,2025-12-24,CL02841,Transferencia,App móvil,4108.70,Exitosa,Miraflores,12.6
+TX000354,2025-12-24,CL02709,Pago de servicios,Banca web,486.08,Exitosa,Arequipa,15.3
+TX000381,2025-12-24,CL01798,Depósito,Cajero ATM,14423.05,Exitosa,Lima Centro,54.7
+TX000790,2025-12-24,CL02964,Retiro,Cajero ATM,34.85,Exitosa,Arequipa,47.0
+TX001396,2025-12-24,CL00279,Pago de servicios,App móvil,804.05,Exitosa,Trujillo,11.1
+TX001710,2025-12-24,CL01758,Transferencia,App móvil,8160.72,Exitosa,Lima Centro,12.8
+TX001728,2025-12-24,CL01974,Pago de servicios,Banca web,565.69,Exitosa,Lima Centro,6.3
+TX001933,2025-12-24,CL00435,Retiro,Cajero ATM,588.92,Exitosa,Lima Centro,39.4
+TX002106,2025-12-24,CL02672,Pago de servicios,App móvil,990.16,Exitosa,Miraflores,4.6
+TX002261,2025-12-24,CL02072,Pago de servicios,App móvil,644.49,Exitosa,Arequipa,6.5
+TX002935,2025-12-24,CL02884,Transferencia,App móvil,1480.59,Exitosa,Trujillo,9.1
+TX002984,2025-12-24,CL00388,Retiro,Cajero ATM,356.94,Exitosa,Miraflores,66.4
+TX003097,2025-12-24,CL02039,Transferencia,App móvil,1883.36,Exitosa,Lima Centro,2.0
+TX003125,2025-12-24,CL00599,Pago de servicios,Banca web,973.16,Exitosa,Lima Centro,13.0
+TX003362,2025-12-24,CL01505,Transferencia,Banca web,9214.78,Exitosa,Arequipa,19.7
+TX003745,2025-12-24,CL00436,Transferencia,App móvil,5143.27,Exitosa,San Isidro,13.6
+TX004119,2025-12-24,CL01590,Transferencia,App móvil,3191.71,Exitosa,Arequipa,13.0
+TX004323,2025-12-24,CL02212,Transferencia,Banca web,6177.83,Exitosa,Lima Centro,8.2
+TX004583,2025-12-24,CL00782,Retiro,Cajero ATM,432.99,Exitosa,Arequipa,77.6
+TX004844,2025-12-24,CL01925,Retiro,Cajero ATM,582.24,Exitosa,San Isidro,60.3
+TX005707,2025-12-24,CL01364,Transferencia,App móvil,7377.28,Exitosa,San Isidro,14.5
+TX006613,2025-12-24,CL00468,Transferencia,Banca web,9473.89,Exitosa,Trujillo,12.3
+TX006629,2025-12-24,CL01168,Pago de servicios,Banca web,943.66,Exitosa,Miraflores,4.6
+TX006978,2025-12-24,CL02548,Transferencia,Banca web,7157.35,Exitosa,Arequipa,22.2
+TX007293,2025-12-24,CL02479,Pago de servicios,Banca web,210.86,Exitosa,San Isidro,7.7
+TX007508,2025-12-24,CL02616,Retiro,Cajero ATM,283.05,Exitosa,Lima Centro,25.2
+TX007947,2025-12-24,CL01997,Transferencia,App móvil,6248.04,Exitosa,Miraflores,6.0
+TX008240,2025-12-24,CL02833,Depósito,Ventanilla,3648.97,Exitosa,Lima Centro,137.1
+TX008381,2025-12-24,CL02709,Pago de servicios,App móvil,630.03,Exitosa,Arequipa,14.7
+TX008747,2025-12-24,CL01159,Transferencia,App móvil,1026.82,Exitosa,Miraflores,3.4
+TX008840,2025-12-24,CL02869,Pago de servicios,Banca web,956.84,Exitosa,San Isidro,11.6
+TX009191,2025-12-24,CL00976,Retiro,Cajero ATM,874.46,Exitosa,San Isidro,84.7
+TX009694,2025-12-24,CL02849,Pago de servicios,Banca web,458.28,Exitosa,Miraflores,6.1
+TX009783,2025-12-24,CL02675,Pago de servicios,App móvil,530.39,Exitosa,San Isidro,9.6
+TX010043,2025-12-24,CL00624,Pago de servicios,App móvil,654.52,Exitosa,Lima Centro,8.8
+TX010316,2025-12-24,CL01921,Pago de servicios,Banca web,632.99,Exitosa,Trujillo,5.2
+TX010703,2025-12-24,CL01869,Transferencia,Banca web,3921.01,Exitosa,San Isidro,15.5
+TX011126,2025-12-24,CL01346,Retiro,Cajero ATM,284.89,Exitosa,Lima Centro,83.7
+TX011185,2025-12-24,CL02779,Pago de servicios,Banca web,822.38,Exitosa,Arequipa,12.1
+TX011229,2025-12-24,CL00837,Pago de servicios,App móvil,863.04,Exitosa,Lima Centro,7.9
+TX011749,2025-12-24,CL00358,Retiro,Cajero ATM,1415.30,Exitosa,Lima Centro,61.8
+TX011987,2025-12-24,CL02103,Transferencia,Banca web,2973.73,Exitosa,Lima Centro,12.8
+TX012137,2025-12-24,CL02199,Retiro,Cajero ATM,37.16,Exitosa,San Isidro,22.8
+TX012175,2025-12-24,CL01821,Pago de servicios,Banca web,826.09,Exitosa,Miraflores,7.1
+TX012575,2025-12-24,CL02186,Transferencia,App móvil,7993.90,Exitosa,Lima Centro,5.6
+TX012767,2025-12-24,CL01938,Transferencia,App móvil,7893.81,Exitosa,San Isidro,13.1
+TX012820,2025-12-24,CL02314,Transferencia,Banca web,3264.54,Exitosa,Arequipa,7.5
+TX012934,2025-12-24,CL01392,Retiro,Ventanilla,1849.11,Exitosa,Miraflores,521.3
+TX013340,2025-12-24,CL01837,Pago de servicios,Banca web,992.86,Exitosa,Miraflores,2.2
+TX013641,2025-12-24,CL00383,Retiro,Cajero ATM,936.47,Exitosa,Trujillo,33.4
+TX014430,2025-12-24,CL00243,Retiro,Ventanilla,1052.49,Exitosa,Miraflores,418.6
+TX014910,2025-12-24,CL02626,Pago de servicios,App móvil,539.41,Exitosa,San Isidro,12.2
+TX001765,2025-12-25,CL00673,Pago de servicios,App móvil,592.97,Exitosa,Lima Centro,12.4
+TX002107,2025-12-25,CL02908,Transferencia,App móvil,3895.77,Exitosa,Lima Centro,1.0
+TX002555,2025-12-25,CL01351,Pago de servicios,Banca web,828.21,Exitosa,San Isidro,7.7
+TX003769,2025-12-25,CL01675,Pago de servicios,Banca web,992.52,Exitosa,Trujillo,10.4
+TX003908,2025-12-25,CL00655,Transferencia,App móvil,8217.96,Exitosa,Lima Centro,8.0
+TX004099,2025-12-25,CL02760,Pago de servicios,App móvil,432.97,Exitosa,Lima Centro,2.4
+TX004190,2025-12-25,CL01410,Pago de servicios,App móvil,94.84,Exitosa,San Isidro,7.1
+TX004420,2025-12-25,CL00122,Pago de servicios,Banca web,665.30,Exitosa,Arequipa,17.5
+TX004718,2025-12-25,CL01781,Transferencia,Banca web,2576.47,Exitosa,San Isidro,12.2
+TX004879,2025-12-25,CL01945,Retiro,Cajero ATM,54.93,Exitosa,Lima Centro,76.8
+TX004887,2025-12-25,CL00860,Transferencia,App móvil,3634.09,Fallida,Miraflores,11.2
+TX004963,2025-12-25,CL00416,Depósito,Cajero ATM,2746.17,Exitosa,San Isidro,81.7
+TX005093,2025-12-25,CL00087,Transferencia,Banca web,7143.06,Exitosa,Miraflores,12.2
+TX005196,2025-12-25,CL02801,Transferencia,App móvil,6397.45,Exitosa,Miraflores,13.6
+TX005481,2025-12-25,CL00514,Transferencia,App móvil,7960.40,Exitosa,San Isidro,12.0
+TX005562,2025-12-25,CL02048,Transferencia,Banca web,9017.84,Exitosa,Miraflores,10.1
+TX005798,2025-12-25,CL02639,Pago de servicios,Banca web,806.46,Fallida,Trujillo,23.4
+TX006719,2025-12-25,CL00351,Retiro,Ventanilla,467.22,Exitosa,Lima Centro,305.6
+TX007354,2025-12-25,CL00007,Pago de servicios,Banca web,414.05,Exitosa,Lima Centro,9.3
+TX007568,2025-12-25,CL02733,Transferencia,App móvil,7916.25,Exitosa,San Isidro,6.7
+TX007794,2025-12-25,CL00522,Pago de servicios,App móvil,296.11,Exitosa,Miraflores,6.4
+TX007917,2025-12-25,CL02061,Retiro,Ventanilla,1182.54,Exitosa,San Isidro,365.1
+TX008239,2025-12-25,CL01943,Depósito,Ventanilla,14433.66,Exitosa,Lima Centro,447.3
+TX008430,2025-12-25,CL00405,Pago de servicios,Banca web,823.18,Exitosa,Lima Centro,13.2
+TX008809,2025-12-25,CL01138,Pago de servicios,App móvil,472.68,Exitosa,San Isidro,6.1
+TX008884,2025-12-25,CL01070,Transferencia,App móvil,2506.57,Exitosa,Lima Centro,11.7
+TX009807,2025-12-25,CL00877,Retiro,Cajero ATM,930.63,Exitosa,Miraflores,77.6
+TX010011,2025-12-25,CL01107,Retiro,Cajero ATM,1196.02,Exitosa,Lima Centro,39.9
+TX010212,2025-12-25,CL00209,Pago de servicios,Banca web,300.70,Exitosa,Lima Centro,14.3
+TX010439,2025-12-25,CL01579,Transferencia,App móvil,481.06,Exitosa,San Isidro,6.2
+TX011154,2025-12-25,CL00011,Pago de servicios,Banca web,569.12,Exitosa,Arequipa,13.0
+TX011481,2025-12-25,CL00103,Transferencia,App móvil,7127.85,Exitosa,San Isidro,14.0
+TX011578,2025-12-25,CL00695,Retiro,Cajero ATM,1985.84,Exitosa,Miraflores,65.1
+TX012102,2025-12-25,CL02374,Depósito,Ventanilla,7484.86,Exitosa,Lima Centro,343.1
+TX012223,2025-12-25,CL02798,Transferencia,Banca web,7505.78,Exitosa,San Isidro,24.3
+TX012325,2025-12-25,CL00356,Retiro,Ventanilla,272.69,Exitosa,Lima Centro,462.6
+TX012355,2025-12-25,CL02706,Transferencia,Banca web,1882.48,Exitosa,Arequipa,24.6
+TX013078,2025-12-25,CL02911,Pago de servicios,Banca web,91.36,Exitosa,Arequipa,2.2
+TX013186,2025-12-25,CL00624,Transferencia,App móvil,5638.21,Exitosa,San Isidro,9.9
+TX013462,2025-12-25,CL01162,Pago de servicios,Banca web,606.00,Exitosa,Lima Centro,3.0
+TX014495,2025-12-25,CL02461,Transferencia,Banca web,6558.41,Exitosa,Lima Centro,16.7
+TX014598,2025-12-25,CL01211,Transferencia,App móvil,9199.86,Fallida,Arequipa,4.2
+TX014750,2025-12-25,CL01333,Transferencia,Banca web,7950.96,Exitosa,Lima Centro,9.6
+TX014997,2025-12-25,CL01922,Retiro,Cajero ATM,640.67,Exitosa,Arequipa,69.4
+TX000245,2025-12-26,CL01186,Transferencia,App móvil,5737.98,Exitosa,San Isidro,2.8
+TX000419,2025-12-26,CL01552,Transferencia,App móvil,6959.41,Exitosa,Lima Centro,12.1
+TX001038,2025-12-26,CL01242,Pago de servicios,App móvil,295.98,Exitosa,Trujillo,9.2
+TX001824,2025-12-26,CL00168,Retiro,Cajero ATM,818.43,Exitosa,San Isidro,82.8
+TX002881,2025-12-26,CL00866,Pago de servicios,Banca web,933.74,Exitosa,Trujillo,4.0
+TX003215,2025-12-26,CL01184,Pago de servicios,Banca web,897.63,Exitosa,Lima Centro,15.4
+TX003294,2025-12-26,CL01055,Retiro,Ventanilla,144.99,Exitosa,Trujillo,306.4
+TX003380,2025-12-26,CL00736,Transferencia,Banca web,1364.87,Exitosa,Lima Centro,16.2
+TX003659,2025-12-26,CL01590,Transferencia,App móvil,4497.44,Exitosa,Miraflores,8.3
+TX004124,2025-12-26,CL00397,Pago de servicios,Banca web,285.25,Exitosa,Lima Centro,16.3
+TX004506,2025-12-26,CL02173,Depósito,Ventanilla,2336.67,Exitosa,Lima Centro,485.6
+TX005129,2025-12-26,CL01978,Depósito,Cajero ATM,490.50,Exitosa,Lima Centro,86.4
+TX005156,2025-12-26,CL00933,Pago de servicios,App móvil,582.81,Exitosa,Miraflores,3.9
+TX005497,2025-12-26,CL00835,Transferencia,App móvil,1201.29,Exitosa,Lima Centro,13.1
+TX005938,2025-12-26,CL01172,Transferencia,App móvil,7390.08,Exitosa,Lima Centro,1.5
+TX006723,2025-12-26,CL02191,Retiro,Cajero ATM,1136.82,Exitosa,Arequipa,20.9
+TX006776,2025-12-26,CL01315,Pago de servicios,App móvil,231.78,Exitosa,Arequipa,8.5
+TX006840,2025-12-26,CL02709,Transferencia,App móvil,162.20,Exitosa,Miraflores,4.5
+TX006888,2025-12-26,CL02332,Pago de servicios,App móvil,888.51,Exitosa,Lima Centro,8.2
+TX007149,2025-12-26,CL00932,Transferencia,App móvil,9383.36,Exitosa,Arequipa,9.0
+TX007284,2025-12-26,CL00545,Transferencia,App móvil,6302.92,Exitosa,San Isidro,9.9
+TX007659,2025-12-26,CL02921,Pago de servicios,App móvil,978.44,Exitosa,San Isidro,8.7
+TX008692,2025-12-26,CL00194,Transferencia,App móvil,388.47,Exitosa,Trujillo,6.5
+TX008735,2025-12-26,CL00878,Retiro,Cajero ATM,815.90,Exitosa,San Isidro,25.4
+TX009115,2025-12-26,CL01759,Pago de servicios,Banca web,392.33,Exitosa,Arequipa,24.9
+TX009164,2025-12-26,CL02687,Transferencia,App móvil,409.78,Exitosa,Lima Centro,12.9
+TX009398,2025-12-26,CL00925,Transferencia,App móvil,9100.55,Exitosa,Lima Centro,8.8
+TX010307,2025-12-26,CL02636,Transferencia,App móvil,8180.29,Exitosa,Arequipa,4.4
+TX010482,2025-12-26,CL02089,Pago de servicios,App móvil,628.05,Exitosa,Miraflores,3.0
+TX010672,2025-12-26,CL02570,Pago de servicios,App móvil,588.48,Exitosa,Arequipa,6.3
+TX011137,2025-12-26,CL01843,Depósito,Cajero ATM,9930.35,Exitosa,Arequipa,31.5
+TX011139,2025-12-26,CL00477,Depósito,Ventanilla,6260.83,Exitosa,Lima Centro,277.3
+TX011290,2025-12-26,CL02069,Retiro,Cajero ATM,765.72,Exitosa,San Isidro,45.0
+TX011622,2025-12-26,CL01902,Transferencia,App móvil,110.34,Fallida,San Isidro,10.0
+TX012481,2025-12-26,CL01470,Retiro,Cajero ATM,1667.60,Exitosa,Lima Centro,82.3
+TX012662,2025-12-26,CL01668,Pago de servicios,Banca web,71.58,Exitosa,San Isidro,14.0
+TX013341,2025-12-26,CL02095,Retiro,Cajero ATM,386.09,Exitosa,Miraflores,78.4
+TX014066,2025-12-26,CL01944,Retiro,Cajero ATM,1278.56,Exitosa,Lima Centro,72.2
+TX014221,2025-12-26,CL01361,Transferencia,App móvil,8226.78,Exitosa,Miraflores,1.8
+TX014485,2025-12-26,CL00191,Transferencia,App móvil,2857.09,Exitosa,Miraflores,7.3
+TX014730,2025-12-26,CL00521,Pago de servicios,Banca web,36.84,Exitosa,Lima Centro,4.4
+TX014739,2025-12-26,CL02457,Pago de servicios,App móvil,454.17,Exitosa,San Isidro,12.5
+TX014892,2025-12-26,CL00259,Transferencia,App móvil,659.92,Exitosa,Lima Centro,9.8
+TX000002,2025-12-27,CL01178,Transferencia,App móvil,4983.62,Exitosa,San Isidro,13.2
+TX000138,2025-12-27,CL02880,Pago de servicios,Banca web,222.13,Exitosa,Arequipa,14.1
+TX000658,2025-12-27,CL00497,Retiro,Cajero ATM,962.06,Exitosa,Arequipa,18.5
+TX000823,2025-12-27,CL02115,Pago de servicios,App móvil,470.15,Exitosa,Lima Centro,13.2
+TX000936,2025-12-27,CL02875,Depósito,Ventanilla,14575.90,Exitosa,San Isidro,254.2
+TX001020,2025-12-27,CL01179,Retiro,Cajero ATM,815.10,Exitosa,Miraflores,52.3
+TX001110,2025-12-27,CL01559,Transferencia,App móvil,6883.10,Exitosa,Lima Centro,11.5
+TX001172,2025-12-27,CL01687,Transferencia,App móvil,8378.31,Exitosa,Lima Centro,14.8
+TX001277,2025-12-27,CL01534,Transferencia,App móvil,5339.90,Exitosa,Arequipa,5.5
+TX001627,2025-12-27,CL02472,Pago de servicios,Banca web,442.04,Exitosa,Arequipa,21.2
+TX001723,2025-12-27,CL01712,Pago de servicios,App móvil,343.00,Exitosa,San Isidro,9.9
+TX001819,2025-12-27,CL02449,Retiro,Cajero ATM,1344.05,Exitosa,San Isidro,17.0
+TX002581,2025-12-27,CL01336,Pago de servicios,App móvil,795.22,Exitosa,San Isidro,1.1
+TX004513,2025-12-27,CL00702,Transferencia,Banca web,8814.16,Exitosa,San Isidro,2.9
+TX004571,2025-12-27,CL01308,Retiro,Cajero ATM,493.14,Exitosa,Miraflores,89.7
+TX006181,2025-12-27,CL01679,Pago de servicios,App móvil,832.57,Exitosa,Lima Centro,10.8
+TX006352,2025-12-27,CL01259,Transferencia,Banca web,3415.33,Exitosa,Miraflores,12.3
+TX006807,2025-12-27,CL01900,Transferencia,App móvil,8561.94,Exitosa,Arequipa,12.6
+TX007205,2025-12-27,CL01935,Transferencia,App móvil,6208.96,Exitosa,San Isidro,11.4
+TX007638,2025-12-27,CL00331,Retiro,Cajero ATM,1213.81,Exitosa,Miraflores,58.9
+TX008312,2025-12-27,CL00484,Pago de servicios,Banca web,615.56,Exitosa,Trujillo,23.8
+TX008562,2025-12-27,CL01940,Retiro,Cajero ATM,1555.10,Exitosa,Lima Centro,72.6
+TX008839,2025-12-27,CL01038,Transferencia,App móvil,8676.34,Exitosa,San Isidro,3.9
+TX009355,2025-12-27,CL00065,Transferencia,App móvil,9545.01,Exitosa,Lima Centro,14.3
+TX009638,2025-12-27,CL00850,Pago de servicios,Banca web,618.74,Exitosa,Arequipa,22.0
+TX010180,2025-12-27,CL02008,Pago de servicios,App móvil,576.02,Exitosa,Arequipa,2.5
+TX010460,2025-12-27,CL00620,Pago de servicios,App móvil,239.08,Exitosa,Lima Centro,1.1
+TX010909,2025-12-27,CL00173,Pago de servicios,App móvil,10.43,Exitosa,San Isidro,1.2
+TX010998,2025-12-27,CL01193,Pago de servicios,App móvil,673.94,Exitosa,Miraflores,3.4
+TX011294,2025-12-27,CL01812,Retiro,Cajero ATM,881.01,Exitosa,San Isidro,47.0
+TX012391,2025-12-27,CL01784,Transferencia,App móvil,2287.75,Exitosa,Miraflores,12.6
+TX012994,2025-12-27,CL01559,Retiro,Cajero ATM,887.26,Exitosa,Miraflores,63.2
+TX013638,2025-12-27,CL00063,Pago de servicios,App móvil,333.85,Exitosa,San Isidro,6.0
+TX013764,2025-12-27,CL00033,Transferencia,App móvil,4309.43,Exitosa,Trujillo,12.5
+TX014403,2025-12-27,CL02249,Transferencia,App móvil,472.98,Exitosa,San Isidro,1.8
+TX000297,2025-12-28,CL02363,Transferencia,App móvil,7427.35,Exitosa,Arequipa,10.2
+TX000341,2025-12-28,CL01714,Retiro,Cajero ATM,428.77,Exitosa,Lima Centro,83.2
+TX000702,2025-12-28,CL01656,Depósito,Ventanilla,13879.00,Exitosa,Miraflores,219.7
+TX000757,2025-12-28,CL01403,Transferencia,App móvil,7040.61,Exitosa,Miraflores,7.3
+TX001197,2025-12-28,CL02058,Transferencia,Banca web,6134.63,Exitosa,San Isidro,21.7
+TX001307,2025-12-28,CL01779,Pago de servicios,Banca web,903.06,Exitosa,Lima Centro,19.8
+TX001351,2025-12-28,CL00957,Retiro,Ventanilla,707.94,Exitosa,Miraflores,152.8
+TX001424,2025-12-28,CL02606,Pago de servicios,Banca web,421.43,Exitosa,Lima Centro,21.3
+TX001608,2025-12-28,CL00984,Transferencia,App móvil,4387.74,Exitosa,Lima Centro,1.4
+TX002041,2025-12-28,CL01182,Pago de servicios,App móvil,761.62,Exitosa,Miraflores,3.8
+TX002374,2025-12-28,CL02317,Transferencia,App móvil,141.89,Exitosa,San Isidro,1.0
+TX002964,2025-12-28,CL02741,Transferencia,App móvil,7679.44,Exitosa,San Isidro,8.7
+TX003061,2025-12-28,CL00518,Depósito,Ventanilla,9057.59,Exitosa,Trujillo,400.7
+TX003384,2025-12-28,CL00080,Transferencia,App móvil,4042.45,Exitosa,Lima Centro,10.7
+TX004520,2025-12-28,CL02008,Transferencia,Banca web,2818.47,Exitosa,San Isidro,20.5
+TX004761,2025-12-28,CL00457,Transferencia,App móvil,3130.05,Exitosa,Lima Centro,3.7
+TX004836,2025-12-28,CL00196,Retiro,Cajero ATM,969.10,Exitosa,Miraflores,49.4
+TX005102,2025-12-28,CL01636,Transferencia,Banca web,2621.05,Exitosa,San Isidro,24.8
+TX005159,2025-12-28,CL02387,Transferencia,App móvil,2723.05,Exitosa,Lima Centro,9.5
+TX005412,2025-12-28,CL01462,Retiro,Cajero ATM,823.66,Exitosa,Lima Centro,84.9
+TX005440,2025-12-28,CL00260,Pago de servicios,App móvil,645.92,Exitosa,Lima Centro,10.6
+TX005554,2025-12-28,CL00403,Pago de servicios,App móvil,569.58,Exitosa,San Isidro,8.1
+TX006457,2025-12-28,CL02060,Retiro,Cajero ATM,1191.37,Exitosa,Lima Centro,82.6
+TX006658,2025-12-28,CL02491,Pago de servicios,Banca web,612.90,Exitosa,Trujillo,23.1
+TX006754,2025-12-28,CL00993,Pago de servicios,Banca web,926.84,Exitosa,Lima Centro,19.6
+TX006931,2025-12-28,CL01779,Transferencia,App móvil,9471.19,Exitosa,Trujillo,9.1
+TX007051,2025-12-28,CL02128,Retiro,Cajero ATM,1222.97,Exitosa,San Isidro,55.1
+TX007152,2025-12-28,CL02575,Transferencia,App móvil,228.41,Exitosa,Miraflores,2.5
+TX007171,2025-12-28,CL00074,Pago de servicios,Banca web,621.56,Exitosa,Trujillo,3.7
+TX008902,2025-12-28,CL00924,Pago de servicios,Banca web,71.63,Exitosa,San Isidro,11.4
+TX009005,2025-12-28,CL02089,Transferencia,Banca web,8344.52,Exitosa,San Isidro,20.2
+TX009112,2025-12-28,CL02685,Retiro,Cajero ATM,77.33,Exitosa,Miraflores,75.3
+TX010237,2025-12-28,CL01386,Transferencia,App móvil,5708.02,Exitosa,San Isidro,10.7
+TX010312,2025-12-28,CL01139,Transferencia,App móvil,9832.27,Exitosa,Lima Centro,9.0
+TX011384,2025-12-28,CL02844,Transferencia,App móvil,6793.01,Exitosa,Arequipa,3.4
+TX012658,2025-12-28,CL02960,Retiro,Cajero ATM,207.97,Exitosa,Miraflores,73.5
+TX012806,2025-12-28,CL01745,Pago de servicios,App móvil,266.02,Exitosa,Miraflores,2.1
+TX012943,2025-12-28,CL00737,Pago de servicios,App móvil,313.41,Exitosa,Arequipa,14.1
+TX013458,2025-12-28,CL01867,Depósito,Ventanilla,9002.49,Exitosa,Miraflores,580.9
+TX013520,2025-12-28,CL00856,Pago de servicios,App móvil,173.10,Exitosa,Lima Centro,1.6
+TX013611,2025-12-28,CL00046,Transferencia,App móvil,1925.78,Exitosa,Trujillo,1.8
+TX013944,2025-12-28,CL01727,Retiro,Cajero ATM,973.89,Exitosa,Miraflores,33.0
+TX013987,2025-12-28,CL02319,Pago de servicios,App móvil,29.81,Exitosa,Arequipa,6.9
+TX014119,2025-12-28,CL00399,Transferencia,App móvil,1497.24,Exitosa,Miraflores,9.4
+TX000237,2025-12-29,CL02438,Pago de servicios,Banca web,435.70,Exitosa,San Isidro,23.6
+TX000420,2025-12-29,CL00475,Transferencia,Banca web,9100.36,Exitosa,Miraflores,7.6
+TX000919,2025-12-29,CL01021,Retiro,Ventanilla,782.23,Exitosa,Arequipa,495.2
+TX000972,2025-12-29,CL02363,Transferencia,App móvil,9341.79,Exitosa,Miraflores,3.2
+TX001938,2025-12-29,CL02816,Pago de servicios,App móvil,199.20,Fallida,Arequipa,13.5
+TX002330,2025-12-29,CL00825,Transferencia,App móvil,4294.64,Exitosa,San Isidro,14.6
+TX002582,2025-12-29,CL00612,Transferencia,Banca web,5861.09,Exitosa,Miraflores,4.4
+TX003775,2025-12-29,CL00051,Pago de servicios,App móvil,594.57,Exitosa,Lima Centro,12.1
+TX003839,2025-12-29,CL02900,Retiro,Cajero ATM,1613.06,Exitosa,Trujillo,53.2
+TX005082,2025-12-29,CL00774,Retiro,Cajero ATM,1074.21,Exitosa,Miraflores,16.6
+TX005154,2025-12-29,CL01889,Depósito,Ventanilla,2951.86,Exitosa,San Isidro,136.7
+TX005214,2025-12-29,CL02151,Pago de servicios,App móvil,528.13,Exitosa,Trujillo,9.6
+TX006066,2025-12-29,CL02618,Retiro,Cajero ATM,1762.37,Exitosa,Arequipa,42.1
+TX006617,2025-12-29,CL00051,Pago de servicios,App móvil,805.13,Exitosa,Arequipa,6.6
+TX008223,2025-12-29,CL01177,Pago de servicios,App móvil,825.14,Exitosa,Trujillo,7.4
+TX008393,2025-12-29,CL01581,Pago de servicios,Banca web,898.62,Exitosa,San Isidro,6.6
+TX008434,2025-12-29,CL01009,Pago de servicios,Banca web,367.96,Exitosa,San Isidro,4.2
+TX008480,2025-12-29,CL02474,Depósito,Ventanilla,12919.84,Exitosa,San Isidro,119.5
+TX008639,2025-12-29,CL02986,Retiro,Cajero ATM,1767.45,Exitosa,Lima Centro,50.2
+TX008844,2025-12-29,CL00534,Transferencia,App móvil,8169.10,Exitosa,Miraflores,4.1
+TX009261,2025-12-29,CL00878,Transferencia,App móvil,3727.57,Exitosa,Arequipa,7.8
+TX009530,2025-12-29,CL02882,Transferencia,App móvil,1549.76,Exitosa,San Isidro,5.0
+TX009847,2025-12-29,CL02117,Retiro,Cajero ATM,549.53,Exitosa,Lima Centro,68.3
+TX010297,2025-12-29,CL02421,Pago de servicios,Banca web,599.36,Exitosa,San Isidro,7.8
+TX012106,2025-12-29,CL02453,Retiro,Cajero ATM,1211.97,Exitosa,San Isidro,23.1
+TX012397,2025-12-29,CL02462,Pago de servicios,App móvil,128.34,Exitosa,San Isidro,10.3
+TX012522,2025-12-29,CL02906,Transferencia,App móvil,3724.81,Exitosa,San Isidro,10.6
+TX013184,2025-12-29,CL00715,Pago de servicios,Banca web,713.16,Exitosa,Lima Centro,4.2
+TX013976,2025-12-29,CL00392,Pago de servicios,App móvil,794.12,Exitosa,San Isidro,5.1
+TX013998,2025-12-29,CL01838,Pago de servicios,App móvil,44.81,Exitosa,San Isidro,13.1
+TX014238,2025-12-29,CL01784,Transferencia,Banca web,3080.93,Exitosa,Lima Centro,15.1
+TX014405,2025-12-29,CL02867,Depósito,Ventanilla,14310.42,Exitosa,Arequipa,379.9
+TX000712,2025-12-30,CL01545,Retiro,Cajero ATM,1160.26,Exitosa,San Isidro,17.7
+TX000866,2025-12-30,CL02115,Transferencia,App móvil,2848.75,Exitosa,Miraflores,5.9
+TX000913,2025-12-30,CL01743,Pago de servicios,Banca web,649.92,Exitosa,Arequipa,24.2
+TX002463,2025-12-30,CL02960,Depósito,Ventanilla,2461.30,Exitosa,Miraflores,254.4
+TX002883,2025-12-30,CL01251,Retiro,Cajero ATM,503.41,Exitosa,Miraflores,69.8
+TX003056,2025-12-30,CL01950,Retiro,Ventanilla,573.52,Exitosa,Lima Centro,371.2
+TX003771,2025-12-30,CL01693,Transferencia,App móvil,2520.15,Exitosa,Arequipa,6.4
+TX004072,2025-12-30,CL01805,Pago de servicios,App móvil,564.99,Exitosa,Lima Centro,12.3
+TX004362,2025-12-30,CL01380,Retiro,Cajero ATM,142.57,Exitosa,Arequipa,64.4
+TX004376,2025-12-30,CL02333,Retiro,Cajero ATM,432.67,Exitosa,Miraflores,55.2
+TX004406,2025-12-30,CL02351,Pago de servicios,App móvil,86.38,Exitosa,San Isidro,11.3
+TX004631,2025-12-30,CL01053,Transferencia,App móvil,6585.68,Exitosa,Lima Centro,4.4
+TX004637,2025-12-30,CL00633,Pago de servicios,Banca web,838.04,Exitosa,San Isidro,11.3
+TX004787,2025-12-30,CL01351,Pago de servicios,App móvil,481.50,Exitosa,Trujillo,10.5
+TX004817,2025-12-30,CL02442,Pago de servicios,App móvil,146.55,Exitosa,Trujillo,10.7
+TX005625,2025-12-30,CL02059,Depósito,Ventanilla,11528.67,Exitosa,San Isidro,139.5
+TX005920,2025-12-30,CL02209,Pago de servicios,App móvil,310.84,Exitosa,Arequipa,13.9
+TX006118,2025-12-30,CL00522,Pago de servicios,Banca web,577.94,Exitosa,Trujillo,6.1
+TX006294,2025-12-30,CL00621,Transferencia,App móvil,9942.81,Exitosa,Miraflores,1.4
+TX006372,2025-12-30,CL01312,Pago de servicios,App móvil,806.34,Exitosa,San Isidro,7.7
+TX006726,2025-12-30,CL00737,Transferencia,Banca web,4293.83,Exitosa,Arequipa,8.6
+TX007949,2025-12-30,CL01988,Transferencia,App móvil,6114.29,Exitosa,Miraflores,4.0
+TX008047,2025-12-30,CL01255,Pago de servicios,App móvil,950.98,Exitosa,Arequipa,10.3
+TX008334,2025-12-30,CL00614,Pago de servicios,App móvil,812.83,Exitosa,Miraflores,4.2
+TX008664,2025-12-30,CL02982,Pago de servicios,Banca web,842.26,Exitosa,Miraflores,19.3
+TX008709,2025-12-30,CL02710,Retiro,Cajero ATM,1395.53,Exitosa,Miraflores,41.7
+TX009222,2025-12-30,CL02564,Pago de servicios,Banca web,248.31,Exitosa,San Isidro,18.6
+TX009274,2025-12-30,CL00870,Pago de servicios,Banca web,446.02,Exitosa,Miraflores,9.6
+TX010322,2025-12-30,CL01347,Pago de servicios,App móvil,277.45,Exitosa,Trujillo,14.8
+TX011015,2025-12-30,CL00142,Retiro,Cajero ATM,1592.93,Exitosa,Lima Centro,80.9
+TX011385,2025-12-30,CL01310,Transferencia,App móvil,7678.06,Exitosa,Trujillo,12.1
+TX011596,2025-12-30,CL02651,Transferencia,App móvil,2908.69,Exitosa,San Isidro,9.7
+TX012236,2025-12-30,CL00370,Retiro,Ventanilla,1063.73,Exitosa,Miraflores,118.4
+TX012272,2025-12-30,CL01523,Pago de servicios,App móvil,491.48,Exitosa,Arequipa,1.6
+TX012441,2025-12-30,CL02699,Transferencia,App móvil,5112.43,Exitosa,Miraflores,5.3
+TX012451,2025-12-30,CL01563,Pago de servicios,App móvil,99.99,Exitosa,Miraflores,13.6
+TX012457,2025-12-30,CL01759,Pago de servicios,App móvil,297.38,Exitosa,Miraflores,5.6
+TX012812,2025-12-30,CL02431,Transferencia,App móvil,1622.86,Exitosa,Trujillo,7.1
+TX013460,2025-12-30,CL02449,Transferencia,App móvil,254.39,Exitosa,San Isidro,2.8
+TX013533,2025-12-30,CL02145,Retiro,Cajero ATM,1467.14,Exitosa,Trujillo,38.4
+TX013686,2025-12-30,CL02887,Transferencia,App móvil,290.55,Exitosa,San Isidro,10.5
+TX014174,2025-12-30,CL02810,Transferencia,App móvil,9288.93,Exitosa,Miraflores,2.3
+TX014612,2025-12-30,CL01993,Retiro,Cajero ATM,1429.58,Exitosa,Trujillo,76.3
+TX014720,2025-12-30,CL02875,Pago de servicios,Banca web,745.67,Exitosa,Lima Centro,4.1
+TX000049,2025-12-31,CL02241,Retiro,Ventanilla,1422.37,Exitosa,Trujillo,230.0
+TX000130,2025-12-31,CL01939,Transferencia,App móvil,5878.65,Exitosa,Trujillo,8.2
+TX000585,2025-12-31,CL00108,Transferencia,App móvil,8714.97,Exitosa,San Isidro,10.1
+TX002236,2025-12-31,CL01483,Retiro,Cajero ATM,1850.03,Exitosa,Miraflores,70.7
+TX002521,2025-12-31,CL00968,Retiro,Cajero ATM,1461.68,Exitosa,Lima Centro,71.8
+TX003552,2025-12-31,CL00058,Transferencia,App móvil,8822.59,Exitosa,Miraflores,3.8
+TX003635,2025-12-31,CL02027,Pago de servicios,App móvil,808.50,Exitosa,Arequipa,14.9
+TX004448,2025-12-31,CL00993,Retiro,Ventanilla,1659.83,Exitosa,San Isidro,208.3
+TX004497,2025-12-31,CL02302,Transferencia,Banca web,1329.78,Exitosa,Arequipa,16.2
+TX004673,2025-12-31,CL00100,Retiro,Cajero ATM,1371.09,Exitosa,Miraflores,48.1
+TX004711,2025-12-31,CL01005,Pago de servicios,Banca web,459.55,Exitosa,Trujillo,6.7
+TX004869,2025-12-31,CL01718,Transferencia,Banca web,8988.11,Exitosa,San Isidro,9.2
+TX004871,2025-12-31,CL00934,Transferencia,App móvil,341.16,Exitosa,Lima Centro,2.7
+TX005339,2025-12-31,CL01935,Pago de servicios,App móvil,940.85,Exitosa,Lima Centro,8.2
+TX005364,2025-12-31,CL01261,Transferencia,App móvil,8167.37,Exitosa,Lima Centro,1.2
+TX005615,2025-12-31,CL02534,Depósito,Cajero ATM,6171.93,Exitosa,Arequipa,57.8
+TX005993,2025-12-31,CL01251,Retiro,Cajero ATM,1880.90,Fallida,Miraflores,77.1
+TX006203,2025-12-31,CL01315,Transferencia,App móvil,4452.47,Exitosa,Miraflores,4.0
+TX006227,2025-12-31,CL01286,Pago de servicios,App móvil,135.57,Exitosa,San Isidro,5.3
+TX006707,2025-12-31,CL01217,Transferencia,App móvil,5145.44,Exitosa,Lima Centro,5.2
+TX006799,2025-12-31,CL02132,Transferencia,App móvil,6366.98,Exitosa,San Isidro,8.5
+TX007549,2025-12-31,CL02686,Retiro,Ventanilla,356.38,Exitosa,Miraflores,143.0
+TX008650,2025-12-31,CL00733,Retiro,Cajero ATM,1946.24,Exitosa,Arequipa,27.1
+TX008771,2025-12-31,CL02178,Pago de servicios,App móvil,697.66,Exitosa,Miraflores,3.5
+TX008931,2025-12-31,CL01256,Pago de servicios,App móvil,153.09,Exitosa,San Isidro,9.3
+TX009483,2025-12-31,CL01595,Transferencia,Banca web,9756.48,Exitosa,San Isidro,14.9
+TX009486,2025-12-31,CL00605,Transferencia,App móvil,8802.57,Exitosa,Miraflores,13.7
+TX009522,2025-12-31,CL00544,Pago de servicios,App móvil,442.10,Exitosa,Miraflores,12.8
+TX009713,2025-12-31,CL01378,Pago de servicios,App móvil,249.25,Exitosa,Lima Centro,10.8
+TX009793,2025-12-31,CL01843,Retiro,Cajero ATM,752.21,Fallida,Lima Centro,27.4
+TX010506,2025-12-31,CL02998,Transferencia,Banca web,5666.90,Exitosa,Miraflores,14.1
+TX010662,2025-12-31,CL00564,Retiro,Ventanilla,270.70,Fallida,Lima Centro,115.8
+TX010793,2025-12-31,CL01803,Retiro,Cajero ATM,300.74,Exitosa,Arequipa,76.4
+TX011421,2025-12-31,CL00565,Transferencia,App móvil,2148.30,Exitosa,Arequipa,11.3
+TX011792,2025-12-31,CL02665,Transferencia,App móvil,8903.96,Exitosa,Miraflores,7.3
+TX011896,2025-12-31,CL00546,Transferencia,App móvil,1995.96,Exitosa,San Isidro,4.1
+TX012029,2025-12-31,CL01938,Transferencia,App móvil,1550.26,Exitosa,Arequipa,1.7
+TX012214,2025-12-31,CL00263,Pago de servicios,Banca web,360.52,Exitosa,Lima Centro,6.5
+TX012476,2025-12-31,CL00600,Pago de servicios,App móvil,979.95,Exitosa,San Isidro,10.9
+TX012574,2025-12-31,CL01352,Pago de servicios,App móvil,258.42,Exitosa,San Isidro,14.1
+TX013141,2025-12-31,CL01607,Retiro,Cajero ATM,1103.89,Fallida,San Isidro,39.4
+TX013343,2025-12-31,CL02470,Transferencia,App móvil,7144.51,Exitosa,San Isidro,6.1
+TX013530,2025-12-31,CL01940,Transferencia,App móvil,5001.93,Exitosa,Miraflores,1.2
+TX013814,2025-12-31,CL02533,Retiro,Cajero ATM,391.75,Fallida,Miraflores,26.1
+TX013960,2025-12-31,CL02224,Pago de servicios,App móvil,448.19,Exitosa,Lima Centro,11.8
+TX014235,2025-12-31,CL00475,Transferencia,App móvil,7374.31,Exitosa,San Isidro,10.3
+TX014700,2025-12-31,CL02785,Pago de servicios,App móvil,285.69,Fallida,Arequipa,14.9
+TX014794,2025-12-31,CL00262,Retiro,Cajero ATM,1009.50,Exitosa,Lima Centro,15.9
