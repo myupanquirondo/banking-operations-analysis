@@ -30,6 +30,15 @@ evitando repetir procesos y manteniendo la trazabilidad del proyecto.
 | 2026-12-23 | 1.3.05 | Validación de transacciones | COMPLETADO | Se verificaron 15000 identificadores únicos, 0 duplicados y 0 errores de validación. |
 | 2026-12-23 | 1.3.06 | Comprobación de reproducibilidad | COMPLETADO | Se compararon los hashes SHA-256 antes y después de regenerar los archivos, sin encontrar diferencias. |
 | 2026-12-23 | 1.3 | Generación y validación del dataset base | COMPLETADO | Se obtuvieron 12 CSV reproducibles, 2975 clientes únicos y una tasa de fallos del 4.20%. |
+| 2026-12-25 | 1.4.01 | Definición de errores controlados | COMPLETADO | Se establecieron seis tipos de errores y 110 incidencias previstas. |
+| 2026-12-25 | 1.4.02 | Creación de archivos de trabajo | COMPLETADO | Se crearon inyectar_errores.py y reglas_inyeccion.md. |
+| 2026-12-25 | 1.4.03 | Desarrollo del programa de inyección | COMPLETADO | Se desarrolló el programa y se comprobó su sintaxis. |
+| 2026-12-25 | 1.4.04 | Documentación de reglas de inyección | COMPLETADO | Se documentaron las cantidades, modificaciones y tratamientos esperados. |
+| 2026-12-25 | 1.4.05 | Ejecución de la inyección | COMPLETADO | Se obtuvieron 15030 registros y 110 incidencias. |
+| 2026-12-25 | 1.4.06 | Validación independiente de errores | COMPLETADO | Se verificaron las cantidades mediante PowerShell. |
+| 2026-12-25 | 1.4.07 | Comprobación de reproducibilidad | COMPLETADO | Se compararon los hashes SHA-256 de 13 archivos sin encontrar diferencias. |
+| 2026-12-25 | 1.4.08 | Eliminación de la copia temporal | COMPLETADO | Se eliminó la copia de prueba sin modificar el proyecto principal. |
+| 2026-12-25 | 1.4.09 | Documentación de resultados | COMPLETADO | Se registraron los resultados de ejecución, validación y reproducibilidad en reglas_inyeccion.md. |
 
 
 
@@ -50,6 +59,12 @@ evitando repetir procesos y manteniendo la trazabilidad del proyecto.
 | D011 | 2026-12-23 | Eliminar el archivo .gitkeep de data/raw/. | Evitar interferencias durante la importación de archivos CSV. |
 | D012 | 2026-12-23 | Implementar un script independiente de validación. | Comprobar automáticamente la calidad de los datos base. |
 | D013 | 2026-12-23 | Utilizar hashes SHA-256 para comprobar la reproducibilidad. | Verificar que los archivos regenerados tengan contenido idéntico. |
+| D014 | 2026-12-25 | Utilizar la semilla 20261225 para la inyección de errores. | Garantizar la reproducibilidad del proceso. |
+| D015 | 2026-12-25 | Introducir 110 incidencias sin repetir identificadores afectados. | Facilitar la identificación y validación de los errores. |
+| D016 | 2026-12-25 | Generar un registro independiente de incidencias. | Mantener la trazabilidad de las modificaciones. |
+| D017 | 2026-12-25 | Conservar la versión limpia del dataset en el historial de Git. | Permitir la recuperación de los datos originales. |
+| D018 | 2026-12-25 | Utilizar Git Worktree para comprobar la reproducibilidad. | Realizar pruebas independientes sin modificar el proyecto principal. |
+| D019 | 2026-12-25 | Separar los registros inválidos sin inventar valores. | Mantener la integridad y transparencia del análisis. |
 
 
 
