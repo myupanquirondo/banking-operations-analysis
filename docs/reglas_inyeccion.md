@@ -126,3 +126,63 @@ accidentales o inconsistencias.
 Todas las transacciones son completamente sintéticas.
 Los errores introducidos no corresponden a operaciones
 bancarias reales ni a información personal de clientes.
+
+## 11. Resultados de ejecución y validación
+
+Fecha de ejecución: 25/12/2026.
+
+El programa de inyección se ejecutó correctamente y los
+resultados obtenidos coincidieron con las cantidades
+establecidas durante la planificación.
+
+| Indicador | Esperado | Obtenido | Estado |
+|---|---:|---:|---|
+| Archivos CSV | 12 | 12 | Correcto |
+| Registros totales | 15030 | 15030 | Correcto |
+| Identificadores únicos | 15000 | 15000 | Correcto |
+| Registros duplicados adicionales | 30 | 30 | Correcto |
+| Montos vacíos | 20 | 20 | Correcto |
+| Fechas inválidas introducidas | 15 | 15 | Correcto |
+| Agencias inconsistentes | 25 | 25 | Correcto |
+| Estados desconocidos | 10 | 10 | Correcto |
+| Tiempos negativos | 10 | 10 | Correcto |
+| Incidencias registradas | 110 | 110 | Correcto |
+| Identificadores únicos afectados | 110 | 110 | Correcto |
+
+La validación independiente se realizó mediante PowerShell,
+comprobando directamente los archivos CSV y el registro
+de incidencias generado.
+
+## 12. Comprobación de reproducibilidad
+
+Se creó una copia temporal del proyecto mediante Git
+Worktree utilizando el commit e8d24a4.
+
+El programa de inyección se ejecutó nuevamente en la copia
+temporal con la semilla 20261225.
+
+Se calcularon y compararon los hashes SHA-256 de los
+siguientes archivos:
+
+- Los 12 archivos CSV de transacciones mensuales.
+- El archivo registro_inyeccion.csv.
+
+Resultado: los 13 archivos presentaron hashes idénticos,
+sin diferencias entre ambas ejecuciones.
+
+La prueba confirmó la reproducibilidad del proceso de
+inyección bajo las condiciones verificadas, sin modificar
+los archivos del proyecto principal.
+
+## 13. Estado de los datos
+
+Los archivos ubicados en data/raw/ contienen las incidencias
+controladas y serán utilizados como fuente de datos para
+la limpieza mediante Power Query.
+
+La versión limpia original permanece disponible en el
+historial de Git, en el commit 2848187.
+
+Los registros válidos esperados después de la limpieza
+son 14945. Esta cantidad deberá comprobarse posteriormente
+en Excel.
