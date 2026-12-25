@@ -1,0 +1,111 @@
+archivo,id_transaccion,tipo_error,campo,valor_original,valor_modificado
+transacciones_2026_10.csv,TX013106,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_04.csv,TX006369,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_10.csv,TX008598,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_08.csv,TX007814,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2025_12.csv,TX001068,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_02.csv,TX007513,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_08.csv,TX009316,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_01.csv,TX010216,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_03.csv,TX008653,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_01.csv,TX001573,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_07.csv,TX014145,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2025_12.csv,TX013634,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_03.csv,TX005998,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_06.csv,TX009250,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_02.csv,TX013997,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_07.csv,TX002812,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2025_11.csv,TX003306,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_04.csv,TX011617,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_04.csv,TX000527,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_09.csv,TX007444,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_04.csv,TX003522,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2025_12.csv,TX007726,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_02.csv,TX013309,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_06.csv,TX012831,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_08.csv,TX010549,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_08.csv,TX014935,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_08.csv,TX003798,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_01.csv,TX002836,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_06.csv,TX009831,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_01.csv,TX002695,duplicado,fila_completa,1 registro,2 registros idénticos
+transacciones_2026_02.csv,TX000949,monto_vacio,monto,1081.91,
+transacciones_2026_04.csv,TX012306,monto_vacio,monto,5594.97,
+transacciones_2026_08.csv,TX007266,monto_vacio,monto,169.01,
+transacciones_2026_03.csv,TX010548,monto_vacio,monto,3189.74,
+transacciones_2026_04.csv,TX003182,monto_vacio,monto,1369.84,
+transacciones_2026_01.csv,TX002349,monto_vacio,monto,7844.03,
+transacciones_2026_04.csv,TX005955,monto_vacio,monto,1994.48,
+transacciones_2026_09.csv,TX014619,monto_vacio,monto,8190.94,
+transacciones_2026_10.csv,TX007464,monto_vacio,monto,364.80,
+transacciones_2025_11.csv,TX010462,monto_vacio,monto,7932.90,
+transacciones_2026_06.csv,TX014013,monto_vacio,monto,9111.56,
+transacciones_2026_01.csv,TX003967,monto_vacio,monto,9617.90,
+transacciones_2026_09.csv,TX007636,monto_vacio,monto,1636.17,
+transacciones_2026_04.csv,TX009166,monto_vacio,monto,6445.00,
+transacciones_2026_02.csv,TX013715,monto_vacio,monto,265.62,
+transacciones_2026_06.csv,TX002363,monto_vacio,monto,241.86,
+transacciones_2026_10.csv,TX006230,monto_vacio,monto,7165.60,
+transacciones_2026_10.csv,TX010961,monto_vacio,monto,1571.16,
+transacciones_2026_02.csv,TX006833,monto_vacio,monto,631.30,
+transacciones_2026_08.csv,TX002036,monto_vacio,monto,77.79,
+transacciones_2026_10.csv,TX005592,fecha_invalida,fecha,2026-10-12,2026-02-30
+transacciones_2026_10.csv,TX008642,fecha_invalida,fecha,2026-10-02,2026-02-30
+transacciones_2026_05.csv,TX006935,fecha_invalida,fecha,2026-05-14,2026-02-30
+transacciones_2026_06.csv,TX008515,fecha_invalida,fecha,2026-06-04,2026-02-30
+transacciones_2026_05.csv,TX003199,fecha_invalida,fecha,2026-05-23,2026-02-30
+transacciones_2026_02.csv,TX012498,fecha_invalida,fecha,2026-02-27,2026-02-30
+transacciones_2026_01.csv,TX010723,fecha_invalida,fecha,2026-01-12,2026-02-30
+transacciones_2026_10.csv,TX007437,fecha_invalida,fecha,2026-10-02,2026-02-30
+transacciones_2025_11.csv,TX002124,fecha_invalida,fecha,2025-11-02,2026-02-30
+transacciones_2026_05.csv,TX013410,fecha_invalida,fecha,2026-05-08,2026-02-30
+transacciones_2025_11.csv,TX009617,fecha_invalida,fecha,2025-11-29,2026-02-30
+transacciones_2025_11.csv,TX000472,fecha_invalida,fecha,2025-11-22,2026-02-30
+transacciones_2026_08.csv,TX013482,fecha_invalida,fecha,2026-08-09,2026-02-30
+transacciones_2026_03.csv,TX001607,fecha_invalida,fecha,2026-03-13,2026-02-30
+transacciones_2026_06.csv,TX000616,fecha_invalida,fecha,2026-06-16,2026-02-30
+transacciones_2026_03.csv,TX013318,agencia_inconsistente,agencia,San Isidro,SAN ISIDRO
+transacciones_2026_02.csv,TX004026,agencia_inconsistente,agencia,Lima Centro, lima centro 
+transacciones_2026_05.csv,TX004087,agencia_inconsistente,agencia,Lima Centro, lima centro 
+transacciones_2026_09.csv,TX009912,agencia_inconsistente,agencia,Miraflores,miraflores
+transacciones_2025_12.csv,TX001664,agencia_inconsistente,agencia,San Isidro,SAN ISIDRO
+transacciones_2026_03.csv,TX014027,agencia_inconsistente,agencia,Trujillo, trujillo 
+transacciones_2026_08.csv,TX003693,agencia_inconsistente,agencia,Arequipa,AREQUIPA
+transacciones_2026_08.csv,TX006753,agencia_inconsistente,agencia,San Isidro,SAN ISIDRO
+transacciones_2026_03.csv,TX000151,agencia_inconsistente,agencia,San Isidro,SAN ISIDRO
+transacciones_2025_12.csv,TX012575,agencia_inconsistente,agencia,Lima Centro, lima centro 
+transacciones_2026_03.csv,TX011829,agencia_inconsistente,agencia,Miraflores,miraflores
+transacciones_2026_09.csv,TX006029,agencia_inconsistente,agencia,Miraflores,miraflores
+transacciones_2026_09.csv,TX001550,agencia_inconsistente,agencia,San Isidro,SAN ISIDRO
+transacciones_2026_05.csv,TX008015,agencia_inconsistente,agencia,Trujillo, trujillo 
+transacciones_2026_02.csv,TX010252,agencia_inconsistente,agencia,San Isidro,SAN ISIDRO
+transacciones_2026_09.csv,TX008715,agencia_inconsistente,agencia,Lima Centro, lima centro 
+transacciones_2026_09.csv,TX001501,agencia_inconsistente,agencia,Arequipa,AREQUIPA
+transacciones_2026_09.csv,TX003840,agencia_inconsistente,agencia,Lima Centro, lima centro 
+transacciones_2026_02.csv,TX013095,agencia_inconsistente,agencia,Miraflores,miraflores
+transacciones_2026_01.csv,TX000746,agencia_inconsistente,agencia,Lima Centro, lima centro 
+transacciones_2026_01.csv,TX009759,agencia_inconsistente,agencia,San Isidro,SAN ISIDRO
+transacciones_2026_10.csv,TX011811,agencia_inconsistente,agencia,San Isidro,SAN ISIDRO
+transacciones_2025_11.csv,TX006322,agencia_inconsistente,agencia,San Isidro,SAN ISIDRO
+transacciones_2026_09.csv,TX007502,agencia_inconsistente,agencia,San Isidro,SAN ISIDRO
+transacciones_2026_08.csv,TX007844,agencia_inconsistente,agencia,San Isidro,SAN ISIDRO
+transacciones_2026_06.csv,TX009546,estado_desconocido,estado,Exitosa,Desconocido
+transacciones_2026_03.csv,TX010608,estado_desconocido,estado,Exitosa,Desconocido
+transacciones_2026_05.csv,TX009972,estado_desconocido,estado,Exitosa,Desconocido
+transacciones_2026_10.csv,TX014471,estado_desconocido,estado,Exitosa,Desconocido
+transacciones_2026_10.csv,TX006661,estado_desconocido,estado,Exitosa,Desconocido
+transacciones_2025_11.csv,TX005547,estado_desconocido,estado,Exitosa,Desconocido
+transacciones_2026_02.csv,TX008163,estado_desconocido,estado,Fallida,Desconocido
+transacciones_2026_04.csv,TX000466,estado_desconocido,estado,Exitosa,Desconocido
+transacciones_2026_06.csv,TX013035,estado_desconocido,estado,Exitosa,Desconocido
+transacciones_2026_06.csv,TX000131,estado_desconocido,estado,Exitosa,Desconocido
+transacciones_2026_08.csv,TX014439,tiempo_negativo,tiempo_proceso_seg,9.0,-5.0
+transacciones_2026_08.csv,TX003445,tiempo_negativo,tiempo_proceso_seg,36.0,-5.0
+transacciones_2026_06.csv,TX004498,tiempo_negativo,tiempo_proceso_seg,4.9,-5.0
+transacciones_2026_07.csv,TX010751,tiempo_negativo,tiempo_proceso_seg,7.6,-5.0
+transacciones_2026_10.csv,TX011279,tiempo_negativo,tiempo_proceso_seg,204.8,-5.0
+transacciones_2026_09.csv,TX006177,tiempo_negativo,tiempo_proceso_seg,13.8,-5.0
+transacciones_2026_03.csv,TX006260,tiempo_negativo,tiempo_proceso_seg,11.6,-5.0
+transacciones_2026_01.csv,TX012570,tiempo_negativo,tiempo_proceso_seg,7.0,-5.0
+transacciones_2026_04.csv,TX005783,tiempo_negativo,tiempo_proceso_seg,214.7,-5.0
+transacciones_2026_02.csv,TX005064,tiempo_negativo,tiempo_proceso_seg,13.6,-5.0

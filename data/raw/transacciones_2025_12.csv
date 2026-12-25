@@ -706,7 +706,7 @@ TX014729,2025-12-18,CL01416,Transferencia,App móvil,3066.89,Exitosa,San Isidro,
 TX000367,2025-12-19,CL01124,Retiro,Cajero ATM,351.79,Exitosa,Lima Centro,15.1
 TX001025,2025-12-19,CL01100,Pago de servicios,Banca web,267.24,Exitosa,Miraflores,24.0
 TX001541,2025-12-19,CL02491,Retiro,Cajero ATM,1163.02,Exitosa,Lima Centro,58.7
-TX001664,2025-12-19,CL01764,Depósito,Cajero ATM,5999.94,Exitosa,San Isidro,59.2
+TX001664,2025-12-19,CL01764,Depósito,Cajero ATM,5999.94,Exitosa,SAN ISIDRO,59.2
 TX002718,2025-12-19,CL01327,Pago de servicios,App móvil,486.28,Exitosa,Lima Centro,14.8
 TX002738,2025-12-19,CL01143,Retiro,Ventanilla,1678.87,Exitosa,Arequipa,340.3
 TX003163,2025-12-19,CL00247,Pago de servicios,Banca web,716.31,Exitosa,Lima Centro,14.9
@@ -930,7 +930,7 @@ TX011749,2025-12-24,CL00358,Retiro,Cajero ATM,1415.30,Exitosa,Lima Centro,61.8
 TX011987,2025-12-24,CL02103,Transferencia,Banca web,2973.73,Exitosa,Lima Centro,12.8
 TX012137,2025-12-24,CL02199,Retiro,Cajero ATM,37.16,Exitosa,San Isidro,22.8
 TX012175,2025-12-24,CL01821,Pago de servicios,Banca web,826.09,Exitosa,Miraflores,7.1
-TX012575,2025-12-24,CL02186,Transferencia,App móvil,7993.90,Exitosa,Lima Centro,5.6
+TX012575,2025-12-24,CL02186,Transferencia,App móvil,7993.90,Exitosa, lima centro ,5.6
 TX012767,2025-12-24,CL01938,Transferencia,App móvil,7893.81,Exitosa,San Isidro,13.1
 TX012820,2025-12-24,CL02314,Transferencia,Banca web,3264.54,Exitosa,Arequipa,7.5
 TX012934,2025-12-24,CL01392,Retiro,Ventanilla,1849.11,Exitosa,Miraflores,521.3
@@ -1228,3 +1228,6 @@ TX013960,2025-12-31,CL02224,Pago de servicios,App móvil,448.19,Exitosa,Lima Cen
 TX014235,2025-12-31,CL00475,Transferencia,App móvil,7374.31,Exitosa,San Isidro,10.3
 TX014700,2025-12-31,CL02785,Pago de servicios,App móvil,285.69,Fallida,Arequipa,14.9
 TX014794,2025-12-31,CL00262,Retiro,Cajero ATM,1009.50,Exitosa,Lima Centro,15.9
+TX001068,2025-12-08,CL02972,Transferencia,App móvil,7790.21,Exitosa,Miraflores,12.3
+TX013634,2025-12-03,CL00785,Pago de servicios,Banca web,243.98,Exitosa,San Isidro,7.0
+TX007726,2025-12-08,CL02884,Depósito,Cajero ATM,75.64,Exitosa,San Isidro,38.0
