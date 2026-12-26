@@ -39,8 +39,26 @@ evitando repetir procesos y manteniendo la trazabilidad del proyecto.
 | 2026-12-25 | 1.4.07 | Comprobación de reproducibilidad | COMPLETADO | Se compararon los hashes SHA-256 de 13 archivos sin encontrar diferencias. |
 | 2026-12-25 | 1.4.08 | Eliminación de la copia temporal | COMPLETADO | Se eliminó la copia de prueba sin modificar el proyecto principal. |
 | 2026-12-25 | 1.4.09 | Documentación de resultados | COMPLETADO | Se registraron los resultados de ejecución, validación y reproducibilidad en reglas_inyeccion.md. |
-
-
+| 2026-12-25 | 2.1 | Creación del libro de Excel | COMPLETADO | Se creó operaciones_bancarias.xlsx con las siete hojas del proyecto. |
+| 2026-12-25 | 2.1 | Importación y consolidación de archivos CSV | COMPLETADO | Se creó q_raw y se consolidaron 12 archivos CSV con 15030 registros. |
+| 2026-12-25 | 2.2 | Conversión de tipos de datos | COMPLETADO | Se creó q_staging y se convirtieron los campos de fecha, monto y tiempo de procesamiento. |
+| 2026-12-25 | 2.2 | Validación de conversiones | COMPLETADO | Se identificaron 15 fechas inválidas, 20 montos inválidos o vacíos y 10 tiempos negativos. |
+| 2026-12-25 | 2.3 | Identificación de duplicados | COMPLETADO | Se creó q_duplicados y se identificaron 30 copias duplicadas exactas y 0 conflictos de datos. |
+| 2026-12-25 | 2.3 | Eliminación de copias duplicadas | COMPLETADO | Se retiraron 30 copias exactas y se conservaron 15000 registros. |
+| 2026-12-25 | 2.3 | Normalización de agencias | COMPLETADO | Se creó tbl_agencias, se corrigieron 25 registros y no quedaron agencias sin equivalencia. |
+| 2026-12-25 | 2.3 | Validación de reglas de negocio | COMPLETADO | Se incorporó el campo motivo_revision para identificar los registros inválidos. |
+| 2026-12-25 | 2.3 | Separación de registros para revisión | COMPLETADO | Se creó q_revision con 55 registros inválidos y sus motivos de revisión. |
+| 2026-12-25 | 2.3 | Creación de la base limpia | COMPLETADO | Se creó q_limpia con 14945 transacciones válidas y 11 campos finales. |
+| 2026-12-25 | 2.3 | Creación del campo mes | COMPLETADO | Se generó el primer día del mes de cada transacción mediante Power Query. |
+| 2026-12-26 | 2.3 | Configuración de carga de consultas | COMPLETADO | Se cargaron las tablas finales en las hojas BASE_LIMPIA y CALIDAD. |
+| 2026-12-26 | 2.3 | Creación del resumen de calidad | COMPLETADO | Se creó q_calidad con 15 controles cuyos resultados coincidieron con los valores esperados. |
+| 2026-12-26 | 2.3 | Publicación de los cambios en GitHub | COMPLETADO | Se registró la limpieza y validación mediante el commit 845bf53. |
+| 2026-12-26 | 2.3 | Organización de las hojas de Excel | COMPLETADO | Se eliminaron cinco hojas auxiliares vacías y se conservaron las siete hojas del proyecto y las 11 consultas. |
+| 2026-12-26 | 2.4 | Verificación de actualización de consultas | COMPLETADO | Se ejecutó Refresh All y los 15 controles de calidad conservaron el resultado CORRECTO. |
+| 2026-12-26 | 2.4 | Conciliación de registros | COMPLETADO | Se verificó que 15030 registros originales corresponden a 30 copias retiradas, 55 registros para revisión y 14945 registros válidos. |
+| 2026-12-26 | 2.4 | Verificación de integridad de archivos de origen | COMPLETADO | Se comprobó mediante Git que los archivos CSV y el registro de inyección no presentaban diferencias respecto al commit 196b7bc. |
+| 2026-12-26 | 2.4 | Publicación del libro organizado | COMPLETADO | Se registraron los cambios mediante el commit af546f3. |
+| 2026-12-26 | 2.4 | Actualización del diccionario de datos | COMPLETADO | Se documentaron los campos finales y las reglas de calidad mediante el commit 675e24a. |
 
 ## Registro de decisiones
 
@@ -65,8 +83,19 @@ evitando repetir procesos y manteniendo la trazabilidad del proyecto.
 | D017 | 2026-12-25 | Conservar la versión limpia del dataset en el historial de Git. | Permitir la recuperación de los datos originales. |
 | D018 | 2026-12-25 | Utilizar Git Worktree para comprobar la reproducibilidad. | Realizar pruebas independientes sin modificar el proyecto principal. |
 | D019 | 2026-12-25 | Separar los registros inválidos sin inventar valores. | Mantener la integridad y transparencia del análisis. |
-
-
+| D020 | 2026-12-25 | Utilizar Power Query para consolidar, limpiar y transformar los datos. | Automatizar el procesamiento sin modificar manualmente los archivos de origen. |
+| D021 | 2026-12-25 | Conservar el nombre del archivo de origen en cada registro. | Mantener la trazabilidad de las transacciones. |
+| D022 | 2026-12-25 | Utilizar la configuración regional en-US para las conversiones correspondientes. | Interpretar correctamente los formatos de fecha y los separadores decimales de los archivos CSV. |
+| D023 | 2026-12-25 | Separar la importación y la transformación mediante consultas independientes. | Facilitar el mantenimiento y la revisión de cada etapa del procesamiento. |
+| D024 | 2026-12-25 | Diferenciar las copias duplicadas exactas de los conflictos de datos. | Evitar la eliminación de registros con información contradictoria sin una revisión previa. |
+| D025 | 2026-12-25 | Utilizar una tabla de equivalencias para normalizar las agencias. | Estandarizar los nombres de las agencias sin perder la trazabilidad de las correcciones. |
+| D026 | 2026-12-25 | Conservar las operaciones fallidas que cumplan las reglas de calidad. | Diferenciar los fallos operativos de los errores de calidad de datos. |
+| D027 | 2026-12-25 | Generar el campo mes mediante el primer día del mes de cada transacción. | Facilitar la agrupación cronológica y el análisis mensual. |
+| D028 | 2026-12-26 | Mantener las consultas intermedias como conexiones. | Evitar tablas y hojas innecesarias dentro del libro de Excel. |
+| D029 | 2026-12-26 | Cargar la base limpia y las tablas de auditoría en hojas independientes según su propósito. | Separar los datos destinados al análisis de los controles de calidad. |
+| D030 | 2026-12-26 | Implementar 15 controles automáticos de calidad. | Comparar los resultados obtenidos con los valores esperados del dataset actual. |
+| D031 | 2026-12-26 | Verificar el funcionamiento de las consultas mediante Refresh All. | Comprobar que el procesamiento conserva los resultados esperados al actualizar los archivos de origen actuales. |
+| D032 | 2026-12-26 | Documentar la dependencia de la ruta local de los archivos CSV. | Será necesario configurar la ruta de origen al ejecutar la actualización de Power Query en otra computadora. |
 
 ## Reglas de seguimiento
 
