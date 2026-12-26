@@ -9,6 +9,9 @@ a través de diferentes canales y agencias de un banco peruano.
 
 - Periodo: 01/11/2025 al 31/10/2026.
 - Cantidad base: 15 000 transacciones.
+- Registros después de la inyección de errores: 15 030.
+- Registros separados para revisión: 55.
+- Transacciones válidas después de la limpieza: 14 945.
 - Moneda: PEN (soles peruanos).
 - Fuente: datos sintéticos.
 - Formato de origen: CSV.
@@ -21,7 +24,7 @@ a través de diferentes canales y agencias de un banco peruano.
 |---|---|---|---|---|
 | id_transaccion | Texto | Identificador de la transacción. | Obligatorio y único en los datos base. | TX000001 |
 | fecha | Fecha | Fecha de la operación bancaria. | Formato AAAA-MM-DD y dentro del periodo establecido. | 2025-11-15 |
-| id_cliente | Texto | Identificador ficticio del cliente. | No representa a una persona real. | CL00125 |
+| id_cliente | Texto | Identificador ficticio del cliente. | Obligatorio y no representa a una persona real. | CL00125 |
 | tipo_operacion | Categoría | Tipo de operación realizada. | Debe pertenecer al catálogo de operaciones. | Transferencia |
 | canal | Categoría | Canal utilizado para realizar la operación. | Debe pertenecer al catálogo de canales. | App móvil |
 | monto | Decimal | Importe de la operación en soles. | Mayor que cero, con dos decimales y sin símbolo monetario en el CSV. | 850.50 |
@@ -58,14 +61,22 @@ a través de diferentes canales y agencias de un banco peruano.
 - Arequipa
 - Trujillo
 
-## 4. Campos derivados
+## 4. Campos derivados y técnicos
 
 | Campo | Tipo de dato | Descripción | Regla | Ejemplo |
 |---|---|---|---|---|
-| mes | Fecha | Mes correspondiente a la transacción. | Primer día del mes de la fecha original. | 2025-11-01 |
+| archivo_origen | Texto | Nombre del archivo CSV del que proviene la transacción. | Debe identificar el archivo de origen del registro. | transacciones_2025_11.csv |
+| mes | Fecha | Mes correspondiente a la transacción. | Primer día del mes de la fecha de la operación. | 2025-11-01 |
 
-El campo mes será generado mediante Power Query y no estará
-incluido en los archivos CSV originales.
+El campo archivo_origen se incorporó durante la importación de
+los archivos CSV mediante Power Query para mantener la trazabilidad
+de las transacciones.
+
+El campo mes se generó mediante Power Query utilizando el primer
+día del mes de cada transacción válida.
+
+La base limpia contiene 11 campos: nueve campos originales,
+un campo técnico y un campo derivado.
 
 ## 5. Reglas de negocio
 
@@ -85,18 +96,26 @@ incluido en los archivos CSV originales.
 
 ## 6. Reglas de calidad de datos
 
-- Identificadores de transacción no vacíos.
+- Identificadores de transacción obligatorios y únicos en la base limpia.
+- Identificadores de cliente no vacíos.
 - Fechas válidas dentro del periodo establecido.
 - Montos numéricos y mayores que cero.
 - Categorías pertenecientes a los catálogos permitidos.
 - Tiempos de procesamiento mayores o iguales a cero.
-- Identificación y tratamiento de duplicados.
-- Registro de operaciones rechazadas y motivos de rechazo.
+- Identificación y eliminación de copias duplicadas exactas.
+- Identificación de conflictos entre registros con el mismo identificador.
+- Separación de registros inválidos y documentación de sus motivos de revisión.
 - Normalización de nombres inconsistentes de agencias.
+- Conservación del archivo de origen para garantizar la trazabilidad.
+- Ausencia de valores nulos y errores en la base limpia.
+- Conciliación entre los registros originales, las copias duplicadas
+  retiradas, los registros para revisión y las transacciones válidas.
 
-Estas reglas representan las condiciones esperadas de los
-datos válidos. Los errores controlados serán incorporados
-posteriormente para evaluar el proceso de limpieza.
+Estas reglas se aplicaron mediante Power Query durante el proceso
+de limpieza y transformación de los datos.
+
+Los registros inválidos fueron separados de la base limpia sin
+inventar ni sustituir valores cuya información no podía recuperarse.
 
 ## 7. Privacidad
 
