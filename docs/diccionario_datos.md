@@ -121,3 +121,93 @@ inventar ni sustituir valores cuya información no podía recuperarse.
 
 Todos los registros son sintéticos y no representan
 información real de clientes ni de entidades bancarias.
+
+## 8. Indicadores clave de desempeño (KPI)
+
+Los indicadores se calculan a partir de las transacciones válidas
+contenidas en tbl_operaciones, después del proceso de limpieza
+y validación realizado mediante Power Query.
+
+### 8.1 Definición de indicadores
+
+| Indicador | Método de cálculo | Operaciones consideradas | Unidad |
+|---|---|---|---|
+| Cantidad de operaciones | Recuento de identificadores de transacción válidos. | Todas | Operaciones |
+| Monto exitoso | Suma de los montos de las operaciones exitosas. | Exitosas | PEN |
+| Ticket promedio exitoso | Monto exitoso dividido entre la cantidad de operaciones exitosas. | Exitosas | PEN |
+| Tasa de fallos | Cantidad de operaciones fallidas dividida entre la cantidad total de operaciones válidas. | Todas | Porcentaje |
+| Variación mensual del monto exitoso | Monto exitoso del mes actual dividido entre el monto exitoso del mes anterior, menos uno. | Exitosas | Porcentaje |
+| Tiempo medio de procesamiento | Promedio del tiempo de procesamiento de las operaciones válidas. | Todas | Segundos |
+
+### 8.2 Reglas de cálculo
+
+- Los indicadores globales de la hoja KPI consideran la totalidad
+  de la base limpia y no dependen de los segmentadores de la
+  hoja ANALISIS.
+- Las operaciones fallidas no se incluyen en el monto exitoso
+  ni en el ticket promedio exitoso.
+- La tasa de fallos considera las operaciones fallidas respecto
+  al total de operaciones válidas.
+- La variación mensual se calcula utilizando meses consecutivos
+  ordenados cronológicamente.
+- El indicador global de variación mensual representa la variación
+  del último mes del periodo respecto al mes anterior.
+- Para el periodo actual, se compara octubre de 2026 con
+  septiembre de 2026.
+- Las variaciones porcentuales mensuales no deben sumarse.
+- El tiempo medio de procesamiento se expresa en segundos.
+
+### 8.3 Tratamiento de casos límite
+
+| Escenario | Resultado esperado |
+|---|---|
+| Sin operaciones válidas | Cantidad de operaciones igual a 0. |
+| Sin operaciones exitosas | Monto exitoso igual a S/ 0.00. |
+| Sin operaciones exitosas | Ticket promedio exitoso igual a N/D. |
+| Sin operaciones totales | Tasa de fallos igual a N/D. |
+| Todas las operaciones son fallidas | Tasa de fallos igual a 100%. |
+| Primer mes del periodo | Variación mensual igual a N/D. |
+| Monto exitoso del mes anterior igual a cero | Variación mensual igual a N/D. |
+| Sin registros de tiempo de procesamiento | Tiempo medio igual a N/D. |
+| Segmentación sin registros | Las tablas dinámicas no muestran operaciones asociadas a la combinación seleccionada. |
+
+N/D significa no disponible y se utiliza cuando no existen
+datos suficientes para calcular un indicador.
+
+No debe confundirse un resultado igual a cero con un indicador
+que no puede calcularse.
+
+### 8.4 Resultados de referencia
+
+Periodo: noviembre de 2025 a octubre de 2026.
+
+| Indicador | Resultado | Comprobación |
+|---|---:|---|
+| Cantidad de operaciones | 14 945 | OK |
+| Monto exitoso | S/ 43,916,991.20 | OK |
+| Ticket promedio exitoso | S/ 3,066.83 | OK |
+| Tasa de fallos | 4.18% | OK |
+| Variación mensual del monto exitoso | -5.47% | OK |
+| Tiempo medio de procesamiento | 48.73 segundos | OK |
+
+Los resultados corresponden al conjunto de datos actual,
+sin filtros activos.
+
+Las seis comprobaciones se realizaron mediante valores de
+referencia, recuentos, sumas y cálculos de contraste.
+
+La variación mensual también se verificó utilizando la columna
+original fecha para calcular los montos exitosos de septiembre
+y octubre de 2026.
+
+### 8.5 Formatos de presentación
+
+- Cantidad de operaciones: número entero.
+- Montos monetarios: soles peruanos con dos decimales.
+- Porcentajes: dos decimales en la hoja de control KPI.
+- Tiempo de procesamiento: segundos con dos decimales.
+- Meses: formato AAAA-MM.
+- Comprobaciones correctas: color verde.
+- Comprobaciones que requieren revisión: color rojo.
+- Variaciones mensuales positivas: color verde.
+- Variaciones mensuales negativas: color rojo.
