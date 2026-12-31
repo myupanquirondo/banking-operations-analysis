@@ -71,6 +71,27 @@ evitando repetir procesos y manteniendo la trazabilidad del proyecto.
 | 2026-12-26 | 3.09 | Creación y conexión del segmentador | COMPLETADO | Se conectó el segmentador de canal a las seis tablas dinámicas y se verificó el funcionamiento de los cuatro canales. |
 | 2026-12-26 | 3.09 | Conservación del formato al filtrar | COMPLETADO | Se desactivó el ajuste automático del ancho de las columnas y se conservó el formato de las seis tablas. |
 | 2026-12-26 | 3 | Validación de la puerta de salida | COMPLETADO | Se verificaron seis tablas dinámicas funcionales, 14945 operaciones, 14320 exitosas, 625 fallidas y una actualización sin errores observados. |
+| 2026-12-30 | 4.01 | Creación de la estructura de indicadores KPI | COMPLETADO | Se creó una tabla de control con indicador, definición, filtro, fórmula, resultado y comprobación. |
+| 2026-12-30 | 4.02 | Cálculo de indicadores globales | COMPLETADO | Se utilizaron fórmulas estructuradas sobre tbl_operaciones para calcular los seis indicadores. |
+| 2026-12-30 | 4.02 | Documentación automática de fórmulas | COMPLETADO | Se utilizó FORMULATEXT para visualizar las fórmulas empleadas en los indicadores. |
+| 2026-12-30 | 4.03 | Creación de la tabla de evolución mensual | COMPLETADO | Se registraron los 12 meses consecutivos y sus montos exitosos. |
+| 2026-12-30 | 4.03 | Cálculo de variaciones mensuales | COMPLETADO | Se calcularon las variaciones respecto al mes anterior y se estableció N/D para el primer mes. |
+| 2026-12-30 | 4.03 | Conciliación del monto exitoso mensual | COMPLETADO | La suma de los montos mensuales coincidió con el KPI general de S/ 43,916,991.20. |
+| 2026-12-30 | 4.03 | Comprobación independiente de montos mensuales | COMPLETADO | Se verificaron los montos de septiembre y octubre mediante la columna fecha, obteniendo una variación de -5.47%. |
+| 2026-12-30 | 4.02 | Validación de los seis indicadores KPI | COMPLETADO | Las seis comprobaciones devolvieron el resultado OK. |
+| 2026-12-30 | 4.04 | Tratamiento de indicadores no calculables | COMPLETADO | Se incorporó N/D para los promedios y porcentajes que no pueden calcularse por falta de datos. |
+| 2026-12-30 | 4.02 | Publicación de indicadores KPI en GitHub | COMPLETADO | Se registraron los avances mediante el commit 80df917. |
+| 2026-12-31 | 4.04 | Validación de un periodo sin operaciones | COMPLETADO | Se utilizó noviembre de 2026 como periodo de prueba, obteniendo cero operaciones, monto cero y N/D en los indicadores no calculables. |
+| 2026-12-31 | 4.04 | Validación sin operaciones exitosas | COMPLETADO | Se evaluaron las 625 operaciones fallidas, obteniendo monto exitoso cero, ticket promedio N/D y tasa de fallos del 100%. |
+| 2026-12-31 | 4.04 | Validación de variación con denominador cero | COMPLETADO | La fórmula devolvió N/D cuando el monto exitoso de referencia fue igual a cero. |
+| 2026-12-31 | 4.04 | Creación del segmentador de tipo de operación | COMPLETADO | Se creó el segmentador tipo_operacion y se conectó a las seis tablas dinámicas. |
+| 2026-12-31 | 4.04 | Validación de segmentación sin registros | COMPLETADO | Se seleccionó App móvil y Depósito, verificando que las seis tablas dinámicas no mostraran operaciones. |
+| 2026-12-31 | 4.04 | Restauración de los filtros | COMPLETADO | Se eliminaron los filtros activos y se recuperaron las 14945 operaciones válidas. |
+| 2026-12-31 | 4 | Organización y formato de la hoja KPI | COMPLETADO | Se aplicaron encabezados, formatos numéricos, alineación y una presentación visual uniforme. |
+| 2026-12-31 | 4 | Aplicación de formato condicional | COMPLETADO | Se diferenciaron las comprobaciones correctas y las variaciones mensuales positivas y negativas mediante colores. |
+| 2026-12-31 | 4.05 | Actualización del diccionario de datos | COMPLETADO | Se documentaron las definiciones de los KPI, las reglas de cálculo, los casos límite y los resultados de referencia. |
+| 2026-12-31 | 4 | Validación de la puerta de salida | COMPLETADO | Se comprobaron los seis KPI globales, la evolución mensual, los casos límite y el funcionamiento de los segmentadores existentes. |
+
 
 ## Registro de decisiones
 
@@ -115,6 +136,19 @@ evitando repetir procesos y manteniendo la trazabilidad del proyecto.
 | D037 | 2026-12-26 | Mantener el cálculo automático de Excel. | Permitir el recálculo automático de las fórmulas y los futuros indicadores KPI cuando cambien los datos de los que dependen. |
 | D038 | 2026-12-26 | Conectar las seis tablas dinámicas mediante un segmentador de canal. | Permitir el filtrado simultáneo de los resultados y facilitar la implementación del dashboard interactivo. |
 | D039 | 2026-12-26 | Desactivar el ajuste automático del ancho de las columnas al actualizar las tablas dinámicas. | Evitar cambios de tamaño y conservar la presentación de los resultados al aplicar filtros. |
+| D040 | 2026-12-30 | Utilizar fórmulas estructuradas para calcular los indicadores globales. | Facilitar el recálculo y mantener una referencia directa a tbl_operaciones. |
+| D041 | 2026-12-30 | Mantener los indicadores globales independientes de los segmentadores de ANALISIS. | Conservar valores de referencia para las comprobaciones y evitar mezclar resultados globales con resultados filtrados. |
+| D042 | 2026-12-30 | Utilizar FORMULATEXT para mostrar las fórmulas de los indicadores. | Facilitar la revisión y documentación de los métodos de cálculo. |
+| D043 | 2026-12-30 | Representar la variación mensual global mediante el último mes del periodo respecto al anterior. | Mostrar el cambio mensual más reciente del conjunto de datos. |
+| D044 | 2026-12-30 | No sumar las variaciones porcentuales mensuales. | Evitar resultados que no representan una variación válida del periodo. |
+| D045 | 2026-12-30 | Utilizar N/D cuando un indicador no pueda calcularse. | Diferenciar la ausencia de información suficiente de un resultado real igual a cero. |
+| D046 | 2026-12-30 | Comprobar los montos mensuales utilizando la columna original fecha. | Contrastar los resultados obtenidos mediante el campo derivado mes. |
+| D047 | 2026-12-31 | Realizar las pruebas de casos límite sin modificar la base limpia. | Preservar la integridad de las transacciones y mantener la reproducibilidad del análisis. |
+| D048 | 2026-12-31 | Conectar el segmentador de tipo de operación a las seis tablas dinámicas. | Permitir la combinación de filtros por canal y tipo de operación. |
+| D049 | 2026-12-31 | Utilizar formato condicional para las comprobaciones y variaciones mensuales. | Facilitar la identificación visual de resultados correctos, aumentos y disminuciones. |
+| D050 | 2026-12-31 | Mantener una presentación visual uniforme entre las hojas KPI y ANALISIS. | Mejorar la legibilidad y la consistencia del libro de Excel. |
+
+
 
 ## Reglas de seguimiento
 
