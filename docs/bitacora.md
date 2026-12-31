@@ -1,4 +1,3 @@
-
 # Bitácora del proyecto
 
 ## Proyecto 1: Control y análisis de operaciones bancarias con Excel
@@ -59,6 +58,19 @@ evitando repetir procesos y manteniendo la trazabilidad del proyecto.
 | 2026-12-26 | 2.4 | Verificación de integridad de archivos de origen | COMPLETADO | Se comprobó mediante Git que los archivos CSV y el registro de inyección no presentaban diferencias respecto al commit 196b7bc. |
 | 2026-12-26 | 2.4 | Publicación del libro organizado | COMPLETADO | Se registraron los cambios mediante el commit af546f3. |
 | 2026-12-26 | 2.4 | Actualización del diccionario de datos | COMPLETADO | Se documentaron los campos finales y las reglas de calidad mediante el commit 675e24a. |
+| 2026-12-26 | 3.01 | Preparación del análisis | COMPLETADO | Se utilizó tbl_operaciones como origen de las tablas dinámicas en la hoja ANALISIS. |
+| 2026-12-26 | 3.02 | Creación de TD_01 | COMPLETADO | Se analizó la cantidad de operaciones por mes durante los 12 meses del periodo. |
+| 2026-12-26 | 3.03 | Creación de TD_02 | COMPLETADO | Se analizó la cantidad de operaciones por canal y se ordenaron los resultados de mayor a menor. |
+| 2026-12-26 | 3.04 | Creación de TD_03 | COMPLETADO | Se analizaron las cantidades y montos por agencia, incorporando un filtro por estado de operación. |
+| 2026-12-26 | 3.05 | Creación de TD_04 | COMPLETADO | Se analizaron las operaciones exitosas y fallidas según el tipo de operación. |
+| 2026-12-26 | 3.06 | Creación de TD_05 | COMPLETADO | Se analizaron las operaciones exitosas y fallidas por mes. |
+| 2026-12-26 | 3.07 | Creación de TD_06 | COMPLETADO | Se calculó el tiempo promedio de procesamiento por canal, obteniendo un promedio general de 48.73 segundos. |
+| 2026-12-26 | 3.08 | Organización y formato de tablas dinámicas | COMPLETADO | Se asignaron nombres a las seis tablas y se establecieron encabezados en español y formatos numéricos y monetarios. |
+| 2026-12-26 | 3.08 | Corrección de agrupación y superposición de tablas | COMPLETADO | Se desactivó la agrupación automática de fechas, se reorganizaron las tablas y se recuperaron los resultados. |
+| 2026-12-26 | 3.08 | Configuración del cálculo automático | COMPLETADO | Se cambió el modo de cálculo de Excel de Manual a Automatic. |
+| 2026-12-26 | 3.09 | Creación y conexión del segmentador | COMPLETADO | Se conectó el segmentador de canal a las seis tablas dinámicas y se verificó el funcionamiento de los cuatro canales. |
+| 2026-12-26 | 3.09 | Conservación del formato al filtrar | COMPLETADO | Se desactivó el ajuste automático del ancho de las columnas y se conservó el formato de las seis tablas. |
+| 2026-12-26 | 3 | Validación de la puerta de salida | COMPLETADO | Se verificaron seis tablas dinámicas funcionales, 14945 operaciones, 14320 exitosas, 625 fallidas y una actualización sin errores observados. |
 
 ## Registro de decisiones
 
@@ -96,6 +108,13 @@ evitando repetir procesos y manteniendo la trazabilidad del proyecto.
 | D030 | 2026-12-26 | Implementar 15 controles automáticos de calidad. | Comparar los resultados obtenidos con los valores esperados del dataset actual. |
 | D031 | 2026-12-26 | Verificar el funcionamiento de las consultas mediante Refresh All. | Comprobar que el procesamiento conserva los resultados esperados al actualizar los archivos de origen actuales. |
 | D032 | 2026-12-26 | Documentar la dependencia de la ruta local de los archivos CSV. | Será necesario configurar la ruta de origen al ejecutar la actualización de Power Query en otra computadora. |
+| D033 | 2026-12-26 | Utilizar tbl_operaciones como origen común de las seis tablas dinámicas. | Mantener la consistencia de los resultados y facilitar el uso de segmentadores compartidos. |
+| D034 | 2026-12-26 | Utilizar el recuento de id_transaccion para calcular la cantidad de operaciones. | Obtener el número de transacciones registradas en la base limpia. |
+| D035 | 2026-12-26 | Desactivar la agrupación automática de fechas en las tablas dinámicas. | Conservar el análisis mensual en formato AAAA-MM y evitar la superposición de tablas. |
+| D036 | 2026-12-26 | Utilizar el promedio del tiempo de procesamiento en lugar de la suma. | Comparar los tiempos de procesamiento entre los canales bancarios. |
+| D037 | 2026-12-26 | Mantener el cálculo automático de Excel. | Permitir el recálculo automático de las fórmulas y los futuros indicadores KPI cuando cambien los datos de los que dependen. |
+| D038 | 2026-12-26 | Conectar las seis tablas dinámicas mediante un segmentador de canal. | Permitir el filtrado simultáneo de los resultados y facilitar la implementación del dashboard interactivo. |
+| D039 | 2026-12-26 | Desactivar el ajuste automático del ancho de las columnas al actualizar las tablas dinámicas. | Evitar cambios de tamaño y conservar la presentación de los resultados al aplicar filtros. |
 
 ## Reglas de seguimiento
 
